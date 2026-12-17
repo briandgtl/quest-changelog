@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'lower-bump', date: '2026-12-16', version: '2.11.6', category: 'Audio', title: 'Wall bump down another semitone', seconds: 4, audio: true,
+    description: 'Listen for the lower buzz on contact with Odo’s counter. The bump now plays two semitones below the original recording, at the same volume as before.',
+    note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
+  },
+  {
     id: 'wall-bump', date: '2026-12-16', version: '2.11.5', category: 'Audio', title: 'A lower wall bump', seconds: 4, audio: true,
     description: 'Listen for the short electronic buzz each time you bump into Mirra’s counter. The new sample plays one semitone lower and keeps the 15% volume reduction.',
     note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
