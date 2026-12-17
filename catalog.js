@@ -1,6 +1,31 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'banishment-clearing', date: '2026-12-16', version: '2.10.0', category: 'World', title: 'The clearing at Karatak’s Banishment', seconds: 6,
+    description: 'The forest stops 66.6 metres from the center of the crater in Old Hollow. Look for the glowing cracks through the mist and green smoke from the scarred trunks at the forest edge.',
+    note: 'Staged gameplay at full speed · Two views of the impact site'
+  },
+  {
+    id: 'tree-shapes', date: '2026-12-16', version: '2.10.0', category: 'World', title: 'Forked trunks and windswept crowns', seconds: 6,
+    description: 'Look for tall, straight trees among shorter ones with low forks and leaning trunks. Each of the six regions now has four tree shapes, with more variation in height and branch spread.',
+    note: 'Staged gameplay at full speed · Crown Acres'
+  },
+  {
+    id: 'mossy-boulders', date: '2026-12-16', version: '2.10.0', category: 'World', title: 'Scattered mossy boulders', seconds: 6,
+    description: 'The old rows of stones have given way to single boulders with room to walk between them. A warmer olive shade helps the moss stand out against the grass.',
+    note: 'Staged gameplay at full speed · Daylight and moonlight'
+  },
+  {
+    id: 'quieter-stow', date: '2026-12-16', version: '2.9.2', category: 'Audio', title: 'Quieter weapon sheathing', seconds: 6, audio: true,
+    description: 'Putting a weapon away is 15% quieter. Listen to the sword, paired daggers and longbow in turn. The draw sound stays at its previous level.',
+    note: 'Staged at full speed · The wait before sheathing is shortened'
+  },
+  {
+    id: 'softer-chirps', date: '2026-12-16', version: '2.9.1', category: 'Audio', title: 'Softer dialogue chirps', seconds: 8, audio: true,
+    description: 'Hear Henry’s line twice, first at the previous level and then 20% quieter. Your dialogue volume setting and text speed stay the same.',
+    note: 'Staged conversation · Same chirps played at both levels · Full speed'
+  },
+  {
     id: 'layered-fire', date: '2026-12-16', version: '2.9.0', category: 'World', title: 'Layers of firelight', seconds: 9,
     description: 'Short flames flicker between glowing coals while taller golden flames break into sharp orange tips. Watch the light rise and fall across the stones, Henry’s floorboards and the snow.',
     note: 'Staged gameplay at full speed · Ashen Hold, Henry’s hearth and the King’s Cairn'
