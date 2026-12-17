@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'road-to-fifty', date: '2026-12-17', version: '2.19.20', category: 'Combat', title: 'A longer road to level 50', seconds: 6,
+    description: 'Reaching level 50 now takes about 24 hours at a steady pace. Existing heroes keep their level and progress toward the next one.',
+    note: 'Staged character screens at levels 0, 25 and 49 · One ordinary on-level defeat each'
+  },
+  {
     id: 'character-orbit', date: '2026-12-17', version: '2.19.17', category: 'Interface', title: 'Turn your character with the right stick', seconds: 6,
     description: 'Move the right stick left or right to inspect your gear. Use the bumpers to switch pages and return to Character.',
     note: 'Staged gameplay at full speed · Character, Inventory and back'
