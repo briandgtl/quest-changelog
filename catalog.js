@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'coastal-foundations', date: '2026-12-17', version: '2.14.2', category: 'World', title: 'Steady ground on the coast', seconds: 4,
+    description: 'The west coast lighthouses stand on level headlands. The ground stays flat under nearby cottages, towers and forts, then slopes back down to the sea.',
+    note: 'Live title screen at full speed · West coast'
+  },
+  {
+    id: 'raised-title', date: '2026-12-17', version: '2.14.2', category: 'Interface', title: 'A higher Quest title', seconds: 4,
+    description: 'The Quest lettering sits 20% higher, leaving more of the road and gate in view as the camera approaches Graymore Keep. The start prompt stays where it was.',
+    note: 'Live title screen at full speed · Graymore Keep'
+  },
+  {
     id: 'upright-grips', date: '2026-12-17', version: '2.14.1', category: 'Weapons', title: 'Back to an upright guard', seconds: 16,
     description: 'The Mage keeps the staff upright between spells. Watch both of the Paladin’s hands follow the hammer through a strike, then see how the Rogue and Ranger bring their weapons back to guard.',
     note: 'Staged gameplay at full speed · Staff, war hammer, paired daggers and longbow'
