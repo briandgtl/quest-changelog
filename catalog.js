@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-skyline', date: '2026-12-17', version: '2.16.2', category: 'World', title: 'Thelm from the bay', seconds: 18,
+    description: 'A single row of blue-roofed houses lines the quay below Thelm’s white terraces. Follow it past the market stalls to the ramp on the right. The same landmarks now line up in the city, at the lookout and in the prologue.',
+    note: 'Staged gameplay at full speed · Harbor flyover, city lookout and two prologue excerpts'
+  },
+  {
     id: 'gear-variants', date: '2026-12-17', version: '2.14.3', category: 'Classes', title: 'Three looks at the same rarity', seconds: 18,
     description: 'Compare the Warrior’s crests and shields, the Mage’s staves and the Ranger’s bows. Each class shows three designs at one rarity. The Ranger also has a fourth Legendary set called Wildwood.',
     note: 'Staged gameplay at full speed · Rare Warrior and Rogue, Epic Mage and Ranger, Legendary Paladin and Necro-Knight'
