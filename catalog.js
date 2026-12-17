@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'charged-attack', date: '2026-12-16', version: '2.11.3', category: 'Combat', title: 'Charged Attack', seconds: 6,
+    description: 'Watch the Paladin hit for 100, 100, then 110. The third hit is now called a Charged Attack. Its base power bonus drops from 40% to 10%. You still gain 10 extra resource and trigger your class effect.',
+    note: 'Staged encounter at full speed · 100 base power · Random critical hits disabled for this demonstration'
+  },
+  {
     id: 'wall-thud', date: '2026-12-16', version: '2.11.2', category: 'Audio', title: 'A thud against the wall', seconds: 6, audio: true,
     description: 'Listen for a low, pixelated thud as you bump into the farmhouse wall and the smith’s counter. Each impact sounds once, even if you keep pushing.',
     note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
@@ -286,8 +291,8 @@ const changes = [
     note: 'Staged encounter · Wolf, brigand and bone knight'
   },
   {
-    id: 'finishers', date: '2026-12-16', version: '2.2.0', category: 'Combat', title: 'Dodge counters & finishers', seconds: 6,
-    description: 'Land three basic attacks in a row to trigger a class finisher. Dodge just before a hit and your next attack can trigger it immediately.',
+    id: 'finishers', date: '2026-12-16', version: '2.2.0', category: 'Combat', title: 'Dodge counters & Charged Attacks', seconds: 6,
+    description: 'Land three basic hits to trigger a Charged Attack, or dodge just before impact to ready one immediately. This earlier build called them finishers.',
     note: 'Staged encounter · Full speed · Recorded in v2.7.4'
   }
 ]
