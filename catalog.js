@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'door-hover', date: '2026-12-16', version: '2.10.3', category: 'Interface', title: 'Finding a door', seconds: 6,
+    description: 'Point at a door you can enter to see its name, a gold outline around the door and a blue rim on the gauntlet. Move the pointer away and the name disappears until you walk up.',
+    note: 'Staged gameplay at full speed · Henry’s farmhouse'
+  },
+  {
     id: 'frame-rate-limit', date: '2026-12-16', version: '2.10.2', category: 'Interface', title: '60 FPS limit', seconds: 6,
     description: 'Quest now caps rendering at 60 frames per second from launch. Pause to see the limit under Quick Settings. Press F3 during play to check your current frame rate.',
     note: 'Staged gameplay at full speed · The Crown Acres'
