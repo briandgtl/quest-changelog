@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hall-boards', date: '2026-12-17', version: '2.19.44', category: 'World', title: 'Bounty boards at both Great Halls', seconds: 8,
+    description: 'In Ninth Lamp and Tithecross, follow the main road to the Great Hall. The bounty board stands just left of the entrance with a clear path to the doors. Thelm and Graymore Keep retain their existing locations.',
+    note: 'Staged at full speed · Approach from the road, switch to View bounties, then step away in each city'
+  },
+  {
+    id: 'bounty-availability', date: '2026-12-17', version: '2.19.44', category: 'Interface', title: 'Bounty marks stay visible', seconds: 7,
+    description: 'Every bounty board keeps its gold exclamation mark when work or a reward is available, even as the board lights up. The mark disappears during an unfinished hunt. A dark edge keeps it readable against snow and bright windows.',
+    note: 'Staged at full speed · Hover at the Grand Hall in Thelm, then walk up in Thelm and Graymore Keep'
+  },
+  {
     id: 'thelm-bounty-board', date: '2026-12-17', version: '2.19.43', category: 'World', title: 'Bounties at the Grand Hall doors', seconds: 6,
     description: 'Find Thelm’s bounty board just left of the Grand Hall doors. The sentry stands farther to the side so you can see the notices from the courtyard and walk straight to the entrance.',
     note: 'Staged at full speed · Hover over the board, walk up, select View bounties, then step away'
