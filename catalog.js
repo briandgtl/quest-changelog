@@ -1,6 +1,26 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'gear-variants', date: '2026-12-17', version: '2.14.3', category: 'Classes', title: 'Three looks at the same rarity', seconds: 18,
+    description: 'Compare the Warrior’s crests and shields, the Mage’s staves and the Ranger’s bows. Each class shows three designs at one rarity. The Ranger also has a fourth Legendary set called Wildwood.',
+    note: 'Staged gameplay at full speed · Rare Warrior and Rogue, Epic Mage and Ranger, Legendary Paladin and Necro-Knight'
+  },
+  {
+    id: 'rising-gear', date: '2026-12-17', version: '2.14.3', category: 'Classes', title: 'From work shirt to Legendary plate', seconds: 18,
+    description: 'Watch the Warrior, Ranger and Necro-Knight gear up one tier at a time. Plain cloth gives way to leather and iron, then layered guards, crests and weapons tied to each Legendary skill.',
+    note: 'Staged gameplay at full speed · Starter, Common, Uncommon, Rare, Epic and Legendary'
+  },
+  {
+    id: 'first-clothes', date: '2026-12-17', version: '2.14.3', category: 'Classes', title: 'What each hero starts with', seconds: 15,
+    description: 'All six heroes start bareheaded with two pieces of clothing and a Common weapon. Look for the Mage’s split robe, the Rogue’s worn jerkin and the Ranger’s plain wooden bow.',
+    note: 'Staged gameplay at full speed · All six starting outfits'
+  },
+  {
+    id: 'closer-forge', date: '2026-12-17', version: '2.14.3', category: 'Weapons', title: 'Forged edges up close', seconds: 15,
+    description: 'Look along Sunhawk’s axe head, the ridges on Final Verdict and the shorter blade of Gravewarden. Lower helmet crowns and overlapping shoulder plates catch the light as the camera turns.',
+    note: 'Staged gameplay at full speed · Axe, war hammer, staff, paired daggers, longbow and scythe'
+  },
+  {
     id: 'thelm-open-harbor', date: '2026-12-17', version: '2.15.0', category: 'World', title: 'Open water at Thelm', seconds: 18,
     description: 'The headland across the harbor mouth is gone. Look out from the pier for a clear view of the sea. The cliff above the quay now runs unbroken where the waterfall used to be, both in town and in the three Eyr illustrations.',
     note: 'Staged gameplay at full speed · Harbor flyover, pier walk and three prologue excerpts'
