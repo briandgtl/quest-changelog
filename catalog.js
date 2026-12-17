@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'gold-in-the-grass', date: '2026-12-17', version: '2.13.3', category: 'Movement', title: 'Gold in the grass', seconds: 4,
+    description: 'The gold movement ring is 20% thicker. Tall grass bends along the rim so you can see where you clicked. The ring follows the slope and slips under your boots as you arrive.',
+    note: 'Staged gameplay at half speed · Level ground and a hillside in v2.14.0'
+  },
+  {
     id: 'hollow-cracks', date: '2026-12-17', version: '2.13.2', category: 'World', title: 'Green cracks in Old Hollow', seconds: 4,
     description: 'At Karatak’s Banishment, the green glow now reaches 20% farther from the center of the crater. Follow the branching cracks up the inner rim as you cross the ash.',
     note: 'Staged gameplay at full speed · Old Hollow'
