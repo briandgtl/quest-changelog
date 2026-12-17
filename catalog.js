@@ -1,9 +1,19 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ranger-bow', date: '2026-12-16', version: '2.1.11', category: 'Combat', title: 'Ranger longbow and quiver', seconds: 18,
+    description: 'Watch the Ranger take an arrow over the shoulder, draw to the cheek and reach back for the next shot. Backpedal to shoot mid-stride. Tumble Vault sets a snare from a standstill or tosses it on the move.',
+    note: 'Staged practice · Draw, reload and snares at half speed · Rear view and moving shots at full speed'
+  },
+  {
     id: 'wind-and-embers', date: '2026-12-16', version: '2.1.10', category: 'World', title: 'Smoke and embers in the wind', seconds: 12,
     description: 'Watch sparks rise above the logs at Ashen Hold, then follow the smoke from Henry’s chimney. At the King’s Cairn, a stronger gust bends the flames and carries the embers across the snow.',
     note: 'Staged gameplay at full speed · Ashen Hold, Henry’s farm and the King’s Cairn'
+  },
+  {
+    id: 'weapon-tone', date: '2026-12-16', version: '2.1.9', category: 'Audio', title: 'Weapon sounds against hide', seconds: 19, audio: true,
+    description: 'Listen for the long sweep of the scythe, the quick double cut of paired daggers and the weight of the hammer. Each weapon has a distinct draw and return. Strikes against a wolf land with a muffled thud.',
+    note: 'Staged wolf encounters at full speed · Press play for sound · Six weapons'
   },
   {
     id: 'scythe-sweep', date: '2026-12-16', version: '2.1.8', category: 'Combat', title: 'Scythe sweep clearance', seconds: 8,
