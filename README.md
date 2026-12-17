@@ -8,6 +8,8 @@ Choose **Classes** to see each hero’s attacks and abilities. Sound previews wa
 
 ## Game versions
 
+[See the original and revised version numbers for each change.](RELEASES.md)
+
 Quest uses `X.Y.Z`. Each example starts from `2.1.8`.
 
 | Level | What changes | Next version |

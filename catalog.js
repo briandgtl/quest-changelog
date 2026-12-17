@@ -1,229 +1,229 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
-    id: 'layered-fire', date: '2026-12-16', version: '2.1.12', category: 'World', title: 'Layers of firelight', seconds: 9,
+    id: 'layered-fire', date: '2026-12-16', version: '2.9.0', category: 'World', title: 'Layers of firelight', seconds: 9,
     description: 'Short flames flicker between glowing coals while taller golden flames break into sharp orange tips. Watch the light rise and fall across the stones, Henry’s floorboards and the snow.',
     note: 'Staged gameplay at full speed · Ashen Hold, Henry’s hearth and the King’s Cairn'
   },
   {
-    id: 'ranger-bow', date: '2026-12-16', version: '2.1.11', category: 'Combat', title: 'Ranger longbow and quiver', seconds: 18,
+    id: 'ranger-bow', date: '2026-12-16', version: '2.8.1', category: 'Combat', title: 'Ranger longbow and quiver', seconds: 18,
     description: 'Watch the Ranger take an arrow over the shoulder, draw to the cheek and reach back for the next shot. Backpedal to shoot mid-stride. Tumble Vault sets a snare from a standstill or tosses it on the move.',
     note: 'Staged practice · Draw, reload and snares at half speed · Rear view and moving shots at full speed'
   },
   {
-    id: 'wind-and-embers', date: '2026-12-16', version: '2.1.10', category: 'World', title: 'Smoke and embers in the wind', seconds: 12,
+    id: 'wind-and-embers', date: '2026-12-16', version: '2.8.0', category: 'World', title: 'Smoke and embers in the wind', seconds: 12,
     description: 'Watch sparks rise above the logs at Ashen Hold, then follow the smoke from Henry’s chimney. At the King’s Cairn, a stronger gust bends the flames and carries the embers across the snow.',
     note: 'Staged gameplay at full speed · Ashen Hold, Henry’s farm and the King’s Cairn'
   },
   {
-    id: 'weapon-tone', date: '2026-12-16', version: '2.1.9', category: 'Audio', title: 'Weapon sounds against hide', seconds: 19, audio: true,
+    id: 'weapon-tone', date: '2026-12-16', version: '2.7.6', category: 'Audio', title: 'Weapon sounds against hide', seconds: 19, audio: true,
     description: 'Listen for the long sweep of the scythe, the quick double cut of paired daggers and the weight of the hammer. Each weapon has a distinct draw and return. Strikes against a wolf land with a muffled thud.',
     note: 'Staged wolf encounters at full speed · Press play for sound · Six weapons'
   },
   {
-    id: 'scythe-sweep', date: '2026-12-16', version: '2.1.8', category: 'Combat', title: 'Scythe sweep clearance', seconds: 8,
+    id: 'scythe-sweep', date: '2026-12-16', version: '2.7.5', category: 'Combat', title: 'Scythe sweep clearance', seconds: 8,
     description: 'The Necromancer now turns the scythe earlier and carries both hands forward. The long handle sweeps past the elbow and stays clear of the chest as the blade swings through.',
     note: 'Staged practice · Both character models at half speed'
   },
   {
-    id: 'longer-scythe-handle', date: '2026-12-16', version: '2.1.7', category: 'Weapons', title: 'Longer scythe handle', seconds: 8,
+    id: 'longer-scythe-handle', date: '2026-12-16', version: '2.7.4', category: 'Weapons', title: 'Longer scythe handle', seconds: 8,
     description: 'The starter and white-tier scythes have a 12.5% longer wooden shaft. The extra length extends below the lower hand, keeping the same grip and attack reach.',
     note: 'In-game close-up · Staged practice at full speed'
   },
   {
-    id: 'common-scythe', date: '2026-12-16', version: '2.1.6', category: 'Weapons', title: 'The common scythe', seconds: 8,
+    id: 'common-scythe', date: '2026-12-16', version: '2.7.3', category: 'Weapons', title: 'The common scythe', seconds: 8,
     description: 'The Necromancer’s starter scythe and white-tier drops now have a curved silver blade, an iron skull fitting and a twisted wooden handle. Watch the new scythe turn, then see it in a full sweep.',
     note: 'In-game close-up · Staged practice at full speed'
   },
   {
-    id: 'weapon-stow', date: '2026-12-16', version: '2.1.5', category: 'Audio', title: 'Sheathing sounds', seconds: 14, audio: true,
+    id: 'weapon-stow', date: '2026-12-16', version: '2.7.2', category: 'Audio', title: 'Sheathing sounds', seconds: 14, audio: true,
     description: 'Press play to compare drawing and putting away seven weapons. The scythe comes first. Listen for the scrape of the blade, then a wooden knock as the shaft settles into the harness. All 13 weapon forms have their own sound when put away.',
-    note: 'Staged practice · Full speed with the idle wait skipped · Sound in the video only · Recorded in v2.1.7'
+    note: 'Staged practice · Full speed with the idle wait skipped · Sound in the video only · Recorded in v2.7.4'
   },
   {
-    id: 'dancing-fire', date: '2026-12-16', version: '2.1.4', category: 'World', title: 'Firelight across Andar', seconds: 8,
+    id: 'dancing-fire', date: '2026-12-16', version: '2.7.1', category: 'World', title: 'Firelight across Andar', seconds: 8,
     description: 'Sparks lift from the logs in camp and at home. Watch the flames bend inside a shop lantern and the candlelight flicker above Henry’s fireplace.',
     note: 'Staged gameplay at full speed · Camp, market lantern and hearth'
   },
   {
-    id: 'cottage-books', date: '2026-12-16', version: '2.1.3', category: 'World', title: 'Stories in the cottages', seconds: 9,
+    id: 'cottage-books', date: '2026-12-16', version: '2.7.0', category: 'World', title: 'Stories in the cottages', seconds: 9,
     description: 'Look for “Book inside” at Ninth Lamp and Widow’s Quay. Find Two Cups and A Widow’s Almanac among timber beams, woven rugs and warm stone hearths. Quest clues and ruin books stay where they were.',
     note: 'Staged gameplay at full speed · Henry’s farmhouse and the widow’s cottage'
   },
   {
-    id: 'henry-wheat', date: '2026-12-16', version: '2.1.3', category: 'World', title: 'Henry’s wheat farm', seconds: 10,
+    id: 'henry-wheat', date: '2026-12-16', version: '2.7.0', category: 'World', title: 'Henry’s wheat farm', seconds: 10,
     description: 'Wake up beside the wheat field with the white-haired farmer from the opening. The houses, shops and well have moved 100 metres southeast. Look for Orren beside the well, then follow the lane past the smithy to the Keep.',
     note: 'Staged gameplay at full speed · Henry, his porch, the market and Orren'
   },
   {
-    id: 'wider-melee', date: '2026-12-16', version: '2.1.4', category: 'Combat', title: '15% more room in melee', seconds: 8,
+    id: 'wider-melee', date: '2026-12-16', version: '2.6.22', category: 'Combat', title: '15% more room in melee', seconds: 8,
     description: 'Humanoid fighters now aim to keep 2.875 units between you, up from 2.5. They step back when crowded and leave room to dodge a swing.',
     note: 'Staged encounter at full speed · One guard, then two · Player damage disabled for the demonstration'
   },
   {
-    id: 'heavy-draw', date: '2026-12-16', version: '2.1.4', category: 'Weapons', title: 'Two-handed axe and hammer draw', seconds: 15,
+    id: 'heavy-draw', date: '2026-12-16', version: '2.6.21', category: 'Weapons', title: 'Two-handed axe and hammer draw', seconds: 15,
     description: 'The Warrior and Paladin widen their stance and swing the weapon low beside the hip. The free hand catches the shaft in front, then lets go as the weapon returns to the back.',
     note: 'Staged gameplay · Axe on the left, hammer on the right · Rear and front views at full speed, then half speed'
   },
   {
-    id: 'enemy-spacing', date: '2026-12-16', version: '2.1.3', category: 'Combat', title: 'More room in melee', seconds: 8,
+    id: 'enemy-spacing', date: '2026-12-16', version: '2.6.20', category: 'Combat', title: 'More room in melee', seconds: 8,
     description: 'Humanoid fighters stop farther out and swing from weapon range. Step in and they back up when they have room. Wolves still close in to bite.',
     note: 'Staged encounter at full speed · One guard, then two · Player damage disabled for the demonstration'
   },
   {
-    id: 'weapon-draw', date: '2026-12-16', version: '2.1.2', category: 'Audio', title: 'Weapon draw sounds', seconds: 12, audio: true,
+    id: 'weapon-draw', date: '2026-12-16', version: '2.6.19', category: 'Audio', title: 'Weapon draw sounds', seconds: 12, audio: true,
     description: 'Press play to hear six weapons drawn and used. Listen for two quick dagger pulls, the weight of the war hammer and the click of the crossbow catch. Each of the 13 weapon forms now has its own draw sound.',
     note: 'Staged practice · Full speed · Sound in the video only'
   },
   {
-    id: 'combat-ready', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: 'Relaxed between fights', seconds: 8,
+    id: 'combat-ready', date: '2026-12-16', version: '2.6.18', category: 'Combat', title: 'Relaxed between fights', seconds: 8,
     description: 'Draw your weapon in a quiet area and your hero holds it at their side. The guard comes up when an enemy engages and drops when the fight ends, even with the weapon still drawn.',
     note: 'Staged encounter at full speed · Draw, enemy approach, fight and recovery'
   },
   {
-    id: 'sword-tempo', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: '15% less time between swings', seconds: 8,
+    id: 'sword-tempo', date: '2026-12-16', version: '2.6.17', category: 'Combat', title: '15% less time between swings', seconds: 8,
     description: 'One-handed sword attacks now start 0.85 seconds apart at base speed, down from 1 second. Haste still shortens the interval.',
     note: 'Staged sword practice · Rear view at full speed, then a front angle at half speed'
   },
   {
-    id: 'sword-backswing', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: 'A smoother backswing', seconds: 8,
+    id: 'sword-backswing', date: '2026-12-16', version: '2.6.16', category: 'Combat', title: 'A smoother backswing', seconds: 8,
     description: 'After the opening sweep, your hero shifts weight back and turns into the next cut. The elbow bends first, then the blade comes around. The brief pause and hit timing stay the same.',
     note: 'Staged sword practice · Rear view at full speed, then a front angle at half speed'
   },
   {
-    id: 'sword-arm', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: 'Smoother second swing', seconds: 8,
+    id: 'sword-arm', date: '2026-12-16', version: '2.6.15', category: 'Combat', title: 'Smoother second swing', seconds: 8,
     description: 'A short beat after the sweep gives the right arm time to bend. The elbow stays below the hand as the shoulder turns into the next swing.',
     note: 'Staged practice · Rear view at full speed, then a front angle at half speed'
   },
   {
-    id: 'sword-flow', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: 'Quicker sword follow-up', seconds: 8,
+    id: 'sword-flow', date: '2026-12-16', version: '2.6.14', category: 'Combat', title: 'Quicker sword follow-up', seconds: 8,
     description: 'The free arm tucks back in as the first swing ends. Hold attack and the sword lifts straight into the next swing, keeping the same hit timing.',
     note: 'Staged practice · Rear view at full speed, then a front angle at half speed'
   },
   {
-    id: 'sword-pair', date: '2026-12-16', version: '2.1.2', category: 'Combat', title: 'One-handed sword combo', seconds: 8,
+    id: 'sword-pair', date: '2026-12-16', version: '2.6.13', category: 'Combat', title: 'One-handed sword combo', seconds: 8,
     description: 'Tap attack for a wide backhand sweep. Hold to carry the blade up into a high return that finishes low. Each swing hits once at your usual attack speed.',
     note: 'Staged practice · Rear view at full speed, then a front angle at half speed'
   },
   {
-    id: 'class-grips', date: '2026-12-16', version: '2.1.2', category: 'Weapons', title: 'Steadier grips across all six classes', seconds: 24,
+    id: 'class-grips', date: '2026-12-16', version: '2.6.12', category: 'Weapons', title: 'Steadier grips across all six classes', seconds: 24,
     description: 'Hands stay in place on the grip as heroes draw and put away their weapons. Watch the supporting hand meet the handle and the elbows ease down after release.',
     note: 'Staged gameplay · Half speed · Six pairs of loadouts, starting with the Ranger'
   },
   {
-    id: 'grass-footing', date: '2026-12-16', version: '2.1.1', category: 'World', title: 'Grass parts around your boots', seconds: 6, aspect: '4 / 3',
+    id: 'grass-footing', date: '2026-12-16', version: '2.6.11', category: 'World', title: 'Grass parts around your boots', seconds: 6, aspect: '4 / 3',
     description: 'The longer grass now presses down under each step and springs back as you pass. Watch the toes and shins as the Ranger picks up speed.',
     note: 'Staged gameplay · Before on the left, after on the right · Full speed, then a half-speed replay'
   },
   {
-    id: 'gauntlet', date: '2026-12-16', version: '2.1.0', category: 'Interface', title: '32-bit gauntlet', seconds: 5,
+    id: 'gauntlet', date: '2026-12-16', version: '2.6.10', category: 'Interface', title: '32-bit gauntlet', seconds: 5,
     description: 'The original steel plates and gold cuff are back. Crisp pixel edges and the game’s 32-bit palette carry through to the blue outline over buttons. The fingertip still marks your click.',
     note: 'Staged close-up · In-game cursor textures shown over gameplay and the pause menu'
   },
   {
-    id: 'ring-dissolve', date: '2026-12-16', version: '2.1.0', category: 'Interface', title: 'Gold ring fades as it shrinks', seconds: 8,
+    id: 'ring-dissolve', date: '2026-12-16', version: '2.6.9', category: 'Interface', title: 'Gold ring fades as it shrinks', seconds: 8,
     description: 'Click to see the white flash turn gold. When you arrive, the circle starts fading as soon as it contracts under your boots.',
     note: 'Staged movement · Full speed, then a quarter-speed replay'
   },
   {
-    id: 'melee-idle', date: '2026-12-16', version: '2.1.0', category: 'Combat', title: 'One-handed combat stance', seconds: 13,
+    id: 'melee-idle', date: '2026-12-16', version: '2.6.8', category: 'Combat', title: 'One-handed combat stance', seconds: 13,
     description: 'With a one-handed sword or axe drawn, your hero settles into a low guard, shifting weight onto the front foot and lifting the back heel. Humanoid enemies with the same weapons do it too.',
     note: 'Staged at full speed · Female left, male right · Front and side views with swords, then enemies with axes'
   },
   {
-    id: 'longer-grass', date: '2026-12-16', version: '2.1.0', category: 'World', title: '10% longer grass', seconds: 6, aspect: '4 / 3',
+    id: 'longer-grass', date: '2026-12-16', version: '2.6.7', category: 'World', title: '10% longer grass', seconds: 6, aspect: '4 / 3',
     description: 'Grass reaches a little higher on your boots as you cross the Crown Acres. The blades are 10% longer, with the same width and spacing.',
     note: 'Staged walk at full speed · Before on the left, longer grass on the right, then a close-up'
   },
   {
-    id: 'warrior-overhand', date: '2026-12-16', version: '2.1.0', category: 'Weapons', title: 'Warrior’s overhand return', seconds: 10,
-    description: 'In Quest 2.1.0 the Warrior holds the one-handed sword lower on the wrap. The hand rises over the shoulder and lowers the sword onto the back before letting go.',
+    id: 'warrior-overhand', date: '2026-12-16', version: '2.6.6', category: 'Weapons', title: 'Warrior’s overhand return', seconds: 10,
+    description: 'The Warrior holds the one-handed sword lower on the wrap. The hand rises over the shoulder and lowers the sword onto the back before letting go.',
     note: 'Staged in-game footage · Half speed · Rear view, front view and grip close-up'
   },
   {
-    id: 'mouse-lock', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: 'Right-click lock-on', seconds: 5,
+    id: 'mouse-lock', date: '2026-12-16', version: '2.6.5', category: 'Interface', title: 'Right-click lock-on', seconds: 5,
     description: 'Hold the right mouse button over a foe to lock on. Gold brackets mark your target while you strafe. Release to aim freely. Skill 1 stays on the 1 key.',
     note: 'Staged encounter · Full speed'
   },
   {
-    id: 'ring-arrival', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: 'Click flash and arrival fade', seconds: 8,
+    id: 'ring-arrival', date: '2026-12-16', version: '2.6.4', category: 'Interface', title: 'Click flash and arrival fade', seconds: 8,
     description: 'Click to move and the ring flashes white, then settles to gold. It shrinks and fades under your boots when you arrive. Holding the mouse button keeps the ring steady.',
     note: 'Staged movement · Two clicks at full speed, then a quarter-speed close-up'
   },
   {
-    id: 'ground-ring', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: 'Gold ring on the ground', seconds: 6,
+    id: 'ground-ring', date: '2026-12-16', version: '2.6.3', category: 'Interface', title: 'Gold ring on the ground', seconds: 6,
     description: 'The mouse movement ring follows slopes and passes behind your hero and nearby objects. Its gold line is 10% thicker, with the same diameter.',
     note: 'Staged destinations in the Crown Acres and at Bram’s counter · Full speed'
   },
   {
-    id: 'exit-arrows', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: '32-bit exit arrows', seconds: 6,
+    id: 'exit-arrows', date: '2026-12-16', version: '2.6.2', category: 'Interface', title: '32-bit exit arrows', seconds: 6,
     description: 'The yellow exit arrow now shares the room’s 32-bit pixel filter. Its tap target stays still as the arrow bobs.',
     note: 'Staged walks to three exits · Full speed, close-up'
   },
   {
-    id: 'save-portraits', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: 'Save slot portraits', seconds: 8, aspect: '4 / 3',
+    id: 'save-portraits', date: '2026-12-16', version: '2.6.1', category: 'Interface', title: 'Save slot portraits', seconds: 8, aspect: '4 / 3',
     description: 'Find your hero by their face and gear. Each occupied slot shows the look you last saved, including your choice to hide a helmet. Tap the portrait to play.',
     note: 'Staged with six test saves · Menu and close-ups held to compare starter gear and upgraded outfits'
   },
   {
-    id: 'hero-slots', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: 'Six hero slots', seconds: 9, aspect: '4 / 3',
+    id: 'hero-slots', date: '2026-12-16', version: '2.6.0', category: 'Interface', title: 'Six hero slots', seconds: 9, aspect: '4 / 3',
     description: 'Keep one hero of each class or use several slots for the same class. In Heroes, choose Delete beside a save. Check the name and slot, then confirm twice. Keep hero cancels at either step.',
     note: 'Staged with test saves · Menu screens held for readability'
   },
   {
-    id: 'pixel-lock', date: '2026-12-16', version: '2.0.1', category: 'Interface', title: '32-bit filter always on', seconds: 6,
+    id: 'pixel-lock', date: '2026-12-16', version: '2.5.0', category: 'Interface', title: '32-bit filter always on', seconds: 6,
     description: 'Quest keeps its 32-bit look on desktop and mobile, from the title screen and character portraits to story scenes and combat. Text and controls stay sharp.',
-    note: 'Staged gameplay at full speed · Zoomed view of the display settings · Recorded in v2.1.7'
+    note: 'Staged gameplay at full speed · Zoomed view of the display settings · Recorded in v2.7.4'
   },
   {
-    id: 'wolf-bite', date: '2026-12-16', version: '2.0.1', category: 'Combat', title: 'Wolf bite', seconds: 6,
+    id: 'wolf-bite', date: '2026-12-16', version: '2.4.1', category: 'Combat', title: 'Wolf bite', seconds: 6,
     description: 'Watch for the shoulder dip and bared teeth. Wolves and frost wolves now snap their jaws shut on impact, then pull their heads back. The same cue tells you when to dodge a pounce.',
     note: 'Staged encounter · Full-speed bite, quarter-speed close-up and full-speed pounce'
   },
   {
-    id: 'stamina', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Roll stamina & cooldown', seconds: 8,
+    id: 'stamina', date: '2026-12-16', version: '2.4.0', category: 'Movement', title: 'Roll stamina & cooldown', seconds: 8,
     description: 'Each roll costs 40 stamina and starts a 2-second cooldown. Sprinting uses the same bar. If the timer clears and the number turns amber, wait for the bar to reach the gold mark.',
     note: 'Staged low-stamina start · Full speed with the meter and touch button enlarged'
   },
   {
-    id: 'cooldown', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Roll cooldown', seconds: 8,
+    id: 'cooldown', date: '2026-12-16', version: '2.3.6', category: 'Movement', title: 'Roll cooldown', seconds: 8,
     description: 'Roll once every 2 seconds, even with no stamina. Press again when the countdown clears. Holding Roll or tapping early won’t trigger another dodge.',
     note: 'Earlier version before stamina costs · Two early taps and a second roll at full speed'
   },
   {
-    id: 'carry', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Roll follow-through', seconds: 6,
+    id: 'carry', date: '2026-12-16', version: '2.3.5', category: 'Movement', title: 'Roll follow-through', seconds: 6,
     description: 'Hold forward to roll straight into a run. Let go and the character takes one short step to slow down, covering 28% more ground in total. Turn or attack to cut that step short.',
     note: 'Previous roll above, new roll below · Full speed, then one-third speed and a running example'
   },
   {
-    id: 'melee', date: '2026-12-16', version: '2.0.1', category: 'Combat', title: 'Melee weight & trails', seconds: 9,
+    id: 'melee', date: '2026-12-16', version: '2.3.4', category: 'Combat', title: 'Melee weight & trails', seconds: 9,
     description: 'Weapons draw back, accelerate into the hit and pause briefly on contact. A fading trail follows the blade through the rest of the swing.',
-    note: 'Staged sparring · Sword, hammer, paired daggers and scythe · Recorded in v2.1.7'
+    note: 'Staged sparring · Sword, hammer, paired daggers and scythe · Recorded in v2.7.4'
   },
   {
-    id: 'momentum', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Roll momentum', seconds: 5,
+    id: 'momentum', date: '2026-12-16', version: '2.3.3', category: 'Movement', title: 'Roll momentum', seconds: 5,
     description: 'The roll now takes 0.46 seconds, up from 0.32. You push off, pick up speed and ease into the landing. Distance, cooldown and the first 0.32 seconds of protection stay the same.',
-    note: 'Full speed, then a replay at one-third speed · Recorded in v2.1.7'
+    note: 'Full speed, then a replay at one-third speed · Recorded in v2.7.4'
   },
   {
-    id: 'roll', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Dust trail', seconds: 5,
+    id: 'roll', date: '2026-12-16', version: '2.3.2', category: 'Movement', title: 'Dust trail', seconds: 5,
     description: 'A few small puffs kick up behind you as you roll across dry ground. They fade as you stand up.',
-    note: 'Full speed, then quarter speed · Recorded in v2.1.7'
+    note: 'Full speed, then quarter speed · Recorded in v2.7.4'
   },
   {
-    id: 'landing', date: '2026-12-16', version: '2.0.1', category: 'Movement', title: 'Roll & landing', seconds: 5,
+    id: 'landing', date: '2026-12-16', version: '2.3.1', category: 'Movement', title: 'Roll & landing', seconds: 5,
     description: 'The character tucks into the roll and unfolds into a lower landing. The cloak and weapon stay closer to the body.',
     note: 'Earlier roll timing · Side-by-side comparison'
   },
   {
-    id: 'pack', date: '2026-12-16', version: '2.0.1', category: 'Combat', title: 'Pack tactics & retreat', seconds: 9,
+    id: 'pack', date: '2026-12-16', version: '2.3.0', category: 'Combat', title: 'Pack tactics & retreat', seconds: 9,
     description: 'Enemies coordinate their attacks and approach from different angles. Below 5% health they try to escape. Watch the wounded wolf break away.',
     note: 'Staged encounter · Wolf, brigand and bone knight'
   },
   {
-    id: 'finishers', date: '2026-12-16', version: '2.0.1', category: 'Combat', title: 'Dodge counters & finishers', seconds: 6,
+    id: 'finishers', date: '2026-12-16', version: '2.2.0', category: 'Combat', title: 'Dodge counters & finishers', seconds: 6,
     description: 'Land three basic attacks in a row to trigger a class finisher. Dodge just before a hit and your next attack can trigger it immediately.',
-    note: 'Staged encounter · Full speed · Recorded in v2.1.7'
+    note: 'Staged encounter · Full speed · Recorded in v2.7.4'
   }
 ]
 const classes = [
@@ -234,6 +234,6 @@ const classes = [
   ['ranger','Ranger','Lightning Rod Arrow · Rain of Arrows · Avatar of the Tempest'],
   ['necro','Necro-Knight','Sanguine Guillotine · Death Grip · Lich Ascendant / Bone Golem']
 ].map(([id,title,description])=>({
-  id,title,description,category:'Classes',version:'2.1.7',date:'2026-12-16',seconds:6,
+  id,title,description,category:'Classes',version:'2.7.4',date:'2026-12-16',seconds:6,
   note:'Staged class showcase · Full speed · 32-bit gameplay'
 }))

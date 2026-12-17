@@ -93,6 +93,11 @@ aside{display:flex;flex-direction:column;min-width:0}
 .release[open]>summary{border-radius:4px 4px 0 0;box-shadow:0 1px #734035;background:linear-gradient(105deg,#50151e,#2d1419)}
 .release[open]>summary::before,.category[open]>summary::after{transform:translate(2px,-2px) rotate(45deg)}
 .release summary strong{color:var(--pale);font-size:1.02rem;font-variant-numeric:tabular-nums}
+.release>summary{flex-wrap:wrap;row-gap:2px}
+.release .level{color:var(--gold);font-size:.75rem;font-weight:600}
+.releaseTitle{flex-basis:100%;padding-left:23px;color:#f0ded0;font-size:.89rem;line-height:1.35;text-wrap:pretty}
+.release[open] .releaseTitle{display:none}
+.release:has(.badges img:nth-child(4)) .level{display:none}
 .release .total{font-size:.855rem;margin-left:auto}
 .release:has([aria-current=true]){border-color:#b47144}
 .badges{gap:3px}
@@ -192,7 +197,7 @@ aside{display:flex;flex-direction:column;min-width:0}
  </aside>
  <div class="empty" hidden><h2>No matches</h2><p>Try another search or browse all changes.</p><button class="tool" id="reset">Show all changes</button></div>
 </main>
-<script src="catalog.js?v=190e0dbd90d9"></script>
+<script src="catalog.js?v=f31926f273ef"></script>
 <script>
 const $=selector=>document.querySelector(selector)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
@@ -300,7 +305,10 @@ function changeCount(n){
 function addRelease(version,items,open){
  const group=el('details','release'),header=el('summary'),icons=el('span','badges')
  group.open=open
- header.append(el('strong',null,'v'+version),icons,el('span','total',changeCount(items.length)))
+ const [,feature,patch]=version.split('.').map(Number)
+ const level=patch?'Patch':feature?'Feature':'Major'
+ header.append(el('strong',null,'v'+version),el('span','level',level),icons,el('span','total',changeCount(items.length)))
+ if(items.length===1)header.append(el('span','releaseTitle',items[0].title))
  group.append(header)
  for(const [name,clips] of groupBy(items,'category')){
    const icon=el('img')
