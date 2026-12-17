@@ -6,6 +6,16 @@ const changes = [
     note: 'Staged gameplay at full speed · Harbor flyover, city lookout and two prologue excerpts'
   },
   {
+    id: 'running-strikes', date: '2026-12-17', version: '2.16.1', category: 'Combat', title: 'From a sprint back to guard', seconds: 15,
+    description: 'Watch the Warrior strike on the run with a sword and shield, then an axe. Both hands stay on the longer weapons as the Warrior and Paladin turn through each swing and raise the blade or hammer back to guard.',
+    note: 'Staged gameplay at full speed · Warrior and Paladin · Six weapon setups'
+  },
+  {
+    id: 'paired-and-ranged', date: '2026-12-17', version: '2.16.1', category: 'Weapons', title: 'Room for the draw and follow-through', seconds: 15,
+    description: 'The Mage’s free arm swings clear of the robe. The Rogue and Necro-Knight roll their blades through each cut, the Ranger reaches back for an arrow and the scythe returns upright after the sweep.',
+    note: 'Staged gameplay at full speed · Staff, wand, paired daggers, longbow, scythe and dual runeblades'
+  },
+  {
     id: 'gear-variants', date: '2026-12-17', version: '2.14.3', category: 'Classes', title: 'Three looks at the same rarity', seconds: 18,
     description: 'Compare the Warrior’s crests and shields, the Mage’s staves and the Ranger’s bows. Each class shows three designs at one rarity. The Ranger also has a fourth Legendary set called Wildwood.',
     note: 'Staged gameplay at full speed · Rare Warrior and Rogue, Epic Mage and Ranger, Legendary Paladin and Necro-Knight'
