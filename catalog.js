@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-south-quay', date: '2026-12-17', version: '2.19.0', category: 'World', title: 'Thelm’s south quay', seconds: 15,
+    description: 'Follow the curve of the harbor south from the ferry bell. Eight ivory houses with blue roofs now line the walk beneath the aqueduct, just as the waterfront continues around the bay in Ehad’s view of Thelm.',
+    note: 'Staged gameplay at full speed · Harbor approach, run along the south quay and the original lookout painting'
+  },
+  {
     id: 'door-names', date: '2026-12-17', version: '2.18.1', category: 'Interface', title: 'Just the name above the door', seconds: 3.5,
     description: 'Door labels now show the name of the home or cottage without revealing whether an unread book awaits you. You can still find clues in Collected writings.',
     note: 'Staged gameplay at full speed · Approaching the bell keeper’s cottage on Eclipse Island'
