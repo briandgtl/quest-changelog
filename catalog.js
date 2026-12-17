@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'dagger-fit', date: '2026-12-17', version: '2.19.45', category: 'Weapons', title: 'Draw and attack with one tap', seconds: 9,
+    description: 'Press X on the keyboard or D-pad Right to draw or sheathe. Tap Attack once from sheathed to strike or shoot. Paired daggers now fasten to the belt and have 15% shorter hilts. Hold LT/L2 and press D-pad Right to cycle nearby interactions.',
+    note: 'Staged at full speed · A manual draw and return, then one attack tap with the daggers sheathed'
+  },
+  {
     id: 'hall-boards', date: '2026-12-17', version: '2.19.44', category: 'World', title: 'Bounty boards at both Great Halls', seconds: 8,
     description: 'In Ninth Lamp and Tithecross, follow the main road to the Great Hall. The bounty board stands just left of the entrance with a clear path to the doors. Thelm and Graymore Keep retain their existing locations.',
     note: 'Staged at full speed · Approach from the road, switch to View bounties, then step away in each city'
