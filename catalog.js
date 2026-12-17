@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'bounty-mark', date: '2026-12-17', version: '2.19.32', category: 'World', title: 'Gold marks on bounty boards', seconds: 5,
+    description: 'Look for a floating gold ! at any city board when you can take a bounty or claim a reward. In Graymore, the board now sits parallel to the stone curb with the notices facing the walkway.',
+    note: 'Staged approach in Graymore at full speed'
+  },
+  {
     id: 'movement-mix', date: '2026-12-17', version: '2.19.31', category: 'Audio', title: 'Hear enemies approach', seconds: 6, audio: true,
     description: 'Your dry footsteps, rolls and grass rustle are 10% quieter. Listen as the Bandit approaches at the same pace. Nearby enemies now match your movement volume and fade gradually with distance.',
     note: 'Staged encounter at full speed · Music and ambience muted · No preview volume boost'
