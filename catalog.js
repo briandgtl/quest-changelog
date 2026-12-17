@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'bow-under-quiver', date: '2026-12-17', version: '2.12.2', category: 'Weapons', title: 'Ranger longbows', seconds: 5,
+    description: 'The Ranger now carries the longbow under the quiver. Watch the quiver tilt as the bow slides free. Crossbows have been removed. In existing saves they become longbows with the same rarity, upgrades and bonuses.',
+    note: 'Staged gameplay at full speed · Rear and side views of the Ranger drawing and stowing a longbow'
+  },
+  {
     id: 'mirras-market', date: '2026-12-17', version: '2.12.1', category: 'World', title: 'Everyday goods at Mirra’s', seconds: 4,
     description: 'Look for loaves and apples in wicker baskets, grain sacks by the door and rolls of cloth beneath the window. Mirra keeps cheese on the counter and vegetables beside the cauldron. These displays are decorative. Her stock and prices stay the same.',
     note: 'Staged gameplay at full speed · Inside Mirra’s Provisions'
