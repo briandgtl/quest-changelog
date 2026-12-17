@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-board', date: '2026-12-17', version: '2.19.29', category: 'World', title: 'Graymore bounty board', seconds: 5,
+    description: 'The notices now face northeast along the walkway to Graymore Keep. Approach from the gate side to view bounties.',
+    note: 'Staged approach at full speed · Camera facing back down the walkway'
+  },
+  {
     id: 'grass-rustle', date: '2026-12-17', version: '2.19.28', category: 'Audio', title: 'Rustling grass', seconds: 6, audio: true,
     description: 'Listen as you brush through the grass, then stop and hear a Bandit approach. The rustle gets softer with distance and fades when you reach a clear path.',
     note: 'Staged encounter at full speed · Music and ambience muted · Effects boosted equally for the preview'
