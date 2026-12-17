@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'retro-footfalls', date: '2026-12-17', version: '2.19.18', category: 'Audio', title: 'Retro footsteps', seconds: 9, audio: true,
+    description: 'Boots and paws have a lower, softer sound that fits the thud when you bump into a wall. Listen for the difference between cloth, leather and plate on the same stretch of stone.',
+    note: 'Staged gameplay at full speed · Music and ambience muted · All three takes boosted equally for comparison'
+  },
+  {
     id: 'soft-armor-steps', date: '2026-12-17', version: '2.19.16', category: 'Audio', title: 'A softer tread', seconds: 9, audio: true,
     description: 'Hear cloth, leather and plate on the same cobblestones. Cloth has a soft rustle, leather a muted creak and plate a faint metallic tick. Puddles keep their familiar splash.',
     note: 'Staged gameplay at full speed · Music and ambience muted · All three recordings boosted equally for comparison'
