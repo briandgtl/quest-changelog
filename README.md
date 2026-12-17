@@ -2,7 +2,21 @@
 
 [Open the playable gallery](https://briandgtl.github.io/quest-changelog/)
 
-Browse the complete change history, sort it in either direction, or narrow the list by category, version, or search term. Choose **Classes** to see each hero’s attacks and abilities. Sound previews wait for you to press play. Use **Copy link** to share a selection like [the two-handed axe and hammer draw](https://briandgtl.github.io/quest-changelog/#heavy-draw) or [the six-class grip update](https://briandgtl.github.io/quest-changelog/#class-grips).
+In **By version**, expand a release to see its changes grouped by category. Each category shows a count and opens automatically. Collapse a category to skip it, or use **Expand all** to see the entire list. Choose **Timeline** for the full chronological history. Both views support search, category filters and sorting.
+
+Choose **Classes** to see each hero’s attacks and abilities. Sound previews wait for you to press play. Use **Copy link** to share a selection like [the two-handed axe and hammer draw](https://briandgtl.github.io/quest-changelog/#heavy-draw) or [the six-class grip update](https://briandgtl.github.io/quest-changelog/#class-grips).
+
+## Game versions
+
+Quest uses `X.Y.Z`. Each example starts from `2.1.8`.
+
+| Level | What changes | Next version |
+| --- | --- | --- |
+| X · Major | Foundational technical leaps, core system overhauls, or lore that redefines the game world or main story | `3.0.0` |
+| Y · Feature | Major graphical or technical improvements, geography changes, new regions or quest lines, and new or reworked classes or abilities | `2.2.0` |
+| Z · Patch | Animation, rigging, grip and clipping fixes, balance tweaks such as a 10% cooldown reduction, bug fixes, and visual or audio polish | `2.1.9` |
+
+For a change that spans levels, increment the highest applicable number once and reset the numbers to its right to zero. A patch after `2.1.9` is `2.1.10`. Gallery and documentation updates leave the game version unchanged.
 
 ## Updating the gallery
 

@@ -83,24 +83,35 @@ aside{display:flex;flex-direction:column;min-width:0}
 #toggleAll{color:var(--gold);padding:0 5px}
 .switch button:hover,#toggleAll:hover{color:#fff2d6}
 .showcaseTitle{font-size:1.3rem;margin:14px 4px 6px;color:var(--pale)}
-.release{margin-bottom:7px;border:1px solid #503033;border-radius:5px;background:#180f12}
-.release summary{list-style:none;min-height:48px;gap:12px;cursor:pointer;padding:8px 13px;color:#dbc5b4;background:linear-gradient(105deg,#30191e,#201417);border-radius:4px;position:sticky;top:0;z-index:1}
+.release{--version-height:max(48px,1.6rem + 16px);margin-bottom:7px;border:1px solid #503033;border-radius:5px;background:#180f12}
+.release summary{list-style:none;cursor:pointer;position:sticky;touch-action:manipulation}
+.release>summary{min-height:var(--version-height);gap:12px;padding:8px 13px;color:#dbc5b4;background:linear-gradient(105deg,#30191e,#201417);border-radius:4px;top:0;z-index:2}
 .release summary::-webkit-details-marker{display:none}
 .release summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .release summary:hover{background:#3b1b20}
-.release summary::before{content:"";width:7px;height:7px;flex:none;border:2px solid var(--gold);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.release>summary::before,.category summary::after{content:"";width:7px;height:7px;flex:none;border:2px solid var(--gold);border-width:0 2px 2px 0;transform:rotate(-45deg)}
 .release[open]>summary{border-radius:4px 4px 0 0;box-shadow:0 1px #734035;background:linear-gradient(105deg,#50151e,#2d1419)}
-.release[open]>summary::before{transform:translate(2px,-2px) rotate(45deg)}
+.release[open]>summary::before,.category[open]>summary::after{transform:translate(2px,-2px) rotate(45deg)}
 .release summary strong{color:var(--pale);font-size:1.02rem;font-variant-numeric:tabular-nums}
 .release .total{font-size:.855rem;margin-left:auto}
 .release:has([aria-current=true]){border-color:#b47144}
 .badges{gap:3px}
 .badges img{width:18px;height:18px;image-rendering:pixelated}
+.category summary{top:var(--version-height);z-index:1;gap:12px;padding:0 17px 0 12px;min-height:40px;background:#291a1b;box-shadow:inset 0 -1px #543030}
+.category summary:hover{background:#392225}
+.category h3{display:flex;align-items:center;flex:1;gap:9px;color:var(--gold);font:650 .91rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.category h3 img{width:20px;height:20px;image-rendering:pixelated}
+.category h3::before{content:"";order:1;flex:1;height:1px;background:linear-gradient(90deg,#795232,#49302b)}
+.subtotal{order:2;color:#cfbba9;font-size:.78rem;font-weight:500}
+.category summary::after{width:6px;height:6px;border-color:#ce9c60}
+.category:has([aria-current=true]) summary{background:#342021}
+.category .rowmeta .kind,.category .rowmeta .kind+.dot{display:none}
+.category .row{scroll-margin-top:42px}
 .release .row:last-child:not([aria-current=true]){border-bottom-color:transparent}
 .release .row[aria-current=true]{border-radius:0;border-color:transparent}
 @media(max-width:1130px){.switch button{padding-inline:8px}.switch svg{display:none}}
-@media(max-width:850px){.switch button,#toggleAll{min-height:40px}.release summary{min-height:51px}}
-@media(max-width:375px){.switch button,#toggleAll{font-size:.8125rem}.release summary{gap:9px;padding-inline:10px}.badges img{width:16px;height:16px}}
+@media(max-width:850px){.switch button,#toggleAll{min-height:40px}.release{--version-height:max(51px,1.6rem + 16px)}.category summary{min-height:44px}}
+@media(max-width:375px){.switch button,#toggleAll{font-size:.8125rem}.release>summary{gap:9px;padding-inline:10px}.badges img{width:16px;height:16px}}
 #feed{overflow-y:auto;max-height:max(330px,calc(100dvh - 313px));scrollbar-width:thin;scrollbar-color:#744037 transparent;padding:0 8px 5px 3px;overscroll-behavior:contain;scroll-padding-top:52px}
 .release .row:focus-visible{outline-offset:-3px}
 .row{position:relative;text-align:left;width:100%;gap:14px;min-height:89px;padding:11px 10px;border:1px solid transparent;border-bottom-color:#432a2a}
@@ -187,6 +198,7 @@ const $=selector=>document.querySelector(selector)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
 const types={'All changes':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAATFJREFUOI2Vk79Lw0AYhp8Uh4i1Lg7FoouIFITgLBSxoNDFTQRxFuzgkNG/IaP+A12KmyABhzicOMdgwcHNECm1CNqUZhB0uja/re92d+/73Hd33ymENDe7+MM/NBz1FSUe9jvNqcLFjQsAlEj44x7e2niWmAqyfvbEjBz4nSZe6xSAhbtSakDYPdzqgOXnedzqAGACkHKMgNpmCWH3EoBW4Zvt2FwCIKXpKpV6DQDPEjhGkOrLBACwdCiLz7TkAuSd5KmQtSBLdowgs/xcQBiSp8QRNF3lky+0HTVh1gAoQgNcM/aMniWoHF/+uWO80caAG/Odk3o74ffPHxF2j4a5m8qLtLKxV04YjtTVcQeGpd92J4AwJK7u/hbl6weuVtY4eH2JrEV+Y5rSoMNRP5L5BZ4LZenIe43pAAAAAElFTkSuQmCC',Combat:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAQ5JREFUOI1jZCABcHOK/CdFPYZmbk6R//+/X///7tv//+++/f/PzSnyn4kUm7+8O8zw/r8GAwMDA8Ou03cZGBgYGFhwOfHr9zeM+DTv2XIAhxPv1v+HsbE5e8XBO/9TSufA5VC88OXdYRQal83Lp1SguBLFBU9mORJlM9aAQnY+sZoxYuHmRF3inY1uAI/OVAjj2QqGXafvEtSM1Rswr4Q8uoQSHrj0oMQ1zAtbtr1mYGBgYEjvDWZ4uvcQg3r+ZdwuQLZ1RoDO/whN0//IMfL/bj3cJdhcwMLAwMDw5Uo2w9O9hxgO3ORk2PzgPlwSYvNlhl53Cfz+fjLL8f+MAB2s/kVOkVjDAF2CYEijAQCVkvaZ4wJDKAAAAABJRU5ErkJggg==',Weapons:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAO1JREFUOI1jYKAQMOKT5OYU+Y9N/Ov3N3B9OA2Aaf5yJZvh6d5DcHH1/MsohmA1AF2zdOw0hpWnWOHyyR4WcEOYcLkAl+Y9Ww4wROZ0wPk4DcClGR2w4DJgy7bXDALqrCgaG1SXwuWWQ9XhDYNedwkGBgYGBh8vUQZpZzt4YEo72zHw6Exl+Pr9DSOGC2Cab07URXGNDwPESwwMDAxPF2fB5RjxaYbZBAO97hIMAoUbUGKBEZfmLdteMxTvfAFXiJ6oUNIBIc3YwgkG4GHw5Uo2w8zitQwMDAxEa2ZgQEoHsBAmRTOGF2CAWM1UAQD0gn4hIu3AXwAAAABJRU5ErkJggg==',Movement:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAANtJREFUOI1jYKAQMBJSwM0p8h/G/vr9DYZ6JmJsuTlRF8MwFBdgk0AGX65kMzzde4hBPf8yhksYYZo9b+7D64rVv9diNYSRm1Pkv+fNfQwXl6zHqflW+D84G2YIzAAWBgYGhotL1jM8a56M2/pwVC8gA0ZsoYweJjcn6mL1P1bAzSnyn5tT5P+TWY7/YWwYxqaeBV0zzEZpZzsGBgZUJ6Mb8vX7G0ZGXJpDWYPxunS7uhPD1+9vGFFcgLAZEm1qKwmnM5wu4NGZSlAzRoCiByBBExiwZCZCmYfqAABj027jlkfWbQAAAABJRU5ErkJggg==',World:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAXtJREFUOI19ks1LAlEUxX/aB5iSQRJFVIuUoFIicisDiSvXbvsTahVBC23RXqGgRa6DdtEsRKcYjEAyMLSNiIuKWqQSQWFBYAt500zOeOEx79xz3uHeO9eGRTgdno4V99lu2sR90EoEUE35cV+Oki+9arnYY82g6WsA4NpfIbR7B8Dk2XUPb2qgL9+1fMjprE/j9OUDGID+cTXl13ILmxVrA7NhVVN+ptdDGn6+yBtM9GEHeGo10H8B3qYS2hEh+HSmoN3tANlinadWg2yxbnBfmvEasNABbMfTAAwMD40knGNeOi43iqxi//ohttpmKLDBw7uTnFpCGq+Qf1nk43uQnFri/PiIiTkv9zdKdwbpTAGASHDetM//VQAossrJwU73NyqySjgqkS3WUWS1r0E4KhmwYQ9EBYqsslZLavlb3xbhqEQkON8zp55FEo/3rtpaLk4SRTZv0a4HYrJWIXh9mzanw9MJBKQecbn8JzLjhcZ0E0V8tpt9eYBfjaaSJQHyrlQAAAAASUVORK5CYII=',Interface:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAU5JREFUOI2lkr9LQlEUxz9PHBJr0wYfjiENUf0DDrmJWxAuLS2CDg6O/QMtDi1BU4OLBW0iNLS8aDbzQUhboYgvgupFb7Phea/3Pl9h9J3OPed8z/2eHwZTxGOJCX/E59eLYahk164sRBxcW2SqPQAiwunaFUgVf2dO4622Q/94A4CoWhUszFxWvoUtcxplaQsF0aDDtbOQKmLmwkWIPPBnEBUGzGYxaJRptR2ZWMgnNTUiX1Og9mnmoPSDgiDmC+D3ryoo1Xe1eDyWmAgVRjAQtkr38A4AqzNms7ZEptqTbURUsmhBw31cmtntVbp1TwtHVLJrV2DY1H8/v2X57Ii3nXesznhOnZyB+3oDw+b0HmZoeQ7prQMAntc/qF2NwgsIsrl/It8ABSy6Dx57T49csAaMwtd4WrukkE9q1wb+2aZZmZMuoB3QolAV/BvfuHGF5l6k2DAAAAAASUVORK5CYII=',Audio:'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22%23241121%22%20d%3D%22M1%205h3V4h1V3h1V2h3v12H6v-1H5v-1H4v-1H1z%22%2F%3E%3Cpath%20fill%3D%22%23ffdd7f%22%20d%3D%22M2%206h4V5h1V4h1v8H7v-1H6v-1H2zM10%206h1v4h-1zm2-2h1v1h1v6h-1v1h-1v-2h1V6h-1z%22%2F%3E%3Cpath%20fill%3D%22%23c52131%22%20d%3D%22M2%206h2v4H2z%22%2F%3E%3C%2Fsvg%3E',Classes:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAZlJREFUOI2Nk88rg3Ecx19bu6xdyJz8aDJJmtphLs+sFcmBdiLlyhmJOJH/YCUnTopxoSxNUfYt5aCemnZ42kQrWpsU+XFRXweeb56HB5/L8/38eL2/n8+n5+vCwXxev3TKATy/3rkAXL+B5YSm4kKvqPNIqaBE3D/BT5tzChZ6xQJvuN/YaW5TvscOlxMaT9unChopFTCSIQDaJy8YCrRYOvZ8dcoJDaFX2HC/sV+6wkiGMAjR0BsDwEh+iGATUR34vH452hGRPq9fprJFef8iZSpblPJyUaayRTk+uybHZ9ekWQugdmBudf/6ivXMGf2R1u+3fFpXV1yd3fbkX7DdPPZA1JigtjH2xRfQvUr0eILo5/LThSozOQeB9EGVQQSRhZKK3famLP5ij9d5hJrpPZYKYwSCYTR915LT9F0CwTDnbVPOI5jz50WGm+FlAG6Oxcd3eJnO2ICl/puAaWbhdVEnfVC1xPIi4zxCU109R+kT+gbj5EWGx5cHZg7LBIJhBedyJz8LmP/C1sq8U2MKdnyN8P+nDPAOR2epwNl/qv0AAAAASUVORK5CYII='}
 const all=[...changes,...classes]
+const categoryOrder=Object.keys(types)
 const day=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})
 const onPhone=()=>matchMedia('(max-width:850px)').matches
 const label=c=>c.version?'v'+c.version:''
@@ -210,12 +222,13 @@ function selectClip(clip,user=false){
  $('#next').disabled=i>=visible.length-1
  for(const btn of feed.querySelectorAll('.row'))btn.setAttribute('aria-current',String(btn.dataset.id===clip.id))
  const selected=feed.querySelector('[aria-current=true]')
- const group=selected?.closest('details')
- if(group)group.open=true
+ const release=selected?.closest('.release'),section=selected?.closest('.category')
+ if(release)release.open=true
+ if(section)section.open=true
  updateToggle()
  if(selected&&!onPhone()){
    const box=selected.getBoundingClientRect(),view=feed.getBoundingClientRect()
-   const inset=group?group.querySelector('summary').offsetHeight:0
+   const inset=release?release.querySelector('summary').offsetHeight+section.querySelector('summary').offsetHeight:0
    if(box.top<view.top+inset||box.bottom>view.bottom)feed.scrollTop+=box.top-view.top-inset-5
  }
  if(user){
@@ -263,7 +276,7 @@ function clipRow(clip){
  thumb.append(img,el('span','runtime',Math.floor(clip.seconds/60)+':'+String(clip.seconds%60).padStart(2,'0')))
  const text=el('span','rowcopy'),meta=el('span','rowmeta')
  if(clip.version)meta.append(el('span','version',label(clip)),el('i','dot'))
- meta.append(el('span',null,clip.category==='Classes'?'Class showcase':clip.category))
+ meta.append(el('span','kind',clip.category==='Classes'?'Class showcase':clip.category))
  const when=el('time',null,day(clip.date))
  when.dateTime=clip.date
  meta.append(el('i','dot'),when)
@@ -272,30 +285,48 @@ function clipRow(clip){
  btn.onclick=()=>selectClip(clip,true)
  return btn
 }
+function groupBy(items,key){
+ const groups=new Map()
+ for(const item of items){
+   const name=item[key]
+   if(!groups.has(name))groups.set(name,[])
+   groups.get(name).push(item)
+ }
+ return groups
+}
+function changeCount(n){
+ return n+(n===1?' change':' changes')
+}
 function addRelease(version,items,open){
  const group=el('details','release'),header=el('summary'),icons=el('span','badges')
  group.open=open
- for(const name of new Set(items.map(c=>c.category))){
+ header.append(el('strong',null,'v'+version),icons,el('span','total',changeCount(items.length)))
+ group.append(header)
+ for(const [name,clips] of groupBy(items,'category')){
    const icon=el('img')
    icon.alt=''
-   icon.title=name
    icon.src=types[name]
+   const section=el('details','category'),summary=el('summary'),heading=el('h3')
+   section.open=true
+   heading.append(icon.cloneNode(),name,el('span','subtotal',changeCount(clips.length)))
+   icon.title=name
    icons.append(icon)
+   summary.append(heading)
+   section.append(summary,...clips.map(clipRow))
+   group.append(section)
  }
- const total=items.length+(items.length===1?' change':' changes')
- header.append(el('strong',null,'v'+version),icons,el('span','total',total))
- group.append(header,...items.map(clipRow))
  feed.append(group)
 }
 function updateToggle(){
  const toggle=$('#toggleAll')
- toggle.hidden=!feed.querySelector('details')
+ toggle.hidden=!feed.querySelector('.release')
  toggle.textContent=feed.querySelector('details:not([open])')?'Expand all':'Collapse all'
 }
 feed.addEventListener('toggle',updateToggle,true)
 $('#toggleAll').onclick=()=>{
  const expand=!!feed.querySelector('details:not([open])')
- for(const group of feed.querySelectorAll('details'))group.open=expand
+ for(const group of feed.querySelectorAll('.release'))group.open=expand
+ for(const section of feed.querySelectorAll('.category'))section.open=true
  updateToggle()
 }
 function setView(grouped){
@@ -318,8 +349,13 @@ function draw(preferred,update=false){
  const entries=changes.filter(c=>(category==='All changes'||category===c.category)&&matches(c))
  const searchClasses=category==='All changes'&&query&&!words.some(isVersion)
  const showcases=classTab||searchClasses?classes.filter(matches):[]
- if(grouped)entries.sort((a,b)=>versionSort.compare(b.version,a.version))
- if($('#order').value==='old')entries.reverse()
+ const oldest=$('#order').value==='old'
+ if(oldest)entries.reverse()
+ // Keep the player and the list in the same order. Stable sorting retains
+ // the requested chronology inside each category in both directions.
+ if(grouped)entries.sort((a,b)=>
+   (oldest?1:-1)*versionSort.compare(a.version,b.version)||
+   categoryOrder.indexOf(a.category)-categoryOrder.indexOf(b.category))
  visible=[...entries,...showcases]
  for(const b of $('.filters').children)b.setAttribute('aria-pressed',String(b.textContent===category))
  $('.order').hidden=classTab
@@ -334,12 +370,7 @@ function draw(preferred,update=false){
  feed.replaceChildren()
  if(!visible.length){video.pause();current=null;document.title='No matches · Quest';return}
  if(grouped){
-   const releases=new Map()
-   for(const clip of entries){
-     if(!releases.has(clip.version))releases.set(clip.version,[])
-     releases.get(clip.version).push(clip)
-   }
-   for(const [version,items] of releases)addRelease(version,items,!!query)
+   for(const [version,items] of groupBy(entries,'version'))addRelease(version,items,!!query)
  }else feed.append(...entries.map(clipRow))
  if(showcases.length&&!classTab)feed.append(el('h3','showcaseTitle','Class showcases'))
  feed.append(...showcases.map(clipRow))
