@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'frame-rate-limit', date: '2026-12-16', version: '2.10.2', category: 'Interface', title: '60 FPS limit', seconds: 6,
+    description: 'Quest now caps rendering at 60 frames per second from launch. Pause to see the limit under Quick Settings. Press F3 during play to check your current frame rate.',
+    note: 'Staged gameplay at full speed · The Crown Acres'
+  },
+  {
+    id: 'graymore-roof', date: '2026-12-16', version: '2.10.1', category: 'World', title: 'A clear view of Graymore Keep', seconds: 6,
+    description: 'Tall buildings stay intact as they enter the frame. Watch the battlements and flagpole come into view together while the gold outline tracks the hero behind the keep.',
+    note: 'Staged gameplay at full speed · The Crown Acres in fog'
+  },
+  {
     id: 'banishment-clearing', date: '2026-12-16', version: '2.10.0', category: 'World', title: 'The clearing at Karatak’s Banishment', seconds: 6,
     description: 'The forest stops 66.6 metres from the center of the crater in Old Hollow. Look for the glowing cracks through the mist and green smoke from the scarred trunks at the forest edge.',
     note: 'Staged gameplay at full speed · Two views of the impact site'
