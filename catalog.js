@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hall-light', date: '2026-12-17', version: '2.19.12', category: 'World', title: 'Daylight in the Great Hall', seconds: 10,
+    description: 'The view through Graymore’s arched windows changes with the sun and clouds outside. Watch the light fade across the throne and the lion banners as candlelight takes over.',
+    note: 'Staged time-lapse inside the locked hall · One full day in ten seconds at 180× speed'
+  },
+  {
+    id: 'grounded-steps', date: '2026-12-17', version: '2.19.12', category: 'Movement', title: 'Sure footing on stone steps', seconds: 12,
+    description: 'Boots now land on raised doorsteps and follow individual treads up and down stairs. The stone railings and landing posts along Thelm’s harbor descent also stop movement at their visible edges.',
+    note: 'Staged gameplay at full speed · Henry’s farmhouse, Thelm’s harbor and the steps inside the locked Great Hall'
+  },
+  {
     id: 'roadside-grass', date: '2026-12-17', version: '2.19.11', category: 'World', title: 'Grass along the road', seconds: 5,
     description: 'Short tufts now grow right up to the dirt in uneven patches, leaving the worn centre of the road clear.',
     note: 'Staged gameplay at full speed'
