@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'direct-daggers', date: '2026-12-17', version: '2.19.46', category: 'Weapons', title: 'Daggers sit flush at the hips', seconds: 4,
+    description: 'Both dagger guards tuck directly into the waistband. The grips point forward and the blades angle back along your hips.',
+    note: 'Staged at full speed · Close-up of the Rogue drawing and sheathing both daggers'
+  },
+  {
     id: 'dagger-fit', date: '2026-12-17', version: '2.19.45', category: 'Weapons', title: 'Draw and attack with one tap', seconds: 9,
     description: 'Press X on the keyboard or D-pad Right to draw or sheathe. Tap Attack once from sheathed to strike or shoot. Paired daggers now fasten to the belt and have 15% shorter hilts. Hold LT/L2 and press D-pad Right to cycle nearby interactions.',
     note: 'Staged at full speed · A manual draw and return, then one attack tap with the daggers sheathed'
