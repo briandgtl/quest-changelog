@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'roadside-grass', date: '2026-12-17', version: '2.19.11', category: 'World', title: 'Grass along the road', seconds: 5,
+    description: 'Short tufts now grow right up to the dirt in uneven patches, leaving the worn centre of the road clear.',
+    note: 'Staged gameplay at full speed'
+  },
+  {
     id: 'graymore-standards', date: '2026-12-17', version: '2.19.9', category: 'World', title: 'Lion banners at Graymore', seconds: 12,
     description: 'Follow the gold lions up the hill to Graymore’s Great Hall. The tower banners and roadside standards now match the tapestries inside. Look for the shorter tail with a single curve on the throne room carpet and in the illustrated prologue, too.',
     note: 'Staged gameplay at full speed · Tower, approach, gate, tapestry and carpet inside the locked hall'
