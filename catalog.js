@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'upright-grips', date: '2026-12-17', version: '2.14.1', category: 'Weapons', title: 'Back to an upright guard', seconds: 16,
+    description: 'The Mage keeps the staff upright between spells. Watch both of the Paladin’s hands follow the hammer through a strike, then see how the Rogue and Ranger bring their weapons back to guard.',
+    note: 'Staged gameplay at full speed · Staff, war hammer, paired daggers and longbow'
+  },
+  {
+    id: 'living-stride', date: '2026-12-17', version: '2.14.1', category: 'Movement', title: 'From a walk to a sprint', seconds: 8,
+    description: 'As the Rogue picks up speed, the heels lift higher and the arms swing farther. The Warrior steps into a rising backhand, turns through a second cut and settles behind the shield.',
+    note: 'Staged gameplay at full speed · Rogue and Warrior'
+  },
+  {
     id: 'gold-in-the-grass', date: '2026-12-17', version: '2.13.3', category: 'Movement', title: 'Gold in the grass', seconds: 4,
     description: 'The gold movement ring is 20% thicker. Tall grass bends along the rim so you can see where you clicked. The ring follows the slope and slips under your boots as you arrive.',
     note: 'Staged gameplay at half speed · Level ground and a hillside in v2.14.0'
