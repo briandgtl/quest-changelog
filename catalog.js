@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'shared-hotbar', date: '2026-12-17', version: '2.19.15', category: 'Interface', title: 'One hotbar for keyboard and gamepad', seconds: 5,
+    description: 'Switch from keyboard and mouse to a controller and the button labels change in place. Skills and potions stay in the same slots, with no extra panel above the bar.',
+    note: 'Staged gameplay at full speed · Keyboard to gamepad halfway through'
+  },
+  {
     id: 'acres-music', date: '2026-12-17', version: '2.19.14', category: 'Audio', title: 'A quieter Crown Acres', seconds: 10, audio: true,
     description: 'The lute and strings carry the opening and grasslands theme without the repeating high flute phrase.',
     note: 'Staged gameplay at full speed · Isolated game score · Tap play for sound'
