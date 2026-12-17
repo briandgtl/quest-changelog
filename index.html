@@ -151,6 +151,11 @@ aside{display:flex;flex-direction:column;min-width:0}
  .rowtitle{font-size:.95rem}.rowmeta{font-size:.76rem}.jump{font-size:.79rem}.rowcopy{gap:4px}.listhead{scroll-margin-top:10px}
 }
 @media(max-width:375px){.brand h1{font-size:1.13rem}.wordmark{width:94px}.tool{font-size:.76rem;padding-inline:6px}.jump svg{display:none}.filter{font-size:.72rem}.thumb{width:80px}.row{gap:10px}.brand{gap:9px}}
+.about{border-bottom:1px solid var(--line)}
+.about summary{cursor:pointer;color:var(--pale);font:1.2rem/1.4 Georgia,serif;padding:12px 0}
+.about summary:focus-visible{outline:2px solid var(--gold)}
+.about span{display:inline-block;margin-left:12px;color:var(--gold);font:600 .82rem/1.5 system-ui,sans-serif}
+.about p{max-width:70ch;margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -162,6 +167,11 @@ aside{display:flex;flex-direction:column;min-width:0}
  </div></div>
  <div class="ribbon"><nav class="filters wrap" aria-label="Filter by category"></nav></div>
 </header>
+<details class="about wrap">
+ <summary>About Quest <span>Work in progress</span></summary>
+ <p>Quest is a 3D action RPG set in Andar, where people are vanishing in their sleep. Choose a class, explore villages and ports, and battle enemies in real time as you investigate the disappearances.</p>
+ <p>Quest is still in development. The clips below show how the world, story and combat change from one version to the next.</p>
+</details>
 <main class="wrap">
  <section id="player" aria-labelledby="title">
   <div class="stage"><i class="corner"></i><i class="corner"></i><i class="corner"></i><i class="corner"></i>
