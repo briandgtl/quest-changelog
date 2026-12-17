@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pixel-warnings', date: '2026-12-17', version: '2.19.39', category: 'Combat', title: '32-bit combat markers', seconds: 7,
+    description: 'Dark outlines and bright pixel bands separate the red target ring from orange attack cones, leap circles and ranged aim lines. A teal flash marks the perfect dodge window.',
+    note: 'Staged wolf attacks · One-third speed'
+  },
+  {
+    id: 'wolf-charge', date: '2026-12-17', version: '2.19.39', category: 'Combat', title: 'A crouch before the pounce', seconds: 7,
+    description: 'Wolves sink onto their haunches, spring forward with their front paws outstretched and dip their shoulders as they land. Watch for the crouch before the bite.',
+    note: 'Staged wolf leap · Full speed, then one-third speed'
+  },
+  {
     id: 'natural-stride', date: '2026-12-17', version: '2.19.38', category: 'Movement', title: 'A more natural stride', seconds: 10,
     description: 'Humans keep their elbows closer to their sides and swing their hands forward and back as they walk. Their hips shift less from side to side. Rangers shorten the backswing just enough to clear a stowed bow.',
     note: 'Six classes at full speed · Front, side and rear views, then a run'
