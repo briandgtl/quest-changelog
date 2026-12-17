@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wall-thud', date: '2026-12-16', version: '2.11.2', category: 'Audio', title: 'A thud against the wall', seconds: 6, audio: true,
+    description: 'Listen for a low, pixelated thud as you bump into the farmhouse wall and the smith’s counter. Each impact sounds once, even if you keep pushing.',
+    note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
+  },
+  {
     id: 'graymore-great-hall', date: '2026-12-16', version: '2.11.1', category: 'World', title: 'Inside the Great Hall', seconds: 10,
     description: 'The vision and the isometric hall share the same throne room. Follow the blue carpet past the lion banners to the cobwebbed throne. The only windows look out over the hills behind the keep.',
     note: 'Opening vision and staged interior walkthrough at full speed · The door is locked in normal play'
