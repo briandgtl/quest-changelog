@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'fitted-back-draws', date: '2026-12-17', version: '2.17.1', category: 'Weapons', title: 'From the back into guard', seconds: 15,
+    description: 'Watch the Warrior and Paladin reach over a shoulder for a sword or swing a heavy haft around the hip. The leather straps follow the coat on the run and give as the hand closes.',
+    note: 'Staged gameplay at full speed · Rear and side views of six sword, axe and hammer setups'
+  },
+  {
+    id: 'belts-and-bows', date: '2026-12-17', version: '2.17.1', category: 'Weapons', title: 'Rear belt, longbow and crossed blades', seconds: 15,
+    description: 'The Rogue draws both knives from the back of the belt. The Ranger slides the bow out from under the quiver. The Mage’s staff and wand sit clear of the hat, and the Necro-Knight’s crossed blades rest in separate straps.',
+    note: 'Staged gameplay at full speed · Staff, wand, paired daggers, bow, scythe and dual runeblades'
+  },
+  {
     id: 'shared-humanoids', date: '2026-12-17', version: '2.17.0', category: 'Movement', title: 'A shared stride across Andar', seconds: 12,
     description: 'Townspeople and humanoid foes now use the same body proportions, turns, stops and foot placement as your hero. Watch a bandit guard swing a sword and a scout strike with paired daggers using the Warrior and Rogue attacks.',
     note: 'Staged gameplay at full speed · Orren, a Graymore patrol and two bandit encounters'
