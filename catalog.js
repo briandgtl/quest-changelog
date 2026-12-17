@@ -1,6 +1,26 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'fitted-plate', date: '2026-12-17', version: '2.12.0', category: 'World', title: 'Fitted plate at Odo’s', seconds: 3,
+    description: 'The suit on Odo’s blue dais now has a tapered breastplate, overlapping shoulder plates and a narrow visor. Look for the separate knee guards and cuffs beneath the gold trim.',
+    note: 'Staged gameplay at full speed · Close-up of the armour display'
+  },
+  {
+    id: 'armoury-weapons', date: '2026-12-17', version: '2.12.0', category: 'Weapons', title: 'Armoury weapons', seconds: 14,
+    description: 'Carry the armoury’s bright steel, gold fittings and leather grips into battle. All 13 weapon types share the new finish, from the flared blades on the greatswords to the gem settings on staves and wands.',
+    note: 'Staged gameplay at full speed · Seven pairs across all six classes'
+  },
+  {
+    id: 'steady-recovery', date: '2026-12-17', version: '2.12.0', category: 'Combat', title: 'Health between fights', seconds: 6,
+    description: 'Recover 1% of your maximum health each full second out of combat, indoors or out. Watch the heart climb from 50 to 55 on a hero with 100 maximum health.',
+    note: 'Staged gameplay at full speed · Close-up of the health counter'
+  },
+  {
+    id: 'shops-of-andar', date: '2026-12-17', version: '2.12.0', category: 'World', title: 'Inside the shops of Andar', seconds: 12,
+    description: 'Find blades by Bram’s glowing forge, shields and jewellery at Odo’s counter, and rows of potions beside Mirra’s copper still. Each merchant has a distinctive interior across all four trading towns.',
+    note: 'Staged gameplay at full speed · Smithy, armoury and provisions'
+  },
+  {
     id: 'back-holsters', date: '2026-12-16', version: '2.11.7', category: 'Weapons', title: 'Back holsters', seconds: 7,
     description: 'Leather straps hold stowed weapons close to your back as you turn and walk. The Ranger’s quiver sits against the coat, with the bow or crossbow clipped to it.',
     note: 'Staged gameplay at full speed · Side and rear views of six weapon styles'
