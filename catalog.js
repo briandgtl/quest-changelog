@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'scythe-sweep', date: '2026-12-16', version: '2.1.8', category: 'Combat', title: 'Scythe sweep clearance', seconds: 8,
+    description: 'The Necromancer now turns the scythe earlier and carries both hands forward. The long handle sweeps past the elbow and stays clear of the chest as the blade swings through.',
+    note: 'Staged practice · Both character models at half speed'
+  },
+  {
     id: 'longer-scythe-handle', date: '2026-12-16', version: '2.1.7', category: 'Weapons', title: 'Longer scythe handle', seconds: 8,
     description: 'The starter and white-tier scythes have a 12.5% longer wooden shaft. The extra length extends below the lower hand, keeping the same grip and attack reach.',
     note: 'In-game close-up · Staged practice at full speed'
