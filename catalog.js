@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'centered-target', date: '2026-12-17', version: '2.19.40', category: 'Combat', title: 'Red rings centered on targets', seconds: 8,
+    description: 'The red ring shares the center of the enemy selection hitbox. Watch it follow the wolf’s torso as the wolf crouches, leaps and lands.',
+    note: 'Staged wolf attacks · One-third speed'
+  },
+  {
     id: 'pixel-warnings', date: '2026-12-17', version: '2.19.39', category: 'Combat', title: '32-bit combat markers', seconds: 7,
     description: 'Dark outlines and bright pixel bands separate the red target ring from orange attack cones, leap circles and ranged aim lines. A teal flash marks the perfect dodge window.',
     note: 'Staged wolf attacks · One-third speed'
