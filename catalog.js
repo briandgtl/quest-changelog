@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'coast-gulls', date: '2026-12-17', version: '2.19.6', category: 'World', title: 'Gulls over the coast', seconds: 12,
+    description: 'Watch for black-tipped wings over Thelm’s piers, the mainland cliffs and Eclipse Island. Small flocks bank, glide and beat their wings in the daylight. They disappear at night and when motion is off.',
+    note: 'Staged gameplay at full speed · Following the gulls across Thelm’s harbor'
+  },
+  {
     id: 'thelm-shipwright', date: '2026-12-17', version: '2.19.5', category: 'World', title: 'A closer look at Thelm’s boats', seconds: 12,
     description: 'The flagship’s arched windows follow the hull, and its wheel now clears the blue sail. Brass rails trace the cutters’ bows. Each rowboat carries a pair of tapered oars across fitted benches.',
     note: 'Staged gameplay at full speed · Flagship, stern gallery, cutter and rowboat'
