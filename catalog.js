@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thicker-gold-ring', date: '2026-12-17', version: '2.14.4', category: 'Movement', title: 'A thicker gold ring', seconds: 4,
+    description: 'The gold line around your destination is another 25% thicker. The circle keeps the same diameter and follows the ground through tall grass.',
+    note: 'Staged gameplay at half speed · A meadow and a close-up on a slope'
+  },
+  {
     id: 'coastal-foundations', date: '2026-12-17', version: '2.14.2', category: 'World', title: 'Steady ground on the coast', seconds: 4,
     description: 'The west coast lighthouses stand on level headlands. The ground stays flat under nearby cottages, towers and forts, then slopes back down to the sea.',
     note: 'Live title screen at full speed · West coast'
