@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-watch', date: '2026-12-17', version: '2.16.4', category: 'World', title: 'The Graymore watch', seconds: 9,
+    description: 'Five warriors wear the blue and gold of Graymore Keep. Talk to the sentries at the Great Hall and market well, or follow the lone guard patrolling the lower road. In Thelm, every guard is a paladin of the Order of Ehad.',
+    note: 'Staged gameplay at full speed · Great Hall, lower road and market'
+  },
+  {
     id: 'thelm-harbor-steps', date: '2026-12-17', version: '2.16.3', category: 'World', title: 'Thelm’s harbor steps', seconds: 18,
     description: 'Five short flights of stone steps link the upper town to the quay. The narrower staircase fits between the cliff gardens, with four level landings on the way down. Look for the same steps in the paintings of Thelm.',
     note: 'Staged gameplay at full speed · Harbor approach, full descent, city lookout and two prologue excerpts'
