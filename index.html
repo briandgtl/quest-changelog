@@ -7,7 +7,14 @@
 <title>Quest -Game Changelog</title>
 <meta property="og:title" content="Quest -Game Changelog">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://briandgtl.github.io/quest-changelog/quest-title.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="The Quest title screen above Graymore Keep and its crimson banners.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://briandgtl.github.io/quest-changelog/quest-title.png">
+<meta name="twitter:image:alt" content="The Quest title screen above Graymore Keep and its crimson banners.">
 <meta name="twitter:title" content="Quest -Game Changelog">
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAZlJREFUOI2Nk88rg3Ecx19bu6xdyJz8aDJJmtphLs+sFcmBdiLlyhmJOJH/YCUnTopxoSxNUfYt5aCemnZ42kQrWpsU+XFRXweeb56HB5/L8/38eL2/n8+n5+vCwXxev3TKATy/3rkAXL+B5YSm4kKvqPNIqaBE3D/BT5tzChZ6xQJvuN/YaW5TvscOlxMaT9unChopFTCSIQDaJy8YCrRYOvZ8dcoJDaFX2HC/sV+6wkiGMAjR0BsDwEh+iGATUR34vH452hGRPq9fprJFef8iZSpblPJyUaayRTk+uybHZ9ekWQugdmBudf/6ivXMGf2R1u+3fFpXV1yd3fbkX7DdPPZA1JigtjH2xRfQvUr0eILo5/LThSozOQeB9EGVQQSRhZKK3famLP5ij9d5hJrpPZYKYwSCYTR915LT9F0CwTDnbVPOI5jz50WGm+FlAG6Oxcd3eJnO2ICl/puAaWbhdVEnfVC1xPIi4zxCU109R+kT+gbj5EWGx5cHZg7LBIJhBedyJz8LmP/C1sq8U2MKdnyN8P+nDPAOR2epwNl/qv0AAAAASUVORK5CYII=">
 <style>
@@ -26,18 +33,23 @@ svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.13}
 .wrap{width:min(1420px,94%);margin:auto}
-.mast{background:linear-gradient(90deg,#30090f,#65131c 35%,#450e17 72%,#24090e);border-top:3px solid #dcad5e;border-bottom:1px solid #8c5131;position:relative}
-.mast:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(45deg,#0001 0 2px,transparent 2px 10px),repeating-linear-gradient(-45deg,#0001 0 2px,transparent 2px 10px);box-shadow:inset 0 -12px 32px #1b0308}
-.brandbar,.brand,.tools,.tool,.filters,.filter,.row,.listhead,.meta,.actions,.feedtitle,.navbtn,.empty,.jump{display:flex;align-items:center}
-.brandbar{min-height:98px;position:relative;justify-content:space-between;gap:30px}
-.brand{gap:24px;flex:none}
-.wordmark{width:178px;image-rendering:pixelated}
-.divider{height:48px;width:1px;background:linear-gradient(transparent,#e7af61,transparent);position:relative}
-.divider:after,.gem{content:"";display:block;width:7px;height:7px;transform:rotate(45deg);background:#a82a2b;border:1px solid var(--gold);box-shadow:0 0 0 2px #3b1014}
-.divider:after{position:absolute;top:20px;left:-4px}
-h1{font-size:clamp(27px,2.45vw,35px);color:#ffe1a1;letter-spacing:-.02em;text-shadow:0 2px #2c060b}
-.tools{gap:18px}
-.search{position:relative;min-width:280px;width:min(30vw,365px)}
+.mast{--opening-width:min(60vw,772px);--opening-height:clamp(176px,18.5vw,238px);background:linear-gradient(90deg,#30090f,#65131c 35%,#450e17 72%,#24090e);border-top:3px solid #dcad5e;border-bottom:1px solid #8c5131;position:relative}
+.mast:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(45deg,#0001 0 2px,transparent 2px 10px),repeating-linear-gradient(-45deg,#0001 0 2px,transparent 2px 10px)}
+.opening{position:absolute;width:var(--opening-width);height:var(--opening-height);left:50%;transform:translateX(-50%);overflow:hidden}
+.opening a,.opening img{display:block;width:100%;height:100%}
+.opening a:focus-visible{outline-offset:-4px}
+.opening img{object-fit:cover;object-position:50% 25%;image-rendering:pixelated;mask-image:linear-gradient(90deg,transparent,#000 22% 78%,transparent)}
+.opening img.still{object-position:50% 21%}
+#motion{position:absolute;right:11%;bottom:12px;background:#180b10d9;color:var(--pale);border:1px solid #dda250;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
+#motion:hover{background:#61131f}
+#motion svg{width:15px;height:15px;fill:currentColor;stroke:none}
+.brandbar,.tools,.tool,.filters,.filter,.row,.listhead,.meta,.actions,.feedtitle,.navbtn,.empty,.jump{display:flex;align-items:center}
+.brandbar{min-height:var(--opening-height);justify-content:space-between;pointer-events:none;position:relative}
+.brandbar>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:15px}
+.brand:before{content:"";width:9px;height:9px;transform:rotate(45deg);background:#a82a2b;border:1px solid var(--gold);box-shadow:0 0 0 3px #3b1014,0 0 0 4px #bd7f3e}
+h1{font-size:clamp(27px,2.58vw,38px);color:#ffe1a1;letter-spacing:-.02em;text-shadow:0 2px #2c060b}
+.search{position:relative;width:min(25vw,355px)}
 .search input{width:100%;background:#180b10ba;border:1px solid #99513c;box-shadow:inset 0 2px 5px #15030761;padding:10px 14px 10px 43px;height:44px;border-radius:6px;font-size:.96rem}
 .search input::placeholder{color:#cfb9a7}
 .search>svg{position:absolute;top:13px;left:14px;color:#e2b377}
@@ -136,10 +148,15 @@ aside{display:flex;flex-direction:column;min-width:0}
 .rowmeta time{font-size:.76rem}.rowmeta .version{font-weight:600;color:#e4ad69}
 .empty{grid-column:1/-1;flex-direction:column;gap:15px;text-align:center;padding:11vh 0}.empty h2{font-size:2rem}
 .jump{display:none}
-@media(max-width:1090px){.filter{padding-inline:6px;min-height:54px;font-size:.9rem}.filters{gap:9px}.filter img{width:20px;height:20px}.brandbar{min-height:87px}.thumb{width:90px}.row{gap:10px}.navbtn{display:none}#feedname{font-size:1.4rem}.tool{padding-inline:11px}}
+@media(max-width:1090px){.filter{padding-inline:6px;min-height:54px;font-size:.9rem}.filters{gap:9px}.filter img{width:20px;height:20px}.search{width:26vw}.thumb{width:90px}.row{gap:10px}.navbtn{display:none}#feedname{font-size:1.4rem}.tool{padding-inline:11px}}
 @media(min-width:851px) and (max-width:1000px){.filters{gap:4px}.filter{gap:4px;font-size:.84rem;padding-inline:4px}.filter img{width:18px;height:18px}}
 @media(max-width:850px){
- .wrap{width:93%}.brandbar{gap:10px}.wordmark{width:133.5px}.brand{gap:14px}.brand h1{font-size:26px}.search{min-width:230px}
+ .wrap{width:93%}
+ .mast{--opening-width:min(100%,640px);--opening-height:clamp(132px,40vw,204px)}
+ .opening{position:relative}
+ .brandbar{min-height:66px;gap:12px;pointer-events:auto}
+ .brand{gap:12px;margin-left:6px}.brand h1{font-size:26px}.search{width:42vw}
+ #motion{right:6%}
  #player{scroll-margin-top:12px}main{grid-template-columns:minmax(0,1fr);padding-top:22px;gap:26px}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
  .filter{margin:0!important;min-height:42px;padding:0 1px;font-size:.88rem}.filter:after{height:2px}.filter img{width:18px;height:18px}
  #feed{max-height:none;overflow:visible;padding:0}.thumb{width:108px}.row{min-height:80px;gap:14px}.meta{margin-top:17px}
@@ -147,14 +164,17 @@ aside{display:flex;flex-direction:column;min-width:0}
  .jump{display:flex;grid-column:2;grid-row:1;color:var(--gold);font-weight:600;font-size:.87rem;gap:4px;padding:7px 0}.jump svg{width:16px}#title{font-size:2rem}
 }
 @media(max-width:630px){
- .brandbar{display:grid;grid-template-columns:1fr auto;padding:8px 0 12px;gap:6px}.brand{gap:12px}.brand h1{font-size:1.36rem}.divider{height:33px}.divider:after{top:13px}.wordmark{width:115px}
+ .opening img{mask-image:linear-gradient(0deg,transparent,#000 15%)}
+ #motion{right:12px;bottom:14px}
+ .brandbar{display:grid;grid-template-columns:1fr auto;padding:4px 0 12px;gap:6px}
+ .brand h1{font-size:1.38rem}.brand:before{width:7px;height:7px}
  .tools{grid-column:1/-1;grid-row:2}.search{width:100%}.search input{height:39px;font-size:1rem}.search>svg{top:10px}
  .filter{flex-direction:column;gap:3px;min-height:55px;font-size:.8rem}.filter img{height:21px;width:21px}.filters{padding:2px 0}
  .wrap{width:92%}.stage{padding:3px}.meta{gap:8px;font-size:.8rem}.actions{gap:7px}.tool{gap:5px;padding:7px 9px;font-size:.82rem}.tool svg{width:15px}
  .navbtn{display:none}#desc{font-size:.98rem}#note{font-size:.85rem}#title{font-size:1.86rem}.row{padding:10px 8px}.thumb{width:94px}
  .rowtitle{font-size:.95rem}.rowmeta{font-size:.76rem}.jump{font-size:.79rem}.rowcopy{gap:4px}.listhead{scroll-margin-top:10px}
 }
-@media(max-width:375px){.brand h1{font-size:1.13rem}.wordmark{width:94px}.tool{font-size:.76rem;padding-inline:6px}.jump svg{display:none}.filter{font-size:.72rem}.thumb{width:80px}.row{gap:10px}.brand{gap:9px}}
+@media(max-width:375px){.brand h1{font-size:1.28rem}.tool{font-size:.76rem;padding-inline:6px}.jump svg{display:none}.filter{font-size:.72rem}.thumb{width:80px}.row{gap:10px}}
 .about{border-bottom:1px solid var(--line)}
 .about summary{cursor:pointer;color:var(--pale);font:1.2rem/1.4 Georgia,serif;padding:12px 0}
 .about summary:focus-visible{outline:2px solid var(--gold)}
@@ -164,9 +184,16 @@ aside{display:flex;flex-direction:column;min-width:0}
 </head>
 <body>
 <header>
- <div class="mast"><div class="wrap brandbar">
-  <a class="brand" href="./" aria-label="Quest change log home"><img class="wordmark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFkAAAAnCAYAAABkI+QeAAAAAXNSR0IArs4c6QAABYZJREFUaIHtWr9rW1cUPiZBz0IBBwIGU/AgutRLCN2MB40Grd46KH+BoX9Ap2wdPOQvcHcPWQoZNWRWyPKyqIKGSiZDwIKE2IGgDvV5+d7R+fVUp4ndfCBk+5577znfPb/ueyZKYtjdORTfx8F3Tf4bkkAiO0VroX2k3BdT9jpBei4SKqGRLj37piCK6FUWPPbIlSTj7/9q468cmuNlJy6dUEQukqqRLta7ER7NdiA3GLmZBY5xAUneqJyFhHtE3xSwA8rI9SaouVdiVM4WT7a7aZJvmkcjT1p6DB0pS/DR5lYjki2iryusFJr25AzBu0VbJXJUztxU4rV5Tp8djTfq2y27m+pjdVfhvjLHIJBgT+bJdjdFNCoU9dnWOOot5ZpETnZ+FOlW++rmGAQS7MkcbW6lcjYbIKuzdQDWuGe4VwsyNci6cGU7rZonZ9o0JNiS2y3ai92ivTja3Ao7kMylxoosOe7p1CQCImTlWHbJkztFKxXmXkphmd2inU4b0Xi0VxNyshGgYVTO0vuxrOrJXpjLEI6MidIGy1kHkR1vAi8VcdHWijcX/Ugnnsuyqid7rRmGnEcyj0dpgxXWDgK9xjooi2SLKGmHnM9Fmz8ILvqRzjyXZZnf271J+XjY3TnuT8d0Mj+jn4Mq3JuUDztFa2DJ9KfjARHRC/pIND+j7v4ePfjzj5rM85en1c+T8/dLa7za33PHPeBca18m4O35RWqfyfl7OpmfhTrz31mW+Qr7Y+k5nidrnqJFB4ae1nOj11g9uaUvdzhyXxnyGrhwa3/HVGjpzPNFsf2Uk5mYqFixnCeD60UkamtlOhlvriQLL1JeXo3GvC5M6oy8LvXJmeKX8WRLoVE5qxSyDgwVbUqyPBx5U41yPctLoqOaZHUvSzc+Du+oWFmGc8GSj0kRGLKewp5BXjuVIdgr8iwvDyE6+Fo3YQG7gkzrJY3GnGd58qicVSGbfQagjUe5lffSCEY7tVaN5TVnyzqG6sHoyZE3W8ZgztMIYjlMFat6MuZWCxbBaCc6k9RPc7ZsijM9WharzPMH9BYtJFEZWXgiT1618DEsfXBfTBlSPzmOKSrSKSS6iTejt0QdARqdudJ6BKJBWeBVN0MUOxvPzaQonG8RXOsyMs8fmkKedBOSJJi06Bk2A6+6TQ9HenlGr7AIojdfJdFayEbPAbRx9Cx8hu2thVddPBzPNqt4ZvRCPm9rKaM3Kdc6RWtxMj+jAyKi/T2ip88qmQc/bJkHxFdXTebt+QXdWS+oPx0Pht0d6k/H/1yDnz6ryT9/eVq7HstxvMJWV1yWF3ryWnjVrfaF9aVtPI+v1C/oY21/qRfKA48PiYjWNKIuFRkQEd2nW3SwcZe66+1qfBuUkmAFtgUxiDvrRfXzo4171F1v19ZEZYloaXzY+7Ey/D7dIiKig427lSzqyWv9Mn9DRETvLj6sdYrW4tHGvdr60jaN4N+/+/63/nQ84Lmol5R/d/Gh4naJ5GF35xAeGtWI1pSSYHJYgYho7RDlAxk5/uvr05pn8Tosi3pKw9kultfmoA5I8OXDsQXuFckTGZ7MkERrSkkwOawAn7RHtjxEGZ5ynL0SDUdZ1NMiCnXQbNPmIR9SL4tgF9q7P2xtrA/KcOHMFE9tDaJPRViOa2+VNT1lsfVe0uI+yjz1nWAkn4ZniPdhorFLyXQq2fWtd3ZST6udigiP5mXlMwQ3/f+GmgL4clW2W6u2hto7tISeNc9qYJc1LyVPFOTkVQFvUGq50uoAmuLV/h799PqvfO77wrhykrE7kcXC6gCagluyy27hsDcpH1+R+p8Fn8WTJbSqzPA6FQtcyf+3niwhPdtrn7LgVum6ePJ/iqiaN/ngOt9wiVW7lMT3V/9/zn8DEApncEFXPm4AAAAASUVORK5CYII=" alt="Quest"><span class="divider"></span><h1>Change log</h1></a>
-  <div class="tools"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search changes and classes" placeholder="Search changes, classes or versions"></label></div>
+ <div class="mast">
+  <div class="opening">
+   <a href="./" aria-label="Quest changelog home"><img class="still" src="quest-title.png" alt="Quest" width="1280" height="720"></a>
+   <button type="button" id="motion" hidden aria-label="Pause title animation">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM10 2h4v12h-4z"/></svg>
+   </button>
+  </div>
+  <div class="wrap brandbar">
+  <a class="brand" href="./"><h1>Change log</h1></a>
+  <div class="tools"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search changes, classes or versions" placeholder="Search changelog"></label></div>
   <a class="jump" href="#history">History <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
  </div></div>
  <div class="ribbon"><nav class="filters wrap" aria-label="Filter by category"></nav></div>
@@ -215,6 +242,18 @@ aside{display:flex;flex-direction:column;min-width:0}
 <script src="catalog.js?v=655244935871"></script>
 <script>
 const $=selector=>document.querySelector(selector)
+const titleImage=$('.opening img'), motion=$('#motion')
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)')
+function animateTitle(play){
+ titleImage.classList.toggle('still',!play)
+ titleImage.src=play?'quest-title.gif':'quest-title.png'
+ motion.setAttribute('aria-label',play?'Pause title animation':'Play title animation')
+ motion.querySelector('path').setAttribute('d',play?'M3 2h4v12H3zM10 2h4v12h-4z':'M4 1l11 7-11 7z')
+}
+motion.hidden=false
+motion.onclick=()=>animateTitle(titleImage.classList.contains('still'))
+reducedMotion.addEventListener('change',()=>animateTitle(!reducedMotion.matches))
+animateTitle(!reducedMotion.matches)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
 const types={'All changes':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAATFJREFUOI2Vk79Lw0AYhp8Uh4i1Lg7FoouIFITgLBSxoNDFTQRxFuzgkNG/IaP+A12KmyABhzicOMdgwcHNECm1CNqUZhB0uja/re92d+/73Hd33ymENDe7+MM/NBz1FSUe9jvNqcLFjQsAlEj44x7e2niWmAqyfvbEjBz4nSZe6xSAhbtSakDYPdzqgOXnedzqAGACkHKMgNpmCWH3EoBW4Zvt2FwCIKXpKpV6DQDPEjhGkOrLBACwdCiLz7TkAuSd5KmQtSBLdowgs/xcQBiSp8QRNF3lky+0HTVh1gAoQgNcM/aMniWoHF/+uWO80caAG/Odk3o74ffPHxF2j4a5m8qLtLKxV04YjtTVcQeGpd92J4AwJK7u/hbl6weuVtY4eH2JrEV+Y5rSoMNRP5L5BZ4LZenIe43pAAAAAElFTkSuQmCC',Combat:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAQ5JREFUOI1jZCABcHOK/CdFPYZmbk6R//+/X///7tv//+++/f/PzSnyn4kUm7+8O8zw/r8GAwMDA8Ou03cZGBgYGFhwOfHr9zeM+DTv2XIAhxPv1v+HsbE5e8XBO/9TSufA5VC88OXdYRQal83Lp1SguBLFBU9mORJlM9aAQnY+sZoxYuHmRF3inY1uAI/OVAjj2QqGXafvEtSM1Rswr4Q8uoQSHrj0oMQ1zAtbtr1mYGBgYEjvDWZ4uvcQg3r+ZdwuQLZ1RoDO/whN0//IMfL/bj3cJdhcwMLAwMDw5Uo2w9O9hxgO3ORk2PzgPlwSYvNlhl53Cfz+fjLL8f+MAB2s/kVOkVjDAF2CYEijAQCVkvaZ4wJDKAAAAABJRU5ErkJggg==',Weapons:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAO1JREFUOI1jYKAQMOKT5OYU+Y9N/Ov3N3B9OA2Aaf5yJZvh6d5DcHH1/MsohmA1AF2zdOw0hpWnWOHyyR4WcEOYcLkAl+Y9Ww4wROZ0wPk4DcClGR2w4DJgy7bXDALqrCgaG1SXwuWWQ9XhDYNedwkGBgYGBh8vUQZpZzt4YEo72zHw6Exl+Pr9DSOGC2Cab07URXGNDwPESwwMDAxPF2fB5RjxaYbZBAO97hIMAoUbUGKBEZfmLdteMxTvfAFXiJ6oUNIBIc3YwgkG4GHw5Uo2w8zitQwMDAxEa2ZgQEoHsBAmRTOGF2CAWM1UAQD0gn4hIu3AXwAAAABJRU5ErkJggg==',Movement:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAANtJREFUOI1jYKAQMBJSwM0p8h/G/vr9DYZ6JmJsuTlRF8MwFBdgk0AGX65kMzzde4hBPf8yhksYYZo9b+7D64rVv9diNYSRm1Pkv+fNfQwXl6zHqflW+D84G2YIzAAWBgYGhotL1jM8a56M2/pwVC8gA0ZsoYweJjcn6mL1P1bAzSnyn5tT5P+TWY7/YWwYxqaeBV0zzEZpZzsGBgZUJ6Mb8vX7G0ZGXJpDWYPxunS7uhPD1+9vGFFcgLAZEm1qKwmnM5wu4NGZSlAzRoCiByBBExiwZCZCmYfqAABj027jlkfWbQAAAABJRU5ErkJggg==',World:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAXtJREFUOI19ks1LAlEUxX/aB5iSQRJFVIuUoFIicisDiSvXbvsTahVBC23RXqGgRa6DdtEsRKcYjEAyMLSNiIuKWqQSQWFBYAt500zOeOEx79xz3uHeO9eGRTgdno4V99lu2sR90EoEUE35cV+Oki+9arnYY82g6WsA4NpfIbR7B8Dk2XUPb2qgL9+1fMjprE/j9OUDGID+cTXl13ILmxVrA7NhVVN+ptdDGn6+yBtM9GEHeGo10H8B3qYS2hEh+HSmoN3tANlinadWg2yxbnBfmvEasNABbMfTAAwMD40knGNeOi43iqxi//ohttpmKLDBw7uTnFpCGq+Qf1nk43uQnFri/PiIiTkv9zdKdwbpTAGASHDetM//VQAossrJwU73NyqySjgqkS3WUWS1r0E4KhmwYQ9EBYqsslZLavlb3xbhqEQkON8zp55FEo/3rtpaLk4SRTZv0a4HYrJWIXh9mzanw9MJBKQecbn8JzLjhcZ0E0V8tpt9eYBfjaaSJQHyrlQAAAAASUVORK5CYII=',Interface:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAU5JREFUOI2lkr9LQlEUxz9PHBJr0wYfjiENUf0DDrmJWxAuLS2CDg6O/QMtDi1BU4OLBW0iNLS8aDbzQUhboYgvgupFb7Phea/3Pl9h9J3OPed8z/2eHwZTxGOJCX/E59eLYahk164sRBxcW2SqPQAiwunaFUgVf2dO4622Q/94A4CoWhUszFxWvoUtcxplaQsF0aDDtbOQKmLmwkWIPPBnEBUGzGYxaJRptR2ZWMgnNTUiX1Og9mnmoPSDgiDmC+D3ryoo1Xe1eDyWmAgVRjAQtkr38A4AqzNms7ZEptqTbURUsmhBw31cmtntVbp1TwtHVLJrV2DY1H8/v2X57Ii3nXesznhOnZyB+3oDw+b0HmZoeQ7prQMAntc/qF2NwgsIsrl/It8ABSy6Dx57T49csAaMwtd4WrukkE9q1wb+2aZZmZMuoB3QolAV/BvfuHGF5l6k2DAAAAAASUVORK5CYII=',Audio:'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22%23241121%22%20d%3D%22M1%205h3V4h1V3h1V2h3v12H6v-1H5v-1H4v-1H1z%22%2F%3E%3Cpath%20fill%3D%22%23ffdd7f%22%20d%3D%22M2%206h4V5h1V4h1v8H7v-1H6v-1H2zM10%206h1v4h-1zm2-2h1v1h1v6h-1v1h-1v-2h1V6h-1z%22%2F%3E%3Cpath%20fill%3D%22%23c52131%22%20d%3D%22M2%206h2v4H2z%22%2F%3E%3C%2Fsvg%3E',Classes:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAZlJREFUOI2Nk88rg3Ecx19bu6xdyJz8aDJJmtphLs+sFcmBdiLlyhmJOJH/YCUnTopxoSxNUfYt5aCemnZ42kQrWpsU+XFRXweeb56HB5/L8/38eL2/n8+n5+vCwXxev3TKATy/3rkAXL+B5YSm4kKvqPNIqaBE3D/BT5tzChZ6xQJvuN/YaW5TvscOlxMaT9unChopFTCSIQDaJy8YCrRYOvZ8dcoJDaFX2HC/sV+6wkiGMAjR0BsDwEh+iGATUR34vH452hGRPq9fprJFef8iZSpblPJyUaayRTk+uybHZ9ekWQugdmBudf/6ivXMGf2R1u+3fFpXV1yd3fbkX7DdPPZA1JigtjH2xRfQvUr0eILo5/LThSozOQeB9EGVQQSRhZKK3famLP5ij9d5hJrpPZYKYwSCYTR915LT9F0CwTDnbVPOI5jz50WGm+FlAG6Oxcd3eJnO2ICl/puAaWbhdVEnfVC1xPIi4zxCU109R+kT+gbj5EWGx5cHZg7LBIJhBedyJz8LmP/C1sq8U2MKdnyN8P+nDPAOR2epwNl/qv0AAAAASUVORK5CYII='}
 const all=[...changes,...classes]
