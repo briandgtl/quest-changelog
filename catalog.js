@@ -6,6 +6,11 @@ const changes = [
     note: 'Staged gameplay at full speed'
   },
   {
+    id: 'terrain-footsteps', date: '2026-12-17', version: '2.19.10', category: 'Audio', title: 'Footsteps across the island', seconds: 9,
+    description: 'Listen for boots in grass, a wolf’s lighter tread, then the tap of boots on cobblestones. Nearby enemies and allies now sound different underfoot as the ground changes. Puddles keep their original splash.',
+    note: 'Staged gameplay at full speed · Music and ambience muted, footstep audio boosted for the preview'
+  },
+  {
     id: 'graymore-standards', date: '2026-12-17', version: '2.19.9', category: 'World', title: 'Lion banners at Graymore', seconds: 12,
     description: 'Follow the gold lions up the hill to Graymore’s Great Hall. The tower banners and roadside standards now match the tapestries inside. Look for the shorter tail with a single curve on the throne room carpet and in the illustrated prologue, too.',
     note: 'Staged gameplay at full speed · Tower, approach, gate, tapestry and carpet inside the locked hall'
