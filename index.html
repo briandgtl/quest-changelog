@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#300d13">
-<title>Quest · Change log</title>
+<title>Quest -Game Changelog</title>
+<meta property="og:title" content="Quest -Game Changelog">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Quest -Game Changelog">
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAZlJREFUOI2Nk88rg3Ecx19bu6xdyJz8aDJJmtphLs+sFcmBdiLlyhmJOJH/YCUnTopxoSxNUfYt5aCemnZ42kQrWpsU+XFRXweeb56HB5/L8/38eL2/n8+n5+vCwXxev3TKATy/3rkAXL+B5YSm4kKvqPNIqaBE3D/BT5tzChZ6xQJvuN/YaW5TvscOlxMaT9unChopFTCSIQDaJy8YCrRYOvZ8dcoJDaFX2HC/sV+6wkiGMAjR0BsDwEh+iGATUR34vH452hGRPq9fprJFef8iZSpblPJyUaayRTk+uybHZ9ekWQugdmBudf/6ivXMGf2R1u+3fFpXV1yd3fbkX7DdPPZA1JigtjH2xRfQvUr0eILo5/LThSozOQeB9EGVQQSRhZKK3famLP5ij9d5hJrpPZYKYwSCYTR915LT9F0CwTDnbVPOI5jz50WGm+FlAG6Oxcd3eJnO2ICl/puAaWbhdVEnfVC1xPIi4zxCU109R+kT+gbj5EWGx5cHZg7LBIJhBedyJz8LmP/C1sq8U2MKdnyN8P+nDPAOR2epwNl/qv0AAAAASUVORK5CYII=">
 <style>
 *{box-sizing:border-box}
@@ -254,7 +258,6 @@ function selectClip(clip,user=false){
  if(current===clip)return
  current=clip
  $('#screen').style.aspectRatio=clip.aspect||'16 / 9'
- document.title=clip.title+' · Quest'
  $('.meta .version').textContent=label(clip)
  $('.meta .version').hidden=!clip.version
  $('.meta .cat').textContent=clip.category
@@ -387,7 +390,7 @@ function draw(preferred,update=false){
  $('#player').hidden=$('#history').hidden=!visible.length
  $('.jump').hidden=!visible.length
  feed.replaceChildren()
- if(!visible.length){video.pause();current=null;document.title='No matches · Quest';return}
+ if(!visible.length){video.pause();current=null;return}
  if(grouped){
    for(const [version,items] of groupBy(entries,'version'))addRelease(version,items,!!query)
  }else feed.append(...entries.map(clipRow))
