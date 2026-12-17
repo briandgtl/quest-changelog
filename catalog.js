@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'gold-bounty', date: '2026-12-17', version: '2.19.34', category: 'World', title: 'Solid gold bounty markers', seconds: 5,
+    description: 'The gold exclamation point above each city board now lines up with the notices. Watch the light catch its beveled edges as the camera moves around Graymore’s board.',
+    note: 'Staged approach at full speed · Camera orbit for a closer look'
+  },
+  {
     id: 'ground-warnings', date: '2026-12-17', version: '2.19.33', category: 'Combat', title: 'Attack warnings stay on the ground', seconds: 8,
     description: 'Enemy cones, leap targets and ranged aim lines follow the terrain. Watch the orange lines pass under boots and paws as the wolf attacks. Teal still marks the perfect dodge window.',
     note: 'Staged wolf attacks · One-third speed'
