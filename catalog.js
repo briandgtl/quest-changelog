@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-lion', date: '2026-12-17', version: '2.19.7', category: 'World', title: 'Graymore’s gold lion', seconds: 12,
+    description: 'Crimson banners fly over Graymore Keep. The watch carries red shields with gold lions. In the Great Hall, the lion on the tapestries appears again on the red carpet just before the throne steps, at the same scale as in the council painting.',
+    note: 'Staged gameplay at full speed · Watch patrol, keep, locked hall interior and illustrated prologue'
+  },
+  {
+    id: 'ehad-warhammers', date: '2026-12-17', version: '2.19.7', category: 'Weapons', title: 'War hammers of Ehad', seconds: 9,
+    description: 'Thelm’s paladins carry silver war hammers with blue enamel and a sapphire set in the Order’s gold cross. Two leather straps keep each hammer stowed across the cloak on patrol.',
+    note: 'Staged gameplay at full speed · Close-up and two views of a paladin on patrol'
+  },
+  {
     id: 'coast-gulls', date: '2026-12-17', version: '2.19.6', category: 'World', title: 'Gulls over the coast', seconds: 12,
     description: 'Watch for black-tipped wings over Thelm’s piers, the mainland cliffs and Eclipse Island. Small flocks bank, glide and beat their wings in the daylight. They disappear at night and when motion is off.',
     note: 'Staged gameplay at full speed · Following the gulls across Thelm’s harbor'
