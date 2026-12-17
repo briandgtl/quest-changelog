@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'deep-thud', date: '2026-12-16', version: '2.11.4', category: 'Audio', title: 'A deeper electronic thud', seconds: 4, audio: true,
+    description: 'Bump into Bram’s counter twice to hear the new low electronic pulse. Wall impacts are 15% quieter. Footsteps stay at their usual level.',
+    note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
+  },
+  {
     id: 'charged-attack', date: '2026-12-16', version: '2.11.3', category: 'Combat', title: 'Charged Attack', seconds: 6,
     description: 'Watch the Paladin hit for 100, 100, then 110. The third hit is now called a Charged Attack. Its base power bonus drops from 40% to 10%. You still gain 10 extra resource and trigger your class effect.',
     note: 'Staged encounter at full speed · 100 base power · Random critical hits disabled for this demonstration'
