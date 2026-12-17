@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'steady-surfaces', date: '2026-12-17', version: '2.19.13', category: 'World', title: 'Steady surfaces at Graymore', seconds: 8,
+    description: 'The gold rays of Graymore’s sun seal stay sharp as you cross the square. The throne cushion and armrests no longer flash between fabric and wood. The same fix keeps stonework, shop rugs and lily pads from flickering elsewhere in Andar.',
+    note: 'Staged gameplay at full speed · Graymore square and the locked Great Hall'
+  },
+  {
     id: 'hall-light', date: '2026-12-17', version: '2.19.12', category: 'World', title: 'Daylight in the Great Hall', seconds: 10,
     description: 'The view through Graymore’s arched windows changes with the sun and clouds outside. Watch the light fade across the throne and the lion banners as candlelight takes over.',
     note: 'Staged time-lapse inside the locked hall · One full day in ten seconds at 180× speed'
