@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'layered-fire', date: '2026-12-16', version: '2.1.12', category: 'World', title: 'Layers of firelight', seconds: 9,
+    description: 'Short flames flicker between glowing coals while taller golden flames break into sharp orange tips. Watch the light rise and fall across the stones, Henry’s floorboards and the snow.',
+    note: 'Staged gameplay at full speed · Ashen Hold, Henry’s hearth and the King’s Cairn'
+  },
+  {
     id: 'ranger-bow', date: '2026-12-16', version: '2.1.11', category: 'Combat', title: 'Ranger longbow and quiver', seconds: 18,
     description: 'Watch the Ranger take an arrow over the shoulder, draw to the cheek and reach back for the next shot. Backpedal to shoot mid-stride. Tumble Vault sets a snare from a standstill or tosses it on the move.',
     note: 'Staged practice · Draw, reload and snares at half speed · Rear view and moving shots at full speed'
