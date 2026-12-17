@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'common-scythe', date: '2026-12-16', title: 'The common scythe', seconds: 8,
+    description: 'The Necromancer’s starter scythe and white-tier drops now have a curved silver blade, an iron skull fitting and a twisted wooden handle. Watch the new scythe turn, then see it in a full sweep.',
+    note: 'In-game close-up · Staged practice at full speed'
+  },
+  {
     id: 'weapon-stow', date: '2026-12-16', title: 'Sheathing sounds', seconds: 14, audio: true,
     description: 'Press play to compare drawing and putting away seven weapons. The scythe comes first. Listen for the scrape of the blade, then a wooden knock as the shaft settles into the harness. All 13 weapon forms have their own sound when put away.',
     note: 'Staged practice · Full speed with the idle wait skipped · Sound in the video only'
