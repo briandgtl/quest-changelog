@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'field-steps', date: '2026-12-17', version: '2.19.24', category: 'Audio', title: 'Footsteps on grass and dirt', seconds: 6, audio: true,
+    description: 'Listen for the rustle of grass and the soft thump of boots on the dirt path. Your steps carry over the music, with nearby creatures quieter behind you.',
+    note: 'Staged gameplay at full speed · Default music, ambience and effects levels · No preview volume boost'
+  },
+  {
     id: 'soft-sole', date: '2026-12-17', version: '2.19.23', category: 'Audio', title: 'Softer boots and paws', seconds: 9, audio: true,
     description: 'Listen for the soft scuff of cloth, the firmer tread of leather and the weight of plate on cobblestones. Footsteps have lost their metallic ring, and puddles still splash as before.',
     note: 'Staged gameplay at full speed · Music and ambience muted · All three takes boosted equally for comparison'
