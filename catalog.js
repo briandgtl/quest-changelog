@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-harbor-steps', date: '2026-12-17', version: '2.16.3', category: 'World', title: 'Thelm’s harbor steps', seconds: 18,
+    description: 'Five short flights of stone steps link the upper town to the quay. The narrower staircase fits between the cliff gardens, with four level landings on the way down. Look for the same steps in the paintings of Thelm.',
+    note: 'Staged gameplay at full speed · Harbor approach, full descent, city lookout and two prologue excerpts'
+  },
+  {
     id: 'thelm-skyline', date: '2026-12-17', version: '2.16.2', category: 'World', title: 'Thelm from the bay', seconds: 18,
     description: 'A single row of blue-roofed houses lines the quay below Thelm’s white terraces. Follow it past the market stalls to the ramp on the right. The same landmarks now line up in the city, at the lookout and in the prologue.',
     note: 'Staged gameplay at full speed · Harbor flyover, city lookout and two prologue excerpts'
