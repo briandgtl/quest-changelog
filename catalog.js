@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'bandits', date: '2026-12-17', version: '2.19.26', category: 'Combat', title: 'Brigands are now Bandits', seconds: 4,
+    description: 'The dagger fighters in the Crown Acres now show Bandit above their health bars. They still close in for a stab with paired daggers.',
+    note: 'Staged encounter at full speed'
+  },
+  {
     id: 'quiet-mix', date: '2026-12-17', version: '2.19.25', category: 'Audio', title: 'Quieter music and ambience', seconds: 6, audio: true,
     description: 'Music and ambient sounds are 9% quieter, giving footsteps more room on grass and dirt. Your saved volume settings stay in place.',
     note: 'Staged gameplay at full speed · Default settings · No preview volume boost'
