@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-harbor-fleet', date: '2026-12-17', version: '2.19.4', category: 'World', title: 'Thelm’s harbor fleet', seconds: 12,
+    description: 'A two-masted ship flies Eyr’s blue and gold above the quays. Two ivory-sailed cutters and a pair of open rowing boats rock gently beside her. Look for the wheel and lanterns above the stern cabin.',
+    note: 'Staged gameplay at full speed · Caravel, cutter, rowing boat and the view across the bay'
+  },
+  {
     id: 'stowed-hammers', date: '2026-12-17', version: '2.19.3', category: 'Weapons', title: 'Hammers on the march', seconds: 9,
     description: 'Thelm’s paladins now carry their war hammers across their backs. Twin leather straps hold the haft above the blue cloak, leaving both hands free on patrol and at the gate.',
     note: 'Staged gameplay at full speed · Rear and front patrol views, then a Grand Hall sentry'
