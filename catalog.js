@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-building-scale', date: '2026-12-17', version: '2.19.1', category: 'World', title: 'Full-height homes on Thelm’s quays', seconds: 9,
+    description: 'Both sides of the harbor now share the upper town’s door height and room depth. Two full storeys fit behind each narrow waterfront facade, and the striped awnings clear even the tallest residents.',
+    note: 'Staged gameplay at full speed · South and north quays, then the view across the harbor'
+  },
+  {
     id: 'thelm-south-quay', date: '2026-12-17', version: '2.19.0', category: 'World', title: 'Thelm’s south quay', seconds: 15,
     description: 'Follow the curve of the harbor south from the ferry bell. Eight ivory houses with blue roofs now line the walk beneath the aqueduct, just as the waterfront continues around the bay in Ehad’s view of Thelm.',
     note: 'Staged gameplay at full speed · Harbor approach, run along the south quay and the original lookout painting'
