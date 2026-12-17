@@ -6,8 +6,8 @@ const changes = [
     note: 'Staged encounter at full speed · 100 base power · Random critical hits disabled for this demonstration'
   },
   {
-    id: 'wall-thud', date: '2026-12-16', version: '2.11.2', category: 'Audio', title: 'A thud against the wall', seconds: 6, audio: true,
-    description: 'Listen for a low, pixelated thud as you bump into the farmhouse wall and the smith’s counter. Each impact sounds once, even if you keep pushing.',
+    id: 'wall-thud', date: '2026-12-16', version: '2.11.2', category: 'Audio', title: 'Wall bump', seconds: 4, audio: true, mediaRevision: 33,
+    description: 'Walk into a wall or counter and you’ll hear one low electronic thud. Hold forward and it stays quiet until you step away and bump into it again.',
     note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
   },
   {

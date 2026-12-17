@@ -197,7 +197,7 @@ aside{display:flex;flex-direction:column;min-width:0}
  </aside>
  <div class="empty" hidden><h2>No matches</h2><p>Try another search or browse all changes.</p><button class="tool" id="reset">Show all changes</button></div>
 </main>
-<script src="catalog.js?v=fb28e0f8b422"></script>
+<script src="catalog.js?v=847a56805fd9"></script>
 <script>
 const $=selector=>document.querySelector(selector)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
@@ -207,7 +207,7 @@ const categoryOrder=Object.keys(types)
 const day=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})
 const onPhone=()=>matchMedia('(max-width:850px)').matches
 const label=c=>c.version?'v'+c.version:''
-const media=(c,ext)=>c.id+ext+'?rev=32'
+const media=(c,ext)=>c.id+ext+'?rev='+(c.mediaRevision||32)
 const versionSort=new Intl.Collator('en',{numeric:true})
 let category='All changes', current=null, visible=[], copyTimer, byVersion=true
 function el(tag,cls,text){
@@ -402,6 +402,7 @@ for(const [name,icon] of Object.entries(types)){
  $('.filters').append(btn)
 }
 function fromHash(){
+ if(['#deep-thud','#wall-bump','#lower-bump'].includes(location.hash))updateHash('wall-thud',false)
  const clip=all.find(c=>location.hash==='#'+c.id)||changes[0]
  if(visible.includes(clip)){selectClip(clip);return}
  category=classes.includes(clip)?'Classes':'All changes'
