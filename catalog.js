@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'lion-shields', date: '2026-12-17', version: '2.16.5', category: 'Weapons', title: 'The golden lion of Graymore', seconds: 12,
+    description: 'Graymore’s warriors carry one-handed swords and blue shields with a raised gold lion. The shields stay upright as the guards turn and walk. Thelm’s paladins carry two-handed war hammers.',
+    note: 'Staged gameplay at full speed · Graymore gate, patrol, market and Thelm sentry'
+  },
+  {
     id: 'graymore-watch', date: '2026-12-17', version: '2.16.4', category: 'World', title: 'The Graymore watch', seconds: 9,
     description: 'Five warriors wear the blue and gold of Graymore Keep. Talk to the sentries at the Great Hall and market well, or follow the lone guard patrolling the lower road. In Thelm, every guard is a paladin of the Order of Ehad.',
     note: 'Staged gameplay at full speed · Great Hall, lower road and market'
