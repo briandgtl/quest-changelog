@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'matched-rings', date: '2026-12-17', version: '2.19.41', category: 'Combat', title: 'One ring in red and gold', seconds: 5,
+    description: 'The red target ring now matches the gold movement ring in size, line weight and glow. It stays centered beneath the selected enemy.',
+    note: 'Staged wolf attack · One-third speed'
+  },
+  {
     id: 'centered-target', date: '2026-12-17', version: '2.19.40', category: 'Combat', title: 'Red rings centered on targets', seconds: 8,
     description: 'The red ring shares the center of the enemy selection hitbox. Watch it follow the wolf’s torso as the wolf crouches, leaps and lands.',
     note: 'Staged wolf attacks · One-third speed'
