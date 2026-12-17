@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hollow-cracks', date: '2026-12-17', version: '2.13.2', category: 'World', title: 'Green cracks in Old Hollow', seconds: 4,
+    description: 'At Karatak’s Banishment, the green glow now reaches 20% farther from the center of the crater. Follow the branching cracks up the inner rim as you cross the ash.',
+    note: 'Staged gameplay at full speed · Old Hollow'
+  },
+  {
+    id: 'brigand-daggers', date: '2026-12-17', version: '2.13.2', category: 'Combat', title: 'Brigands fight with daggers', seconds: 4,
+    description: 'Brigands now close in and stab with paired daggers. They no longer fire projectiles. Move out of reach when you see the dagger pull back.',
+    note: 'Staged encounter at full speed · Two dagger attacks'
+  },
+  {
+    id: 'quicker-bites', date: '2026-12-17', version: '2.13.2', category: 'Combat', title: 'Quicker wolf bites', seconds: 4,
+    description: 'Wolves and frost wolves snap their jaws faster and bite about every 1.3 seconds at close range, down from 1.9 seconds. Their bite damage and pounce timing are unchanged.',
+    note: 'Staged encounter at full speed · Three bites'
+  },
+  {
     id: 'forged-regalia', date: '2026-12-17', version: '2.13.0', category: 'Classes', title: 'Six classes in full armor', seconds: 15,
     description: 'Look for the Warrior’s silver griffin, the Paladin’s winged helm and the Mage’s feathered hat. The Rogue wears a wrapped hood, the Ranger carries a quiver over a leaf mantle and the Necro-Knight wears a horned skull mask. Sunken Crescent shows the new compact scythe blade.',
     note: 'Staged gameplay at full speed · Six equipped heroes in combat'
