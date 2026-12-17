@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'door-names', date: '2026-12-17', version: '2.18.1', category: 'Interface', title: 'Just the name above the door', seconds: 3.5,
+    description: 'Door labels now show the name of the home or cottage without revealing whether an unread book awaits you. You can still find clues in Collected writings.',
+    note: 'Staged gameplay at full speed · Approaching the bell keeper’s cottage on Eclipse Island'
+  },
+  {
     id: 'indoor-lore', date: '2026-12-17', version: '2.18.0', category: 'World', title: 'Inside the bell keeper’s cottage', seconds: 8,
     description: 'All 21 lore books now belong to a place in their story. Search 12 local homes, four abandoned cottages and five dungeon chambers. The compass leads to the right door, and the “Book inside” hint disappears once you’ve read it.',
     note: 'Staged gameplay at full speed · Finding The Second Funeral on Eclipse Island'
