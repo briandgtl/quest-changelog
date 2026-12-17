@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ehad-paladins', date: '2026-12-17', version: '2.19.2', category: 'World', title: 'Paladins of the Order of Ehad', seconds: 9,
+    description: 'Thelm’s six sentries and four patrolling paladins wear the silver plate and royal-blue cloaks from the Order’s story painting. Look for the gold cross on their breastplates and cloaks as they pass the Grand Hall banners.',
+    note: 'Staged gameplay at full speed · A Grand Hall sentry and two views of a patrol'
+  },
+  {
     id: 'thelm-building-scale', date: '2026-12-17', version: '2.19.1', category: 'World', title: 'Full-height homes on Thelm’s quays', seconds: 9,
     description: 'Both sides of the harbor now share the upper town’s door height and room depth. Two full storeys fit behind each narrow waterfront facade, and the striped awnings clear even the tallest residents.',
     note: 'Staged gameplay at full speed · South and north quays, then the view across the harbor'
