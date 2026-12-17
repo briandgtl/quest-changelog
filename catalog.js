@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'soft-armor-steps', date: '2026-12-17', version: '2.19.16', category: 'Audio', title: 'A softer tread', seconds: 9, audio: true,
+    description: 'Hear cloth, leather and plate on the same cobblestones. Cloth has a soft rustle, leather a muted creak and plate a faint metallic tick. Puddles keep their familiar splash.',
+    note: 'Staged gameplay at full speed · Music and ambience muted · All three recordings boosted equally for comparison'
+  },
+  {
     id: 'shared-hotbar', date: '2026-12-17', version: '2.19.15', category: 'Interface', title: 'One hotbar for keyboard and gamepad', seconds: 5,
     description: 'Switch from keyboard and mouse to a controller and the button labels change in place. Skills and potions stay in the same slots, with no extra panel above the bar.',
     note: 'Staged gameplay at full speed · Keyboard to gamepad halfway through'
