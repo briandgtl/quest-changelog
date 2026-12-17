@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'acres-music', date: '2026-12-17', version: '2.19.14', category: 'Audio', title: 'A quieter Crown Acres', seconds: 10, audio: true,
+    description: 'The lute and strings carry the opening and grasslands theme without the repeating high flute phrase.',
+    note: 'Staged gameplay at full speed · Isolated game score · Tap play for sound'
+  },
+  {
     id: 'steady-surfaces', date: '2026-12-17', version: '2.19.13', category: 'World', title: 'Steady surfaces at Graymore', seconds: 8,
     description: 'The gold rays of Graymore’s sun seal stay sharp as you cross the square. The throne cushion and armrests no longer flash between fabric and wood. The same fix keeps stonework, shop rugs and lily pads from flickering elsewhere in Andar.',
     note: 'Staged gameplay at full speed · Graymore square and the locked Great Hall'
