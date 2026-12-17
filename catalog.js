@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-great-hall', date: '2026-12-16', version: '2.11.1', category: 'World', title: 'Inside the Great Hall', seconds: 10,
+    description: 'The vision and the isometric hall share the same throne room. Follow the blue carpet past the lion banners to the cobwebbed throne. The only windows look out over the hills behind the keep.',
+    note: 'Opening vision and staged interior walkthrough at full speed · The door is locked in normal play'
+  },
+  {
+    id: 'graymore-road', date: '2026-12-16', version: '2.11.1', category: 'World', title: 'The road to the council', seconds: 13,
+    description: 'Follow the bend from Henry’s farm into the village and climb to Graymore Keep. The hill is 30% taller. At the locked door, Elder Alden explains why the council must be left in peace.',
+    note: 'Staged camera views and gameplay at full speed · The Crown Acres'
+  },
+  {
+    id: 'henry-roadside', date: '2026-12-16', version: '2.11.1', category: 'World', title: 'Henry finds you', seconds: 8,
+    description: 'The council gathers around a wooden table in the illustrated opening. When Henry finds you, the cottages, shop and well line the road below the keep. Your hand is covered by a brown cloth glove.',
+    note: 'Two excerpts from the illustrated opening at full speed'
+  },
+  {
     id: 'pause-quick-settings', date: '2026-12-16', version: '2.11.1', category: 'Interface', title: 'A shorter pause menu', seconds: 6,
     description: 'Quick Settings now shows just the music switch. The game still runs at up to 60 FPS, with the frame rate limit hidden from the pause menu.',
     note: 'Staged gameplay at full speed · Large text · The Crown Acres'
