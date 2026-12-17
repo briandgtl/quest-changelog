@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'movement-mix', date: '2026-12-17', version: '2.19.31', category: 'Audio', title: 'Hear enemies approach', seconds: 6, audio: true,
+    description: 'Your dry footsteps, rolls and grass rustle are 10% quieter. Listen as the Bandit approaches at the same pace. Nearby enemies now match your movement volume and fade gradually with distance.',
+    note: 'Staged encounter at full speed · Music and ambience muted · No preview volume boost'
+  },
+  {
     id: 'graymore-board', date: '2026-12-17', version: '2.19.29', category: 'World', title: 'Graymore bounty board', seconds: 5,
     description: 'The notices now face northeast along the walkway to Graymore Keep. Approach from the gate side to view bounties.',
     note: 'Staged approach at full speed · Camera facing back down the walkway'
