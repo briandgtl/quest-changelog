@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'soft-sole', date: '2026-12-17', version: '2.19.23', category: 'Audio', title: 'Softer boots and paws', seconds: 9, audio: true,
+    description: 'Listen for the soft scuff of cloth, the firmer tread of leather and the weight of plate on cobblestones. Footsteps have lost their metallic ring, and puddles still splash as before.',
+    note: 'Staged gameplay at full speed · Music and ambience muted · All three takes boosted equally for comparison'
+  },
+  {
     id: 'smooth-descent', date: '2026-12-17', version: '2.19.21', category: 'Movement', title: 'Smoother stair descents', seconds: 9,
     description: 'Your knees bend to clear each step, keeping your upper body steady as you run down to Thelm’s harbor. The same change smooths out walking down the Great Hall stairs and stepping out of raised doorways.',
     note: 'Staged gameplay at full speed · Running and walking down Thelm’s harbor stairs, then descending the steps in the locked Great Hall'
