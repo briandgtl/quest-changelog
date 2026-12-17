@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'painted-flags', date: '2026-12-17', version: '2.19.8', category: 'World', title: 'Painted emblems', seconds: 12,
+    description: 'Eyr’s gold lilies follow every fold of Thelm’s flags and the curve of the flagship’s sail. Look closely at both sides as the cloth turns in the wind. Hanging banners across Andar now carry their designs directly on the fabric too.',
+    note: 'Staged gameplay at full speed · Harbor flag, both faces of the royal sail and a view from the water'
+  },
+  {
     id: 'graymore-lion', date: '2026-12-17', version: '2.19.7', category: 'World', title: 'Graymore’s gold lion', seconds: 12,
     description: 'Crimson banners fly over Graymore Keep. The watch carries red shields with gold lions. In the Great Hall, the lion on the tapestries appears again on the red carpet just before the throne steps, at the same scale as in the council painting.',
     note: 'Staged gameplay at full speed · Watch patrol, keep, locked hall interior and illustrated prologue'
