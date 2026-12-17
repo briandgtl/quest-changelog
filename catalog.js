@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'stowed-hammers', date: '2026-12-17', version: '2.19.3', category: 'Weapons', title: 'Hammers on the march', seconds: 9,
+    description: 'Thelm’s paladins now carry their war hammers across their backs. Twin leather straps hold the haft above the blue cloak, leaving both hands free on patrol and at the gate.',
+    note: 'Staged gameplay at full speed · Rear and front patrol views, then a Grand Hall sentry'
+  },
+  {
     id: 'ehad-paladins', date: '2026-12-17', version: '2.19.2', category: 'World', title: 'Paladins of the Order of Ehad', seconds: 9,
     description: 'Thelm’s six sentries and four patrolling paladins wear the silver plate and royal-blue cloaks from the Order’s story painting. Look for the gold cross on their breastplates and cloaks as they pass the Grand Hall banners.',
     note: 'Staged gameplay at full speed · A Grand Hall sentry and two views of a patrol'
