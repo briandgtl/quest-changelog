@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'natural-stride', date: '2026-12-17', version: '2.19.38', category: 'Movement', title: 'A more natural stride', seconds: 10,
+    description: 'Humans keep their elbows closer to their sides and swing their hands forward and back as they walk. Their hips shift less from side to side. Rangers shorten the backswing just enough to clear a stowed bow.',
+    note: 'Six classes at full speed · Front, side and rear views, then a run'
+  },
+  {
     id: 'bold-bounty', date: '2026-12-17', version: '2.19.37', category: 'World', title: 'Bolder bounty markers', seconds: 5,
     description: 'The gold exclamation point above each city board has a 20% thicker stem and a 20% wider dot. Both keep their rounded shape and gentle bob.',
     note: 'Staged approach in Graymore at full speed · Camera orbit'
