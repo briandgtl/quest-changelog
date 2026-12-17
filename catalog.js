@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-bounty-board', date: '2026-12-17', version: '2.19.43', category: 'World', title: 'Bounties at the Grand Hall doors', seconds: 6,
+    description: 'Find Thelm’s bounty board just left of the Grand Hall doors. The sentry stands farther to the side so you can see the notices from the courtyard and walk straight to the entrance.',
+    note: 'Staged at full speed · Hover over the board, walk up, select View bounties, then step away'
+  },
+  {
+    id: 'gold-interactions', date: '2026-12-17', version: '2.19.43', category: 'Interface', title: 'Gold outlines for interactions', seconds: 9,
+    description: 'Hover over someone you can talk to or an object you can use to see a gold outline. It also appears when you get close enough to interact, even on a controller or touchscreen. The old downward arrow is gone.',
+    note: 'Staged at full speed · Hover over a sentry and the well, then walk into and out of reach'
+  },
+  {
     id: 'relaxed-stance', date: '2026-12-17', version: '2.19.42', category: 'Movement', title: 'Relaxed arms from idle to walk', seconds: 16,
     description: 'Players, residents, guards and human enemies keep their free arms closer to their sides. Elbows stay bent at rest, and hands swing forward and back as each step begins and settles.',
     note: 'Staged at full speed · Rear gameplay view, then three pairs starting and stopping'
