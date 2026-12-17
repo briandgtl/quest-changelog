@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'steady-guard', date: '2026-12-17', version: '2.19.19', category: 'Combat', title: 'Steadier shoulders and shields', seconds: 22.5,
+    description: 'Heroes keep their elbows clear of their ribs as they draw, strike and recover. The one-handed sword sweeps up into guard in one motion, and the shield stays braced against the forearm on the run.',
+    note: 'Staged gameplay at half speed · Sword draw, shield movement and axe return, followed by attacks from the other five classes'
+  },
+  {
     id: 'road-to-fifty', date: '2026-12-17', version: '2.19.20', category: 'Combat', title: 'A longer road to level 50', seconds: 6,
     description: 'Reaching level 50 now takes about 24 hours at a steady pace. Existing heroes keep their level and progress toward the next one.',
     note: 'Staged character screens at levels 0, 25 and 49 · One ordinary on-level defeat each'
