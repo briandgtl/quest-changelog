@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-open-harbor', date: '2026-12-17', version: '2.15.0', category: 'World', title: 'Open water at Thelm', seconds: 18,
+    description: 'The headland across the harbor mouth is gone. Look out from the pier for a clear view of the sea. The cliff above the quay now runs unbroken where the waterfall used to be, both in town and in the three Eyr illustrations.',
+    note: 'Staged gameplay at full speed · Harbor flyover, pier walk and three prologue excerpts'
+  },
+  {
     id: 'thicker-gold-ring', date: '2026-12-17', version: '2.14.4', category: 'Movement', title: 'A thicker gold ring', seconds: 4,
     description: 'The gold line around your destination is another 25% thicker. The circle keeps the same diameter and follows the ground through tall grass.',
     note: 'Staged gameplay at half speed · A meadow and a close-up on a slope'
