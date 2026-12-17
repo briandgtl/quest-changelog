@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101713">
+<title>Quest · Combat change log</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#efc475;--ink:#fff7e6;--muted:#afbeb3}
+body{margin:0;background:radial-gradient(ellipse at 20% 0%,#243329 0%,#121b16 44%,#0c120f 85%) fixed;color:var(--ink);font:1rem/1.5 system-ui,sans-serif;min-height:100vh}
+main{max-width:1190px;margin:auto;padding:clamp(14px,4vw,48px) clamp(15px,4vw,38px) 50px}
+header,.brand,.links,button{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid #ffffff24;padding-bottom:18px;margin-bottom:26px}
+.brand{font:600 1.5rem Georgia,serif;letter-spacing:.18em;gap:9px}
+svg{color:var(--gold)}
+small,.kind{font-weight:600;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.grid{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(265px,1fr);gap:clamp(20px,3vw,40px)}
+#screen{background:#080e09;border-radius:12px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 10px 32px #0003}
+video,#screen img{width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+.kind{margin-top:22px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;margin:0}
+h1{font-size:clamp(2rem,4vw,3rem);margin:6px 0 10px}h2{font-size:1.45rem;margin-bottom:12px}
+p{margin:0;max-width:56ch;color:#ccd8cf}
+.links{gap:10px;margin:18px 0 0}
+a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;color:var(--ink);border:1px solid #fff4;border-radius:8px;font-size:.94rem;font-weight:600;padding:8px 20px}
+a:first-child{background:var(--gold);color:#1a211e;border-color:var(--gold)}
+button{cursor:pointer;text-align:left;line-height:1.2;border:1px solid transparent;border-radius:10px;background:none;color:inherit;font:inherit;font-weight:600;gap:12px;width:100%;padding:7px;margin:2px 0}
+button img{width:84px;object-fit:cover;aspect-ratio:16/9;border-radius:5px}
+button[aria-current=true]{border-color:#edc07888;background:#edc07812;color:var(--gold)}
+button:hover{background:#ffffff0d}a:hover{filter:brightness(1.1)}
+time{margin-left:auto;font:normal .81rem system-ui;font-variant-numeric:tabular-nums;color:var(--muted)}
+@media(max-width:760px){.grid{display:block}header{margin-bottom:17px;padding-bottom:13px}.brand{font-size:1.15rem}aside{margin-top:23px;border-top:1px solid #ffffff24;padding-top:18px}.kind{margin-top:16px}a{flex:1;padding:8px 4px}h2{font-size:1.3rem;margin-bottom:9px}button img{width:78px}button{min-height:56px}}
+#note{font-size:.88rem;margin-top:10px;color:var(--muted)}
+nav+h2{margin-top:24px;border-top:1px solid #ffffff24;padding-top:20px}
+button span{display:grid;gap:4px;font-size:.95rem;line-height:1.18}
+button span time{margin:0;font-size:.76rem}
+button .duration{margin-left:auto;font-size:.8rem;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
+@media(min-width:761px) and (min-height:680px){section{align-self:start;position:sticky;top:20px}}
+@media(max-width:370px){button{gap:8px}button img{width:65px}.brand{letter-spacing:.12em}small{font-size:.66rem}}
+</style>
+<main>
+<header><div class="brand"><svg aria-hidden="true" width="30" height="36" viewBox="0 0 30 36" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 2 28 9v12L15 34 2 21V9Z"/><path d="m15 6 3 5-1 9h-4l-1-9Z" fill="currentColor"/><path d="M8 19q7 3 14 0M15 20v8m-2-1h4"/></svg>QUEST</div><small>32-bit · Combat</small></header>
+<div class="grid">
+<section>
+<div id="screen"><video controls muted loop playsinline preload="metadata" aria-label="Quest gameplay"></video><img hidden alt="Animated gameplay"></div>
+<div aria-live="polite"><div class="kind"></div><h1>Quest change log</h1><p></p><p id="note"></p></div>
+<div class="links" hidden><a id="gif">Open GIF</a><a id="mp4">Open video</a></div>
+<noscript>Enable JavaScript to browse the gameplay clips.</noscript>
+</section>
+<aside>
+<h2>Change log</h2><nav id="changes" aria-label="Change log"></nav>
+<h2>Class clips</h2><nav id="classes" aria-label="Basic attacks and abilities"></nav>
+</aside>
+</div>
+</main>
+<script src="catalog.js"></script>
+<script>
+const $=q=>document.querySelector(q)
+const video=$('video'), fallback=$('#screen img')
+const clips=[...changes,...classes]
+const formatDate=day=>new Date(day+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})
+const entryDate=clip=>formatDate(clip.date)+(clip.version?' · v'+clip.version:'')
+function show(clip,clicked){
+ const {id,title,description,note}=clip
+ $('#screen').style.aspectRatio=clip.aspect||'16 / 9'
+ $('h1').textContent=title
+ $('p').textContent=description
+ $('#note').textContent=note
+ $('.kind').textContent=(changes.includes(clip)?'Change log':'Basic attacks + abilities')+' · '+entryDate(clip)
+ document.title=title+' · Quest'
+ document.querySelectorAll('button').forEach(el=>el.setAttribute('aria-current',String(el.dataset.id===id)))
+ $('#gif').href=id+'.gif'
+ $('#mp4').href=id+'.mp4'
+ $('.links').hidden=false
+ video.hidden=false
+ fallback.hidden=true
+ fallback.removeAttribute('src')
+ video.onerror=()=>{
+   fallback.src=id+'.gif'
+   fallback.alt=title+' gameplay'
+   fallback.hidden=false
+   video.hidden=true
+ }
+ video.pause()
+ video.poster=id+'.jpg'
+ video.src=id+'.mp4'
+ video.setAttribute('aria-label',title+' gameplay')
+ // Wait for a deliberate play gesture on listening clips.
+ video.defaultMuted=video.muted=!clip.audio
+ if(!clip.audio&&(clicked||!matchMedia('(prefers-reduced-motion: reduce)').matches))video.play().catch(()=>{})
+ if(clicked){
+   history.replaceState(null,'','#'+id)
+   if(matchMedia('(max-width:760px)').matches)window.scrollTo(0,0)
+   else $('#screen').scrollIntoView({block:'nearest'})
+ }
+}
+function addList(container,items){
+ for(const clip of items){
+   const btn=document.createElement('button')
+   btn.dataset.id=clip.id
+   const thumb=new Image()
+   thumb.src=clip.id+'-thumb.jpg'
+   thumb.alt=''
+   const label=document.createElement('span')
+   label.textContent=clip.title
+   if(items===changes){
+     const date=document.createElement('time')
+     date.dateTime=clip.date
+     date.textContent=entryDate(clip)
+     label.append(date)
+   }
+   const length=document.createElement('span')
+   length.className='duration'
+   length.textContent=Math.floor(clip.seconds/60)+':'+String(clip.seconds%60).padStart(2,'0')
+   btn.append(thumb,label,length)
+   btn.onclick=()=>show(clip,true)
+   $(container).append(btn)
+ }
+}
+addList('#changes',changes)
+addList('#classes',classes)
+function openFromHash(){show(clips.find(clip=>location.hash==='#'+clip.id)||clips[0],false)}
+window.addEventListener('hashchange',openFromHash)
+openFromHash()
+</script>
+</html>
