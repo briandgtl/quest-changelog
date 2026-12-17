@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'forged-regalia', date: '2026-12-17', version: '2.13.0', category: 'Classes', title: 'Six classes in full armor', seconds: 15,
+    description: 'Look for the Warrior’s silver griffin, the Paladin’s winged helm and the Mage’s feathered hat. The Rogue wears a wrapped hood, the Ranger carries a quiver over a leaf mantle and the Necro-Knight wears a horned skull mask. Sunken Crescent shows the new compact scythe blade.',
+    note: 'Staged gameplay at full speed · Six equipped heroes in combat'
+  },
+  {
+    id: 'forged-arsenal', date: '2026-12-17', version: '2.13.0', category: 'Weapons', title: 'From hand axe to Caldera', seconds: 15,
+    description: 'See the new weapon shapes across all five rarities. The Warrior pairs a sword or axe with a shield, then swings Caldera. The Paladin, Mage and Necro-Knight follow with a greatsword, a wand and Blood Tithe. Legendary weapons and shields have new names and keep their skill effects.',
+    note: 'Staged gameplay at full speed · Six weapon combinations from Common to Legendary'
+  },
+  {
+    id: 'forged-common', date: '2026-12-17', version: '2.13.0', category: 'Classes', title: 'Common gear for every class', seconds: 15,
+    description: 'Take a closer look at the first tier of gear. The Paladin carries a wood-handled hammer with an iron beak, the Mage holds a knotwood staff and the Necro-Knight wields a short crescent blade. Each outfit shows a complete Common set, including pieces you find after starting out.',
+    note: 'Staged gameplay at full speed · A slow camera orbit around six complete sets'
+  },
+  {
     id: 'bow-under-quiver', date: '2026-12-17', version: '2.12.2', category: 'Weapons', title: 'Ranger longbows', seconds: 5,
     description: 'The Ranger now carries the longbow under the quiver. Watch the quiver tilt as the bow slides free. Crossbows have been removed. In existing saves they become longbows with the same rarity, upgrades and bonuses.',
     note: 'Staged gameplay at full speed · Rear and side views of the Ranger drawing and stowing a longbow'
