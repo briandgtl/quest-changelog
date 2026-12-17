@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'round-bounty', date: '2026-12-17', version: '2.19.36', category: 'World', title: 'Round gold bounty markers', seconds: 5,
+    description: 'A fine gold stem with rounded ends floats above a little gold sphere. The exclamation point keeps its slender shape from every side of the board.',
+    note: 'Staged approach in Graymore at full speed · Camera orbit'
+  },
+  {
     id: 'slim-bounty', date: '2026-12-17', version: '2.19.35', category: 'World', title: 'Slimmer gold bounty markers', seconds: 5,
     description: 'The gold exclamation points above city boards have a slimmer stem and a smaller dot. Light catches the rounded corners as you move past.',
     note: 'Staged approach in Graymore at full speed · Camera orbit'
