@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wall-bump', date: '2026-12-16', version: '2.11.5', category: 'Audio', title: 'A lower wall bump', seconds: 4, audio: true,
+    description: 'Listen for the short electronic buzz each time you bump into Mirra’s counter. The new sample plays one semitone lower and keeps the 15% volume reduction.',
+    note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
+  },
+  {
     id: 'deep-thud', date: '2026-12-16', version: '2.11.4', category: 'Audio', title: 'A deeper electronic thud', seconds: 4, audio: true,
     description: 'Bump into Bram’s counter twice to hear the new low electronic pulse. Wall impacts are 15% quieter. Footsteps stay at their usual level.',
     note: 'Staged gameplay at full speed · Footsteps and impacts with music and ambience off'
