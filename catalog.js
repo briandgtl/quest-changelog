@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'smooth-descent', date: '2026-12-17', version: '2.19.21', category: 'Movement', title: 'Smoother stair descents', seconds: 9,
+    description: 'Your knees bend to clear each step, keeping your upper body steady as you run down to Thelm’s harbor. The same change smooths out walking down the Great Hall stairs and stepping out of raised doorways.',
+    note: 'Staged gameplay at full speed · Running and walking down Thelm’s harbor stairs, then descending the steps in the locked Great Hall'
+  },
+  {
     id: 'longer-climb', date: '2026-12-17', version: '2.19.22', category: 'Combat', title: 'More time at each level', seconds: 6,
     description: 'Each level takes 50% more XP, bringing the journey to level 50 to roughly 36 hours at a steady pace. Your current XP bar keeps its progress.',
     note: 'Staged character screens at levels 0, 25 and 49 · One ordinary on-level defeat each'
