@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'indoor-lore', date: '2026-12-17', version: '2.18.0', category: 'World', title: 'Inside the bell keeper’s cottage', seconds: 8,
+    description: 'All 21 lore books now belong to a place in their story. Search 12 local homes, four abandoned cottages and five dungeon chambers. The compass leads to the right door, and the “Book inside” hint disappears once you’ve read it.',
+    note: 'Staged gameplay at full speed · Finding The Second Funeral on Eclipse Island'
+  },
+  {
     id: 'fitted-back-draws', date: '2026-12-17', version: '2.17.1', category: 'Weapons', title: 'From the back into guard', seconds: 15,
     description: 'Watch the Warrior and Paladin reach over a shoulder for a sword or swing a heavy haft around the hip. The leather straps follow the coat on the run and give as the hand closes.',
     note: 'Staged gameplay at full speed · Rear and side views of six sword, axe and hammer setups'
@@ -11,9 +16,9 @@ const changes = [
     note: 'Staged gameplay at full speed · Staff, wand, paired daggers, bow, scythe and dual runeblades'
   },
   {
-    id: 'shared-humanoids', date: '2026-12-17', version: '2.17.0', category: 'Movement', title: 'A shared stride across Andar', seconds: 12,
+    id: 'shared-humanoids', mediaRevision: 33, date: '2026-12-17', version: '2.17.0', category: 'Movement', title: 'A shared stride across Andar', seconds: 12,
     description: 'Townspeople and humanoid foes now use the same body proportions, turns, stops and foot placement as your hero. Watch a bandit guard swing a sword and a scout strike with paired daggers using the Warrior and Rogue attacks.',
-    note: 'Staged gameplay at full speed · Orren, a Graymore patrol and two bandit encounters'
+    note: 'Staged gameplay at full speed · 60 fps · Orren, a Graymore patrol and two bandit encounters'
   },
   {
     id: 'lion-shields', date: '2026-12-17', version: '2.16.5', category: 'Weapons', title: 'The golden lion of Graymore', seconds: 12,
