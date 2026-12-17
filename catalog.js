@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wind-and-embers', date: '2026-12-16', version: '2.1.10', category: 'World', title: 'Smoke and embers in the wind', seconds: 12,
+    description: 'Watch sparks rise above the logs at Ashen Hold, then follow the smoke from Henry’s chimney. At the King’s Cairn, a stronger gust bends the flames and carries the embers across the snow.',
+    note: 'Staged gameplay at full speed · Ashen Hold, Henry’s farm and the King’s Cairn'
+  },
+  {
     id: 'scythe-sweep', date: '2026-12-16', version: '2.1.8', category: 'Combat', title: 'Scythe sweep clearance', seconds: 8,
     description: 'The Necromancer now turns the scythe earlier and carries both hands forward. The long handle sweeps past the elbow and stays clear of the chest as the blade swings through.',
     note: 'Staged practice · Both character models at half speed'
