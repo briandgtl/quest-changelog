@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'mirras-market', date: '2026-12-17', version: '2.12.1', category: 'World', title: 'Everyday goods at Mirra’s', seconds: 4,
+    description: 'Look for loaves and apples in wicker baskets, grain sacks by the door and rolls of cloth beneath the window. Mirra keeps cheese on the counter and vegetables beside the cauldron. These displays are decorative. Her stock and prices stay the same.',
+    note: 'Staged gameplay at full speed · Inside Mirra’s Provisions'
+  },
+  {
     id: 'fitted-plate', date: '2026-12-17', version: '2.12.0', category: 'World', title: 'Fitted plate at Odo’s', seconds: 3,
     description: 'The suit on Odo’s blue dais now has a tapered breastplate, overlapping shoulder plates and a narrow visor. Look for the separate knee guards and cuffs beneath the gold trim.',
     note: 'Staged gameplay at full speed · Close-up of the armour display'
