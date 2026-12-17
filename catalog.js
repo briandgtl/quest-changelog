@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'relaxed-stance', date: '2026-12-17', version: '2.19.42', category: 'Movement', title: 'Relaxed arms from idle to walk', seconds: 16,
+    description: 'Players, residents, guards and human enemies keep their free arms closer to their sides. Elbows stay bent at rest, and hands swing forward and back as each step begins and settles.',
+    note: 'Staged at full speed · Rear gameplay view, then three pairs starting and stopping'
+  },
+  {
+    id: 'hip-daggers', date: '2026-12-17', version: '2.19.42', category: 'Weapons', title: 'A dagger at each hip', seconds: 9.6,
+    description: 'The Rogue carries each dagger directly against the side of the waist. The grips face forward and the blades angle back. Each hand reaches down to its own hip to draw and return the blade.',
+    note: 'Staged at half speed · Front and three-quarter views with two outfits'
+  },
+  {
+    id: 'weapon-transitions', date: '2026-12-17', version: '2.19.42', category: 'Weapons', title: 'Smoother draws and returns', seconds: 14.4,
+    description: 'The Warrior’s free hand clears the coat as the sword comes over the shoulder. Axes and long blades turn into guard more smoothly. The scythe follows both hands through a quick draw and roll, and the Ranger’s fingers meet the arrow at higher attack speeds.',
+    note: 'Staged at half speed · Sword, both axes, paired daggers, scythe draw and roll'
+  },
+  {
     id: 'matched-rings', date: '2026-12-17', version: '2.19.41', category: 'Combat', title: 'One ring in red and gold', seconds: 5,
     description: 'The red target ring now matches the gold movement ring in size, line weight and glow. It stays centered beneath the selected enemy.',
     note: 'Staged wolf attack · One-third speed'
