@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'character-orbit', date: '2026-12-17', version: '2.19.17', category: 'Interface', title: 'Turn your character with the right stick', seconds: 6,
+    description: 'Move the right stick left or right to inspect your gear. Use the bumpers to switch pages and return to Character.',
+    note: 'Staged gameplay at full speed · Character, Inventory and back'
+  },
+  {
     id: 'retro-footfalls', date: '2026-12-17', version: '2.19.18', category: 'Audio', title: 'Retro footsteps', seconds: 9, audio: true,
     description: 'Boots and paws have a lower, softer sound that fits the thud when you bump into a wall. Listen for the difference between cloth, leather and plate on the same stretch of stone.',
     note: 'Staged gameplay at full speed · Music and ambience muted · All three takes boosted equally for comparison'
