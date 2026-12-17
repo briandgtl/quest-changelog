@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'shared-humanoids', date: '2026-12-17', version: '2.17.0', category: 'Movement', title: 'A shared stride across Andar', seconds: 12,
+    description: 'Townspeople and humanoid foes now use the same body proportions, turns, stops and foot placement as your hero. Watch a bandit guard swing a sword and a scout strike with paired daggers using the Warrior and Rogue attacks.',
+    note: 'Staged gameplay at full speed · Orren, a Graymore patrol and two bandit encounters'
+  },
+  {
     id: 'lion-shields', date: '2026-12-17', version: '2.16.5', category: 'Weapons', title: 'The golden lion of Graymore', seconds: 12,
     description: 'Graymore’s warriors carry one-handed swords and blue shields with a raised gold lion. The shields stay upright as the guards turn and walk. Thelm’s paladins carry two-handed war hammers.',
     note: 'Staged gameplay at full speed · Graymore gate, patrol, market and Thelm sentry'
