@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pause-quick-settings', date: '2026-12-16', version: '2.11.1', category: 'Interface', title: 'A shorter pause menu', seconds: 6,
+    description: 'Quick Settings now shows just the music switch. The game still runs at up to 60 FPS, with the frame rate limit hidden from the pause menu.',
+    note: 'Staged gameplay at full speed · Large text · The Crown Acres'
+  },
+  {
     id: 'door-hover', date: '2026-12-16', version: '2.10.3', category: 'Interface', title: 'Finding a door', seconds: 6,
     description: 'Point at a door you can enter to see its name, a gold outline around the door and a blue rim on the gauntlet. Move the pointer away and the name disappears until you walk up.',
     note: 'Staged gameplay at full speed · Henry’s farmhouse'
