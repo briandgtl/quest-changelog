@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'grass-rustle', date: '2026-12-17', version: '2.19.28', category: 'Audio', title: 'Rustling grass', seconds: 6, audio: true,
+    description: 'Listen as you brush through the grass, then stop and hear a Bandit approach. The rustle gets softer with distance and fades when you reach a clear path.',
+    note: 'Staged encounter at full speed · Music and ambience muted · Effects boosted equally for the preview'
+  },
+  {
+    id: 'target-ring', date: '2026-12-17', version: '2.19.27', category: 'Combat', title: 'Red target ring', seconds: 4,
+    description: 'A red circle follows the feet of your current target. The gold circle still marks where you’re heading.',
+    note: 'Staged encounter at full speed'
+  },
+  {
     id: 'bandits', date: '2026-12-17', version: '2.19.26', category: 'Combat', title: 'Brigands are now Bandits', seconds: 4,
     description: 'The dagger fighters in the Crown Acres now show Bandit above their health bars. They still close in for a stab with paired daggers.',
     note: 'Staged encounter at full speed'
