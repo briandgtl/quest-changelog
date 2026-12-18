@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ranger-flight', date: '2026-12-18', version: '2.20.0', category: 'Combat', title: 'Bandit Rangers take aim on the Eyr coast', seconds: 4,
+    description: 'Bandits and bow-wielding Rangers now patrol Eyr together. Watch for an arrow as the Ranger draws. Wolves run in their own packs, and enemies share sightings only with allies in their faction.',
+    note: 'Staged encounter on the Eyr coast · Quarter-speed replay'
+  },
+  {
     id: 'tall-walk', date: '2026-12-18', version: '2.19.48', category: 'Movement', title: 'A taller walking stride', seconds: 8,
     description: 'Heroes and townsfolk walk with their shoulders over their hips. The planted leg straightens as the other knee bends to carry the foot forward.',
     note: 'Staged at full speed · Warrior and Rogue walking with Tall and Original proportions'
