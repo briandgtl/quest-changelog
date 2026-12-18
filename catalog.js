@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'tall-walk', date: '2026-12-18', version: '2.19.48', category: 'Movement', title: 'A taller walking stride', seconds: 8,
+    description: 'Heroes and townsfolk walk with their shoulders over their hips. The planted leg straightens as the other knee bends to carry the foot forward.',
+    note: 'Staged at full speed · Warrior and Rogue walking with Tall and Original proportions'
+  },
+  {
     id: 'upright-stance', date: '2026-12-18', version: '2.19.47', category: 'Movement', title: 'Standing tall at rest', seconds: 6,
     description: 'Heroes and townsfolk stand taller when they stop. Their shoulders settle over their hips and their feet stay planted as they shift their weight.',
     note: 'Staged at full speed · Warrior and Rogue at rest, with Tall and Original proportions'
