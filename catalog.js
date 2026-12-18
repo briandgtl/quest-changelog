@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'flank-pressure', date: '2026-12-18', version: '2.21.0', category: 'Combat', title: 'Bandits close in from both sides', seconds: 6,
+    description: 'One fighter presses while others circle toward open ground or cut ahead of your run. Rangers look for a clear angle across the fight. Break sight or use a wall to take a flank away.',
+    note: 'Staged encounter at full speed · Three Bandits against a Warrior'
+  },
+  {
     id: 'quick-bites', date: '2026-12-18', version: '2.20.1', category: 'Combat', title: 'Faster attacks and a full-body wolf bite', seconds: 6,
     description: 'Enemies pause less between attacks. Ordinary swings and shots repeat about every 1.5 seconds, with the same time to dodge. Wolves push off with their hind legs and drive their shoulders into each bite, keeping their necks at a natural length.',
     note: 'Staged encounter · Four bites at full speed, then one bite at one-third speed'
