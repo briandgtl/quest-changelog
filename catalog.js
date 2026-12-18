@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'upright-stance', date: '2026-12-18', version: '2.19.47', category: 'Movement', title: 'Standing tall at rest', seconds: 6,
+    description: 'Heroes and townsfolk stand taller when they stop. Their shoulders settle over their hips and their feet stay planted as they shift their weight.',
+    note: 'Staged at full speed · Warrior and Rogue at rest, with Tall and Original proportions'
+  },
+  {
     id: 'direct-daggers', date: '2026-12-17', version: '2.19.46', category: 'Weapons', title: 'Daggers sit flush at the hips', seconds: 4,
     description: 'Both dagger guards tuck directly into the waistband. The grips point forward and the blades angle back along your hips.',
     note: 'Staged at full speed · Close-up of the Rogue drawing and sheathing both daggers'
