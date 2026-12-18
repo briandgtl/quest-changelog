@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eyr-gardens', date: '2026-12-18', version: '2.22.3', category: 'World', title: 'Living gardens on the cliffs of Eyr', seconds: 4,
+    description: 'Layered stone runs down the cliffs of Thelm. Coastal trees, flowering briars and grasses now sway with the wind along the ferry stairs, cliff ledges and palace terraces.',
+    note: 'Staged at full speed · Ferry stairs and a harbour view in Thelm'
+  },
+  {
     id: 'eyr-pools', date: '2026-12-18', version: '2.22.2', category: 'World', title: 'Reflections return to the high ground', seconds: 4,
     description: 'Puddles in Eyr and the Saffron Vale now reflect your character and nearby scenery even high above sea level. Watch your reflection ripple as you walk through standing water after the rain.',
     note: 'Staged gameplay at full speed · Rain and overcast skies at the Salt Croft in Eyr'
