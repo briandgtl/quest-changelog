@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quick-bites', date: '2026-12-18', version: '2.20.1', category: 'Combat', title: 'Faster attacks and a full-body wolf bite', seconds: 6,
+    description: 'Enemies pause less between attacks. Ordinary swings and shots repeat about every 1.5 seconds, with the same time to dodge. Wolves push off with their hind legs and drive their shoulders into each bite, keeping their necks at a natural length.',
+    note: 'Staged encounter · Four bites at full speed, then one bite at one-third speed'
+  },
+  {
     id: 'ranger-flight', date: '2026-12-18', version: '2.20.0', category: 'Combat', title: 'Bandit Rangers take aim on the Eyr coast', seconds: 4,
     description: 'Bandits and bow-wielding Rangers now patrol Eyr together. Watch for an arrow as the Ranger draws. Wolves run in their own packs, and enemies share sightings only with allies in their faction.',
     note: 'Staged encounter on the Eyr coast · Quarter-speed replay'
