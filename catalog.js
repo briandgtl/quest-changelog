@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pack-angles', date: '2026-12-18', version: '2.22.0', category: 'Combat', title: 'Every enemy looks for an opening', seconds: 6,
+    description: 'Wolves circle at biting distance and switch sides when their path closes. Lone archers and casters check for clear shots as they move. Every enemy, including elites, can now look for an open flank.',
+    note: 'Staged at full speed · Three wolves surround a Warrior in the Crown Acres'
+  },
+  {
     id: 'flank-pressure', date: '2026-12-18', version: '2.21.0', category: 'Combat', title: 'Bandits close in from both sides', seconds: 6,
     description: 'One fighter presses while others circle toward open ground or cut ahead of your run. Rangers look for a clear angle across the fight. Break sight or use a wall to take a flank away.',
     note: 'Staged encounter at full speed · Three Bandits against a Warrior'
