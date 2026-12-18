@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eyr-pools', date: '2026-12-18', version: '2.22.2', category: 'World', title: 'Reflections return to the high ground', seconds: 4,
+    description: 'Puddles in Eyr and the Saffron Vale now reflect your character and nearby scenery even high above sea level. Watch your reflection ripple as you walk through standing water after the rain.',
+    note: 'Staged gameplay at full speed · Rain and overcast skies at the Salt Croft in Eyr'
+  },
+  {
     id: 'ledge-stop', date: '2026-12-18', version: '2.22.1', category: 'Movement', title: 'Stop at cliff edges', seconds: 4,
     description: 'Walking, sprinting and rolling stop short of steep drops. Turn along the edge or back away, and use the stairs to reach the harbour.',
     note: 'Staged at full speed · Above the ferry stairs in Thelm'
