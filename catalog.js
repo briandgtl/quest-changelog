@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'town-watch', date: '2026-12-18', version: '2.23.0', category: 'Combat', title: 'The town watch gives chase', seconds: 4,
+    description: 'Patrols step aside as you pass. In Thelm and Graymore Keep, guards who spot an enemy call nearby guards and chase it off, even mid-attack. Enemies also keep their spacing through crowded doorways and slide along walls.',
+    note: 'Staged at full speed in Thelm · A patrol makes room, then drives off a wolf. Normal spawn limits keep enemies outside town.'
+  },
+  {
     id: 'roots-on-stone', date: '2026-12-18', version: '2.22.4', category: 'World', title: 'Rock shelves under the cliff gardens', seconds: 4,
     description: 'Bushes and grasses on the cliffs of Thelm sit on flat shelves cut into the rock. Wild plants in Eyr also need even ground around their roots.',
     note: 'Staged harbour views at full speed · East and west cliffs'
