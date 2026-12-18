@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'roots-on-stone', date: '2026-12-18', version: '2.22.4', category: 'World', title: 'Rock shelves under the cliff gardens', seconds: 4,
+    description: 'Bushes and grasses on the cliffs of Thelm sit on flat shelves cut into the rock. Wild plants in Eyr also need even ground around their roots.',
+    note: 'Staged harbour views at full speed · East and west cliffs'
+  },
+  {
     id: 'eyr-gardens', date: '2026-12-18', version: '2.22.3', category: 'World', title: 'Living gardens on the cliffs of Eyr', seconds: 4,
     description: 'Layered stone runs down the cliffs of Thelm. Coastal trees, flowering briars and grasses now sway with the wind along the ferry stairs, cliff ledges and palace terraces.',
     note: 'Staged at full speed · Ferry stairs and a harbour view in Thelm'
