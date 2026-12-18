@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ledge-stop', date: '2026-12-18', version: '2.22.1', category: 'Movement', title: 'Stop at cliff edges', seconds: 4,
+    description: 'Walking, sprinting and rolling stop short of steep drops. Turn along the edge or back away, and use the stairs to reach the harbour.',
+    note: 'Staged at full speed · Above the ferry stairs in Thelm'
+  },
+  {
     id: 'pack-angles', date: '2026-12-18', version: '2.22.0', category: 'Combat', title: 'Every enemy looks for an opening', seconds: 6,
     description: 'Wolves circle at biting distance and switch sides when their path closes. Lone archers and casters check for clear shots as they move. Every enemy, including elites, can now look for an open flank.',
     note: 'Staged at full speed · Three wolves surround a Warrior in the Crown Acres'
