@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'guard-refuge', date: '2026-12-21', version: '2.23.1', category: 'Combat', title: 'A chase into Thelm', seconds: 4,
+    description: 'Enemies can’t spawn within 250 meters of a town center, but they can follow you across the border. Once they give chase, put 100 meters between you and each pursuer to escape. Breaking sight alone won’t shake them.',
+    note: 'Staged at full speed · The final stretch of a chase that started 256 meters from Thelm’s center. The watch spots the bandit and drives him off.'
+  },
+  {
     id: 'town-watch', date: '2026-12-18', version: '2.23.0', category: 'Combat', title: 'The town watch gives chase', seconds: 4,
     description: 'Patrols step aside as you pass. In Thelm and Graymore Keep, guards who spot an enemy call nearby guards and chase it off, even mid-attack. Enemies also keep their spacing through crowded doorways and slide along walls.',
     note: 'Staged at full speed in Thelm · A patrol makes room, then drives off a wolf. Normal spawn limits keep enemies outside town.'
