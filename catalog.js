@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'creator-footer', date: '2026-12-21', version: '2.23.2', category: 'Interface', title: 'From Change class to Play', seconds: 4,
+    description: 'The character creator keeps your outfit on display. With Show model removed, you can move straight between Change class and Play using the arrow keys or D-pad.',
+    note: 'Staged at full speed · Watch the gold focus outline move between the two buttons.'
+  },
+  {
     id: 'guard-refuge', date: '2026-12-21', version: '2.23.1', category: 'Combat', title: 'A chase into Thelm', seconds: 4,
     description: 'Enemies can’t spawn within 250 meters of a town center, but they can follow you across the border. Once they give chase, put 100 meters between you and each pursuer to escape. Breaking sight alone won’t shake them.',
     note: 'Staged at full speed · The final stretch of a chase that started 256 meters from Thelm’s center. The watch spots the bandit and drives him off.'
