@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ranger-spacing', date: '2026-12-21', version: '2.23.3', category: 'Combat', title: 'Bandit Rangers make room to shoot', seconds: 4,
+    description: 'Rush a Bandit Ranger and they’ll back away before drawing their bow. Block their retreat and they’ll still take a close shot.',
+    note: 'Staged at full speed on the Eyr coast · The Ranger starts two meters away. Watch them back up again as the hero closes in.'
+  },
+  {
     id: 'creator-footer', date: '2026-12-21', version: '2.23.2', category: 'Interface', title: 'From Change class to Play', seconds: 4,
     description: 'The character creator keeps your outfit on display. With Show model removed, you can move straight between Change class and Play using the arrow keys or D-pad.',
     note: 'Staged at full speed · Watch the gold focus outline move between the two buttons.'
