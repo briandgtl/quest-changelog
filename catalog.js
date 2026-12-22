@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'tree-heights', date: '2026-12-22', version: '2.34.2', category: 'World', title: 'A mix of tree heights', seconds: 9, audio: false,
+    description: 'Shorter trees now grow alongside taller neighbors in all six regions, even when their trunks are the same width. Look for two low crowns flanking the tall tree on the Oathplain.',
+    note: 'Staged runs at full speed through the Oathplain, the Crown Acres and the Saffron Vale. The trees grow in their usual spots.'
+  },
+  {
     id: 'quiver-fit', date: '2026-12-22', version: '2.34.1', category: 'Weapons', title: 'A snug fit for the Ranger’s quiver', seconds: 6, audio: false,
     description: 'A leather strap holds the quiver to the Ranger’s shoulder. It rests against the stowed bow and settles against the coat when the Ranger draws.',
     note: 'Staged at full speed. Watch the starter longbow come free, then follow the armored Ranger on the run.'
