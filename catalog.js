@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'star-timing', date: '2026-12-21', version: '2.24.10', category: 'Interface', title: 'Stars in time with Radiance', seconds: 4, audio: true,
+    description: 'Four stars flash together as the golden beam fades. Three more rise in turn, each lighting up with a twinkle in Radiance.',
+    note: 'Staged level gain at full speed · Turn on sound to follow the last three stars from left to right and back.'
+  },
+  {
     id: 'center-light', date: '2026-12-21', version: '2.24.9', category: 'Interface', title: 'Level Up in golden light', seconds: 4, audio: true,
     description: 'Radiance now shines through the center of your hero. A gold Level Up title appears as your new level pulses beside the heart. Level numbers always show whole numbers.',
     note: 'Staged level gain at full speed · The hero goes from level 9 to 10. Radiance plays at the default effects volume.'
