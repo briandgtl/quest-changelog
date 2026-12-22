@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'treetops', date: '2026-12-21', version: '2.25.0', category: 'World', title: 'Eight tree shapes in every region', seconds: 12,
+    description: 'Look for low forks in the Crown Acres, bright birch crowns in the Vale and wind-bent trees on Eyr’s coast. Twisted branches rise over Old Hollow, while broad crowns shade the Oathplain. Each snowy pine grows to a single tip.',
+    note: 'Staged groves at full speed · Crown Acres, Saffron Vale, Eyr, Old Hollow, Oathplain and Frostlands.'
+  },
+  {
     id: 'rain-impact', date: '2026-12-21', version: '2.24.12', category: 'World', title: 'Rain on the rooftops', seconds: 5,
     description: 'Wind drives each drop onto the first surface in its path. Watch the spray bounce off tiles, leaves, armour and stone. Puddles keep their familiar rings.',
     note: 'Staged rain at full speed · A close look at the smithy roof, then the market street.'
