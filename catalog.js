@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'turning-winds', date: '2026-12-22', version: '2.29.0', category: 'World', title: 'The wind turns west', seconds: 10,
+    description: 'Watch the leaves drift west as the wind picks up. Winds now ease between all compass directions, and tree crowns and hanging moss sway more steadily through each turn.',
+    note: 'Staged grove at full speed · The Saffron Vale in high wind.'
+  },
+  {
     id: 'night-watch', date: '2026-12-22', version: '2.28.5', category: 'World', title: 'Torches on the night watch', seconds: 10,
     description: 'From sunset to sunrise, watch the torchlight move along the roads at Travelers Inn, Graymore Keep and Thelm. Scouts carry torches at the ruins too. Graymore guards sling their lion shields on their backs until the alarm sounds.',
     note: 'Staged day and night views at full speed · Graymore Keep, Travelers Inn and Thelm.'
