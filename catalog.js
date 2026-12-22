@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'alden-millpond', date: '2026-12-22', version: '2.28.4', category: 'World', title: 'Alden points the way to Mara', seconds: 17,
+    description: 'Tell Elder Alden about the vision at Graymore Keep. He sends you to Mara Reed at the millpond across from Henry’s wheat field. Ask him again before you speak to Mara and he’ll repeat the directions.',
+    note: 'Staged conversation at full speed · Largest dialogue text setting.'
+  },
+  {
     id: 'upright-pines', date: '2026-12-22', version: '2.28.3', category: 'World', title: 'Straighter Frostlands pines', seconds: 5,
     description: 'Frostlands pines grow nearly straight from root to tip. Each tree keeps a slight lean, and the snow-covered branches still sway in gusts.',
     note: 'Staged grove at full speed · Three Frostlands pines in strong wind.'
