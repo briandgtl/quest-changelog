@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'text-fit', date: '2026-12-22', version: '2.29.5', category: 'Interface', title: 'Room for every label', seconds: 12,
+    description: 'Damage numbers dodge the HUD and nearby names. Loot keeps each bonus together, touch hints clear the potion count, and cottage names stay inside the map. Zero, 2, 5 and lowercase L have clearer shapes. The start menu fits large text.',
+    note: 'Staged at Graymore Keep · Full speed, largest text size. Includes simulated hits, loot and a map marker.'
+  },
+  {
     id: 'clear-digits', date: '2026-12-22', version: '2.29.4', category: 'Interface', title: 'Clearer numbers and full names', seconds: 6,
     description: 'A stepped 7 stands apart from the new foot on 1. Stronger joins keep both loops of 8 visible. Long hero names now use the available space and wrap across all five journal tabs.',
     note: 'Staged character sheet at full speed · Default and largest text sizes. Look for level 17, 78 points and 1,788 gold.'
