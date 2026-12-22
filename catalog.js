@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'crater-reach', date: '2026-12-22', version: '2.28.0', category: 'World', title: 'A wider crater in Old Hollow', seconds: 5,
+    description: 'At Karatak’s Banishment, the ash rises to a rim 40 meters from the center. Follow the green cracks over the crest. The longest reach 45 meters into the clearing.',
+    note: 'Staged aerial view at full speed · Old Hollow.'
+  },
+  {
     id: 'travelers-inn', date: '2026-12-22', version: '2.27.0', category: 'World', title: 'Travelers Inn', seconds: 13,
     description: 'Four roads meet at the first small town in the Crown Acres. The cottage and general store face the square. Follow the gold star into the inn, ask the innkeeper for a room or rest in a curtained bed.',
     note: 'Staged visit at full speed · The crossroads, innkeeper and guest beds.'
