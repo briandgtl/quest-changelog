@@ -175,6 +175,18 @@ aside{display:flex;flex-direction:column;min-width:0}
 .about summary:focus-visible{outline:2px solid var(--gold)}
 .about span{display:inline-block;margin-left:12px;color:var(--gold);font:600 .82rem/1.5 system-ui,sans-serif}
 .about p{max-width:70ch;margin-bottom:12px}
+#lore{scroll-margin-top:10px}
+#lore article{max-width:680px;margin:auto;padding:clamp(16px,4vw,46px) 4px 32px;line-height:1.7}
+#lore .folio,#lore footer{color:var(--gold);font:600 .85rem/1.6 system-ui,sans-serif}
+#lore .folio{text-transform:uppercase;letter-spacing:.1em}
+#lore h2{font-size:clamp(2.2rem,5vw,3.5rem);color:var(--pale);margin:.15em 0 .5em}
+#lore h3{font-size:1.5rem;color:var(--pale);margin:1.2em 0 .5em}
+#lore blockquote{margin:24px 0;padding:18px clamp(14px,4vw,28px);border-left:3px solid var(--gold);background:#4b19225e;font:1.17rem/1.55 Georgia,serif}
+#lore .spoilers{border-block:1px solid var(--line);margin:24px 0;padding-bottom:0}
+#lore .spoilers[open]{padding-bottom:12px}
+#lore .spoilers span{display:block;margin-left:1.4em}
+#readLore{display:inline-block;margin-top:12px}
+#lore a,#readLore{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:.25em}
 </style>
 </head>
 <body>
@@ -201,6 +213,41 @@ aside{display:flex;flex-direction:column;min-width:0}
  <p>Explore villages and ports, talk to locals for clues and take on bounties. Combat unfolds in real time as you aim your attacks, dodge enemy strikes and put your class abilities to use.</p>
  <p>Quest is still in development. The clips below show how the world, story and combat change from one version to the next.</p>
 </details>
+<details class="about wrap" id="lore">
+ <summary>Lore <span>Chapter I · The Missing</span></summary>
+ <article aria-labelledby="lore-title">
+  <div class="folio">The Crown Acres &nbsp; ◆ &nbsp; Levels 0–10</div>
+  <h2 id="lore-title">The Missing</h2>
+  <p>Three nights ago, Kit Reed disappeared from his bed. His mother, Mara, remembers what frightened him the night before. He dreamed of an empty throne, a crown breaking in midair and a voice asking him a question.</p>
+  <p>You know the question. In your dream, the voice used your name.</p>
+  <h3>Two names at Graymore</h3>
+  <p>Henry found you in a ditch and brought you home in his cart. From his farmhouse, Elder Alden’s search leads you to Mara by the millpond and then to Orren Pike at the village well. Orren keeps a list of the missing hidden among the winter bird counts. Your name is just below Kit’s. Beside it someone has written “lost on the road.”</p>
+  <p>Orren knows a man who saw something that night. Take the road west of Graymore to the Traveler’s Inn.</p>
+  <blockquote>
+   <p>“The night Kit went missing, I saw a group of robed figures heading east. As I watched them pass my window, the hair on the back of my neck stood up.</p>
+   <p>“Something felt wrong. They weren’t walking. They were almost… gliding, ankle-deep in the ground.”</p>
+   <footer>Geoff, innkeeper at the Traveler’s Inn</footer>
+  </blockquote>
+  <p>Rain had softened the road. By morning Geoff could make out the claws of a rabbit in the mud. Where the figures passed, he couldn’t find a single print.</p>
+  <details class="spoilers">
+   <summary>Read the investigation <span>Chapter I spoilers</span></summary>
+   <h3>Frost in midsummer</h3>
+   <p>East of the inn, a strip of frost crosses both wheel ruts. Edric, the guard on patrol, remembers Henry coming for a blanket that night. You were the stranger shivering in the cart. Back on the farm road, Henry shows you where he found you. In the frozen grass lies half a black wax seal. You can just make out a sail.</p>
+   <h3>The bells of Seven Graves</h3>
+   <p>Nell Fen’s father taught her to count sheep by ear. The morning he vanished, every bell was ringing. Nell saw a man cutting something out of the frost before wolves drove him off. By the broken hurdle you find his dagger. There’s wax on the blade and a smith’s mark under the grip.</p>
+   <h3>A price for every seal</h3>
+   <p>In Truceford, Cob knows his own work. He made six blades for Captain Ruskett. Cob finds lead under the wax and sends you to Linn, a smuggler at Widow’s Quay. An unnamed buyer pays Ruskett’s men a crown for each broken seal they bring from a disappearance. A whole one earns two.</p>
+   <p>Recover Linn’s stolen lamp oil and she’ll give you Ruskett’s hideout. Beneath the bottles is a payment slip. One order is underlined twice. “Find the other half. Farm road.”</p>
+   <h3>The Regent’s Eye</h3>
+   <p>Ruskett’s bandits fly skull banners over the old survey tower. After the captain falls, you find his accounts beside a tray of seals. Nell’s father. Two boys from the inn. Kit Reed. Under a shipping manifest from Port Ivory lies the other half of your seal.</p>
+   <p>The edges fit. A ship under full sail, and beneath it the number forty.</p>
+   <h3>Forty souls aboard</h3>
+   <p>Back at the Traveler’s Inn, Geoff remembers a pilot who raised his glass to “forty souls aboard” before every first drink. Without those passengers, he said, he’d never have been born.</p>
+   <p>The pilot’s name is Iven Gull. The west road leads to him in Thelm. One question follows you out of the Crown Acres. Who is paying for the seals, and why is yours worth twice as much whole?</p>
+  </details>
+  <a href="#crown-acres">Watch the Crown Acres preview <span aria-hidden="true">→</span></a>
+ </article>
+</details>
 <main class="wrap">
  <section id="player" aria-labelledby="title">
   <div class="stage"><i class="corner"></i><i class="corner"></i><i class="corner"></i><i class="corner"></i>
@@ -210,6 +257,7 @@ aside{display:flex;flex-direction:column;min-width:0}
    <div class="meta"><span class="version"></span><span class="cat"></span><span class="dot"></span><time></time></div>
    <h2 id="title">Quest gameplay</h2>
    <p id="desc"></p><p id="note"></p>
+   <a id="readLore" href="#lore" hidden>Read the Crown Acres lore →</a>
   </div>
   <div class="actions">
    <a class="tool" id="mp4"><svg viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z" fill="currentColor"/></svg>Open video</a>
@@ -236,7 +284,7 @@ aside{display:flex;flex-direction:column;min-width:0}
  </aside>
  <div class="empty" hidden><h2>No matches</h2><p>Try another search or browse all changes.</p><button class="tool" id="reset">Show all changes</button></div>
 </main>
-<script src="catalog.js?v=852478abc715"></script>
+<script src="catalog.js?v=7a73ade617fb"></script>
 <script>
 const $=selector=>document.querySelector(selector)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
@@ -276,6 +324,7 @@ function selectClip(clip,user=false){
    if(box.top<view.top+inset||box.bottom>view.bottom)feed.scrollTop+=box.top-view.top-inset-5
  }
  if(user){
+   lore.open=false
    updateHash(clip.id,true)
    if(onPhone())$('#player').scrollIntoView({block:'start'})
  }
@@ -288,6 +337,7 @@ function selectClip(clip,user=false){
  $('.meta time').textContent=day(clip.date)
  $('.meta time').dateTime=clip.date
  $('#title').textContent=clip.title
+ $('#readLore').hidden=!['inn-window','crown-acres'].includes(clip.id)
  $('#desc').textContent=clip.description
  $('#note').textContent=clip.note
  $('#gif').href=media(clip,'.gif')
@@ -423,7 +473,7 @@ function draw(preferred,update=false){
  feed.scrollTop=0
  const clip=visible.includes(preferred)?preferred:visible[0]
  selectClip(clip)
- if(update)updateHash(clip.id,false)
+ if(update){lore.open=false;updateHash(clip.id,false)}
 }
 function browse(name){
  category=name
@@ -439,14 +489,37 @@ for(const [name,icon] of Object.entries(types)){
  btn.onclick=()=>browse(name)
  $('.filters').append(btn)
 }
+const lore=$('#lore')
+lore.addEventListener('toggle',()=>{
+ if(lore.open){
+  video.pause()
+  updateHash('lore',true)
+ }else{
+  $('.spoilers').open=false
+  if(location.hash==='#lore')updateHash(current?.id||changes[0].id,false)
+ }
+})
 function fromHash(){
+ const reading=location.hash==='#lore'
+ const leaving=lore.open&&!reading
+ lore.open=reading
+ if(reading){
+  if(!current)draw(changes[0])
+  video.pause()
+  lore.scrollIntoView({block:'start'})
+  return
+ }
+
  if(['#deep-thud','#wall-bump','#lower-bump'].includes(location.hash))updateHash('wall-thud',false)
  const clip=all.find(c=>location.hash==='#'+c.id)||changes[0]
- if(visible.includes(clip)){selectClip(clip);return}
- category=classes.includes(clip)?'Classes':'All changes'
- search.value=''
- $('#order').value='new'
- draw(clip)
+ if(visible.includes(clip))selectClip(clip)
+ else{
+  category=classes.includes(clip)?'Classes':'All changes'
+  search.value=''
+  $('#order').value='new'
+  draw(clip)
+ }
+ if(leaving)$('#player').scrollIntoView({block:'start'})
 }
 window.addEventListener('hashchange',fromHash)
 $('.jump').onclick=e=>{e.preventDefault();$('#history').scrollIntoView({block:'start'})}

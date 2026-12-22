@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'crown-acres', date: '2026-12-22', version: '2.31.0', category: 'World', title: 'Chapter I · The Missing', seconds: 26, audio: true,
+    description: 'Follow Geoff’s lead across the Crown Acres. Examine the frozen road, meet a shepherd’s daughter at Seven Graves and trace a broken seal to the Regent’s Eye.',
+    note: 'Staged encounters at full speed · Travel omitted. The tower patrol has already been cleared for the duel.'
+  },
+  {
     id: 'inn-window', date: '2026-12-22', version: '2.30.0', category: 'World', title: 'The inn window', seconds: 26, audio: true,
     description: 'Orren sends you west of Graymore to the Traveler’s Inn. Speak to Geoff behind the counter about the robed figures he saw the night Kit disappeared.',
     note: 'Staged conversations at full speed · Travel between Graymore and the inn is omitted. Largest text size.'
