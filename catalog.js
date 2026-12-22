@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sheathed-fit', date: '2026-12-22', version: '2.31.3', category: 'Weapons', title: 'Weapons sit closer to the back', seconds: 10, audio: true,
+    description: 'Sheathed weapons follow the shape of your armor as you stand and run. The Warrior also reaches for a one-handed sword with a smoother swing of the elbow.',
+    note: 'Staged near Graymore at full speed. The camera follows a sword, war hammer, staff, bow and paired runeblades from the side and behind. Press play for sound.'
+  },
+  {
+    id: 'roll-gear', date: '2026-12-22', version: '2.31.3', category: 'Movement', title: 'A steadier roll in heavy gear', seconds: 9, audio: true,
+    description: 'Bulky helmets and wide weapons clear the ground more gradually as you roll over your shoulder. Dodge distance and timing stay the same.',
+    note: 'Staged on the roads near Graymore at full speed. Warrior, Paladin, Mage, Rogue, Ranger and Necro-Knight each roll once. Press play for sound.'
+  },
+  {
     id: 'fluid-roll', date: '2026-12-22', version: '2.31.2', category: 'Movement', title: 'A smoother roll', seconds: 7, audio: true,
     description: 'Tuck over one shoulder, land on bent knees and step straight back into a run. The roll still covers eight metres and gives you the same dodge window.',
     note: 'Staged on the roads near Graymore. The Warrior, Rogue and Necro-Knight roll at full speed. The last Rogue roll plays at half speed. Press play for sound.'
