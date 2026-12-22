@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'compact-dialogue', date: '2026-12-22', version: '2.29.1', category: 'Interface', title: 'Smaller dialogue boxes', seconds: 13,
+    description: 'Dialogue boxes are 20% smaller. Speaker names, text and buttons scale with them. Choices sit together just above Leave, and you can still enlarge the text in Accessibility.',
+    note: 'Two staged scenes at full speed · Henry at default text size and Elder Alden at the largest setting.'
+  },
+  {
     id: 'turning-winds', date: '2026-12-22', version: '2.29.0', category: 'World', title: 'The wind turns west', seconds: 10,
     description: 'Watch the leaves drift west as the wind picks up. Winds now ease between all compass directions, and tree crowns and hanging moss sway more steadily through each turn.',
     note: 'Staged grove at full speed · The Saffron Vale in high wind.'
