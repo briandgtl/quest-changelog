@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'compass', date: '2026-12-21', version: '2.24.11', category: 'Movement', title: 'Straight ahead with WASD', seconds: 6,
+    description: 'W moves north, D east, S south and A west. Hold two neighboring directions together to run diagonally at the same speed.',
+    note: 'Staged movement at full speed · The four cardinal directions, then W + D and S + A.'
+  },
+  {
     id: 'star-timing', date: '2026-12-21', version: '2.24.10', category: 'Interface', title: 'Stars in time with Radiance', seconds: 4, audio: true,
     description: 'Four stars flash together as the golden beam fades. Three more rise in turn, each lighting up with a twinkle in Radiance.',
     note: 'Staged level gain at full speed · Turn on sound to follow the last three stars from left to right and back.'
