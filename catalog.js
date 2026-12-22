@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'travelers-inn', date: '2026-12-22', version: '2.27.0', category: 'World', title: 'Travelers Inn', seconds: 13,
+    description: 'Four roads meet at the first small town in the Crown Acres. The cottage and general store face the square. Follow the gold star into the inn, ask the innkeeper for a room or rest in a curtained bed.',
+    note: 'Staged visit at full speed · The crossroads, innkeeper and guest beds.'
+  },
+  {
     id: 'henry-reed', date: '2026-12-22', version: '2.26.1', category: 'World', title: 'Henry knows both names', seconds: 33,
     description: 'Henry hands back your gear and listens to your account of the empty throne. Mara Reed, the seamstress, asked him about it four nights ago. Her son Kit disappeared the following night.',
     note: 'Opening scene at full speed · Henry’s farmhouse after the vision.'
