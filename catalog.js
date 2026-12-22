@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'upright-pines', date: '2026-12-22', version: '2.28.3', category: 'World', title: 'Straighter Frostlands pines', seconds: 5,
+    description: 'Frostlands pines grow nearly straight from root to tip. Each tree keeps a slight lean, and the snow-covered branches still sway in gusts.',
+    note: 'Staged grove at full speed · Three Frostlands pines in strong wind.'
+  },
+  {
     id: 'cottage-loot', date: '2026-12-22', version: '2.28.2', category: 'World', title: 'Treasure on the cottage rug', seconds: 6,
     description: 'Look in the center of the rug when you enter an abandoned cottage. About three in five have a treasure chest. Each cottage stays as you found it, and any gold or gear you leave behind will be there when you return.',
     note: 'Staged visit at full speed · Opening a chest and collecting both rewards.'
