@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'chirp-sync', date: '2026-12-22', version: '2.29.6', category: 'Interface', title: 'Chirps follow the text', seconds: 13,
+    description: 'Dialogue chirps follow newly revealed letters and numbers, pause between phrases and stop when you skip. Henry waits for the screen to brighten after the handoff. Instant text stays silent.',
+    note: 'Staged farmhouse conversation at full speed · Unmute to hear Henry at Classic, Fast and Faster, one line each. Music and ambience muted for clarity.'
+  },
+  {
     id: 'text-fit', date: '2026-12-22', version: '2.29.5', category: 'Interface', title: 'Room for every label', seconds: 12,
     description: 'Damage numbers dodge the HUD and nearby names. Loot keeps each bonus together, touch hints clear the potion count, and cottage names stay inside the map. Zero, 2, 5 and lowercase L have clearer shapes. The start menu fits large text.',
     note: 'Staged at Graymore Keep · Full speed, largest text size. Includes simulated hits, loot and a map marker.'
