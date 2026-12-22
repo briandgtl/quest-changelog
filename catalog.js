@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'night-watch', date: '2026-12-22', version: '2.28.5', category: 'World', title: 'Torches on the night watch', seconds: 10,
+    description: 'From sunset to sunrise, watch the torchlight move along the roads at Travelers Inn, Graymore Keep and Thelm. Scouts carry torches at the ruins too. Graymore guards sling their lion shields on their backs until the alarm sounds.',
+    note: 'Staged day and night views at full speed · Graymore Keep, Travelers Inn and Thelm.'
+  },
+  {
     id: 'alden-millpond', date: '2026-12-22', version: '2.28.4', category: 'World', title: 'Alden points the way to Mara', seconds: 17,
     description: 'Tell Elder Alden about the vision at Graymore Keep. He sends you to Mara Reed at the millpond across from Henry’s wheat field. Ask him again before you speak to Mara and he’ll repeat the directions.',
     note: 'Staged conversation at full speed · Largest dialogue text setting.'
