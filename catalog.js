@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'lore-books', date: '2026-12-22', version: '2.35.0', category: 'World', title: 'Two sides of the same story', seconds: 40, audio: false,
+    description: 'Some abandoned cottages and watchtowers hold books tied with red ribbon. Each region has a pair. Read either one for a clue to the other, then revisit both in Collected writings.',
+    note: 'Staged at full speed in the Crown Acres. Read Windfalls in a cottage and The Orchard Watch in a nearby guardroom.'
+  },
+  {
     id: 'wolf-flight', date: '2026-12-22', version: '2.34.3', category: 'Combat', title: 'Wounded wolves break into a run', seconds: 7, audio: false,
     description: 'A wolf knocked below 5% health during a pounce now turns and runs without freezing in mid-leap. Watch its paws grip the road as it pushes off.',
     note: 'Staged encounter in the Crown Acres at full speed, followed by a half-speed close-up.'
