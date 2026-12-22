@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'ivy-cottages', date: '2026-12-22', version: '2.31.4', category: 'World', title: 'Forgotten paths to abandoned cottages', seconds: 10,
+    description: 'Follow a trail of broken paving stones through the briars. Ivy climbs the walls of every abandoned cottage, and daylight falls through holes in the roof. Look for the same signs at Ashen Hold, the Hollow Seal and both cottages on Eclipse Island.',
+    note: 'Staged visits at full speed on Eclipse Island, in the Crown Acres and at Ashen Hold.'
+  },
+  {
     id: 'sheathed-fit', date: '2026-12-22', version: '2.31.3', category: 'Weapons', title: 'Weapons sit closer to the back', seconds: 10, audio: true,
     description: 'Sheathed weapons follow the shape of your armor as you stand and run. The Warrior also reaches for a one-handed sword with a smoother swing of the elbow.',
     note: 'Staged near Graymore at full speed. The camera follows a sword, war hammer, staff, bow and paired runeblades from the side and behind. Press play for sound.'
