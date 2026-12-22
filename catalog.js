@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'henry-reed', date: '2026-12-22', version: '2.26.1', category: 'World', title: 'Henry knows both names', seconds: 33,
+    description: 'Henry hands back your gear and listens to your account of the empty throne. Mara Reed, the seamstress, asked him about it four nights ago. Her son Kit disappeared the following night.',
+    note: 'Opening scene at full speed · Henry’s farmhouse after the vision.'
+  },
+  {
     id: 'abandoned-inn', date: '2026-12-21', version: '2.26.0', category: 'World', title: 'The Abandoned Inn', seconds: 10,
     description: 'Follow the road southwest of Graymore Keep to a raised toll barrier. An old wagon stands behind the overgrown fence. Inside the inn, light falls through broken tiles onto overturned stools and spilled ale.',
     note: 'Staged walk at full speed · Crown Acres road, roof and taproom.'
