@@ -1,6 +1,46 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'chest-jingles', date: '2026-12-21', version: '2.24.0', category: 'Audio', title: 'Hear the rarity of your loot', seconds: 10, audio: true,
+    description: 'The chest plays two notes for Common gear and adds a note for each higher tier. Legendary gear gets a six-note flourish.',
+    note: 'Five staged openings at full speed with isolated game sounds · Common, Uncommon, Rare, Epic, then Legendary. The left beam shows the gear tier.'
+  },
+  {
+    id: 'chest-spill', date: '2026-12-21', version: '2.24.0', category: 'World', title: 'Golden light spills from open chests', seconds: 3, audio: true,
+    description: 'Golden rays and sparks rise as the lid opens. Gear and coins land separately. Leave either behind and it will still be there when you return, even after a reload.',
+    note: 'Staged at full speed · A Common chest with the opening jingle and loot sounds isolated.'
+  },
+  {
+    id: 'longer-roll', date: '2026-12-21', version: '2.24.0', category: 'Movement', title: 'An eight-meter dodge roll', seconds: 3,
+    description: 'Roll almost 21% farther in the same 0.46 seconds. The dodge window, stamina cost and cooldown stay the same.',
+    note: 'Staged at full speed · A stationary camera shows the roll and the short braking step that follows.'
+  },
+  {
+    id: 'direct-sheathing', date: '2026-12-21', version: '2.24.0', category: 'Weapons', title: 'Weapons rest directly on your outfit', seconds: 3,
+    description: 'All six classes put weapons away without leather holders. The one-handed sword sits lower across the back. Rangers keep their quiver.',
+    note: 'Staged at full speed · Watch the Warrior return the sword to the shoulder.'
+  },
+  {
+    id: 'rogue-basics', date: '2026-12-21', version: '2.24.0', category: 'Combat', title: 'Rogue basic attacks deal 15% less damage', seconds: 3,
+    description: 'The reduction applies to the whole basic attack chain, including finishers. Skill damage and attack speed stay the same.',
+    note: 'Staged at full speed · A Rogue chains dagger strikes against a stationary guard.'
+  },
+  {
+    id: 'quiet-dodge', date: '2026-12-21', version: '2.24.0', category: 'Audio', title: 'A quieter roll', seconds: 3, audio: true,
+    description: 'The roll sound plays at half its previous gain and still follows the sound effects slider.',
+    note: 'Staged at full speed · The roll sound is isolated at the default effects setting.'
+  },
+  {
+    id: 'purse-clink', date: '2026-12-21', version: '2.24.0', category: 'Audio', title: 'A clink when gold reaches your purse', seconds: 3, audio: true,
+    description: 'Pick up coins, sell gear or claim a gold reward to hear a short clink. Rapid pickups share one sound. Ordinary kill rewards stay quiet.',
+    note: 'Staged at full speed · Listen for the isolated clink as the Paladin takes the coins and leaves the gear.'
+  },
+  {
+    id: 'pad-confirm', date: '2026-12-21', version: '2.24.0', category: 'Interface', title: 'Controller confirm through scene changes', seconds: 4,
+    description: 'Confirming a menu choice that closes the screen now finishes cleanly, including when you start a new hero.',
+    note: 'Staged at full speed · Controller input selects a Paladin and starts the opening story.'
+  },
+  {
     id: 'ranger-spacing', date: '2026-12-21', version: '2.23.3', category: 'Combat', title: 'Bandit Rangers make room to shoot', seconds: 4,
     description: 'Rush a Bandit Ranger and they’ll back away before drawing their bow. Block their retreat and they’ll still take a close shot.',
     note: 'Staged at full speed on the Eyr coast · The Ranger starts two meters away. Watch them back up again as the hero closes in.'
