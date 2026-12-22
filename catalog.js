@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'rolling-gold', date: '2026-12-21', version: '2.24.5', category: 'Interface', title: 'Watch your gold count up and down', seconds: 4, audio: true,
+    description: 'Gold jingles as you collect it. The counter grows a little and ticks faster through the first coins, then slows to show the exact total. Pick up more while it rolls and the count keeps going.',
+    note: 'Staged HUD close-up at full speed · Two gains of 270 and 135 gold take the balance from 9,632 to 10,037. A purchase brings it back to 9,817. Pickup, purchase and counter sounds are isolated.'
+  },
+  {
     id: 'maelin-vey', date: '2026-12-21', version: '2.24.4', category: 'World', title: 'Maelin Vey in the Grand Hall', seconds: 4,
     description: 'The Regent of Eyr now wears the sapphire circlet and royal-blue mantle from the prologue. Swept silver hair, a short white beard and a gold cross on his breastplate complete the look.',
     note: 'Staged close-up at full speed · The camera circles Maelin beside the hearth in the Grand Hall of Thelm.'
