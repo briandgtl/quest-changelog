@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'radiance', date: '2026-12-21', version: '2.24.7', category: 'Audio', title: 'Radiance on level up', seconds: 4, audio: true,
+    description: 'A golden ring opens at your feet as Radiance sounds. A shaft of light rises behind you and breaks into sparks. Gaining several levels at once triggers one celebration.',
+    note: 'Staged level gain at full speed · The hero earns the last point of XP. Radiance plays in isolation at the default effects volume.'
+  },
+  {
     id: 'coin-cluster', date: '2026-12-21', version: '2.24.6', category: 'Audio', title: 'A shorter gold jingle', seconds: 3, audio: true,
     description: 'Gold pickups now open with a handful of coins clinking together. The long first ring is gone, and the last coins still bounce and settle. Listen for the soft ticks as the total climbs.',
     note: 'Staged pickup at full speed · The Paladin collects ten gold by the chest. The pickup and counter sounds are isolated at the default effects volume.'
