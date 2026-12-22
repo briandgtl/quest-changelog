@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'inn-window', date: '2026-12-22', version: '2.30.0', category: 'World', title: 'The inn window', seconds: 26, audio: true,
+    description: 'Orren sends you west of Graymore to the Traveler’s Inn. Speak to Geoff behind the counter about the robed figures he saw the night Kit disappeared.',
+    note: 'Staged conversations at full speed · Travel between Graymore and the inn is omitted. Largest text size.'
+  },
+  {
     id: 'chirp-sync', date: '2026-12-22', version: '2.29.6', category: 'Audio', title: 'Chirps follow the text', seconds: 13, audio: true,
     description: 'Dialogue chirps follow newly revealed letters and numbers, pause between phrases and stop when you skip. Henry waits for the screen to brighten after the handoff. Instant text stays silent.',
     note: 'Staged farmhouse conversation at full speed · Press play to hear Henry at Classic, Fast and Faster, one line each. Music and ambience muted for clarity.'
