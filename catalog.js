@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'center-light', date: '2026-12-21', version: '2.24.9', category: 'Interface', title: 'Level Up in golden light', seconds: 4, audio: true,
+    description: 'Radiance now shines through the center of your hero. A gold Level Up title appears as your new level pulses beside the heart. Level numbers always show whole numbers.',
+    note: 'Staged level gain at full speed · The hero goes from level 9 to 10. Radiance plays at the default effects volume.'
+  },
+  {
+    id: 'gold-award', date: '2026-12-21', version: '2.24.8', category: 'Audio', title: 'One jingle per gold pickup', seconds: 3, audio: true,
+    description: 'Each pickup, kill reward, sale or bounty plays the gold jingle once. The counter ticks softly as it climbs. If you earn more gold right away, the new jingle replaces the previous one.',
+    note: 'Staged pickup at full speed · The Paladin collects 250 gold in one pickup. Listen for a single jingle as the counter ticks from 123 to 373.'
+  },
+  {
     id: 'radiance', date: '2026-12-21', version: '2.24.7', category: 'Audio', title: 'Radiance on level up', seconds: 4, audio: true,
     description: 'A golden ring opens at your feet as Radiance sounds. A shaft of light rises behind you and breaks into sparks. Gaining several levels at once triggers one celebration.',
     note: 'Staged level gain at full speed · The hero earns the last point of XP. Radiance plays in isolation at the default effects volume.'
