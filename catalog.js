@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'maelin-vey', date: '2026-12-21', version: '2.24.4', category: 'World', title: 'Maelin Vey in the Grand Hall', seconds: 4,
+    description: 'The Regent of Eyr now wears the sapphire circlet and royal-blue mantle from the prologue. Swept silver hair, a short white beard and a gold cross on his breastplate complete the look.',
+    note: 'Staged close-up at full speed · The camera circles Maelin beside the hearth in the Grand Hall of Thelm.'
+  },
+  {
+    id: 'bright-coins', date: '2026-12-21', version: '2.24.3', category: 'Audio', title: 'A brighter jingle for gold', seconds: 3, audio: true,
+    description: 'Coins ring higher and settle with a light metallic shimmer. Listen for the same quick pouch jingle when you earn gold from a kill, sell gear or claim a reward.',
+    note: 'Staged at full speed · The Paladin picks up the gold beside an open chest. The pickup sound is isolated at the default effects volume.'
+  },
+  {
     id: 'guard-draw', date: '2026-12-21', version: '2.24.2', category: 'Combat', title: 'Guards draw on alarm', seconds: 6,
     description: 'Graymore guards draw their swords and Thelm paladins lift their hammers as soon as they go on alert. They keep their weapons in hand through the chase and stow them on the way back.',
     note: 'Staged at full speed · A Graymore patrol chases a bandit, then a Thelm paladin draws on the harbour steps.'
