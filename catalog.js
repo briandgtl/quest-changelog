@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'tree-pan', date: '2026-12-22', version: '2.29.2', category: 'World', title: 'Steadier trees on the move', seconds: 6,
+    description: 'Bark, needles and leafy crowns hold their detail as the camera moves. Branches still sway in the wind.',
+    note: 'Staged camera pass at full speed · The Saffron Vale.'
+  },
+  {
     id: 'compact-dialogue', date: '2026-12-22', version: '2.29.1', category: 'Interface', title: 'Smaller dialogue boxes', seconds: 13,
     description: 'Dialogue boxes are 20% smaller. Speaker names, text and buttons scale with them. Choices sit together just above Leave, and you can still enlarge the text in Accessibility.',
     note: 'Two staged scenes at full speed · Henry at default text size and Elder Alden at the largest setting.'
