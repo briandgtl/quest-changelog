@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'bone-rattle', date: '2026-12-22', version: '2.36.1', category: 'Audio', title: 'A rattle in the dark', seconds: 9, audio: true,
+    description: 'Listen for bones scraping through soil and loose joints rattling with each step and sword swing. A defeated skeleton clatters apart. At sunrise, the rattle fades to a dry hiss as the bones turn to dust.',
+    note: 'Two staged encounters in the Crown Acres with sound effects only. The clock advances to sunrise in the second encounter.'
+  },
+  {
     id: 'night-skeletons', date: '2026-12-22', version: '2.36.0', category: 'Combat', title: 'Skeletons rise after sunset', seconds: 7, audio: false,
     description: 'Watch for a bony hand breaking through the soil. At night, skeletons pull themselves out of the ground and close in with plain one-handed swords. At sunrise, they crumble into dust.',
     note: 'Staged encounter in the Crown Acres. The crawl and sword swing play at full speed. The clock advances to sunrise during the fight.'
