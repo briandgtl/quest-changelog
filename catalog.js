@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'shield-spacing', date: '2026-12-22', version: '2.36.2', category: 'Weapons', title: 'A closer fit for shields', seconds: 6, audio: false,
+    description: 'Graymore guards now carry their lion shields snugly over their swords on patrol. When you or a guard raise a shield, the leather strap wraps around the forearm and stays against the shield as you move.',
+    note: 'Staged gameplay at normal speed. A guard patrols Graymore Keep, then a Warrior sets off across the Crown Acres.'
+  },
+  {
     id: 'bone-rattle', date: '2026-12-22', version: '2.36.1', category: 'Audio', title: 'A rattle in the dark', seconds: 9, audio: true,
     description: 'Listen for bones scraping through soil and loose joints rattling with each step and sword swing. A defeated skeleton clatters apart. At sunrise, the rattle fades to a dry hiss as the bones turn to dust.',
     note: 'Two staged encounters in the Crown Acres with sound effects only. The clock advances to sunrise in the second encounter.'
