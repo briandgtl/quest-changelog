@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'cottage-loot', date: '2026-12-22', version: '2.28.2', category: 'World', title: 'Treasure on the cottage rug', seconds: 6,
+    description: 'Look in the center of the rug when you enter an abandoned cottage. About three in five have a treasure chest. Each cottage stays as you found it, and any gold or gear you leave behind will be there when you return.',
+    note: 'Staged visit at full speed · Opening a chest and collecting both rewards.'
+  },
+  {
+    id: 'henry-directions', date: '2026-12-22', version: '2.28.2', category: 'World', title: 'Henry hands back your pack', seconds: 16,
+    description: 'Henry lifts the pack with both hands and waits for you to take its weight. After hearing about your vision, he sends you north to Elder Alden by the Great Hall. Alden can tell you where to find Mara Reed.',
+    note: 'Staged close-up at full speed · Two excerpts from the farmhouse scene.'
+  },
+  {
     id: 'travelers-watch', date: '2026-12-22', version: '2.28.1', category: 'World', title: 'Graymore guards on patrol', seconds: 9,
     description: 'Two Graymore guards patrol Travelers Inn. Follow one past the cottage and the other down the store road. Town patrols vary their paths, slow into turns and stop to look around. Scouts at the ruins take their own pauses. Sentries keep their posts.',
     note: 'Staged view at full speed · Both guards follow their regular patrols.'
