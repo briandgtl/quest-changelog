@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'night-skeletons', date: '2026-12-22', version: '2.36.0', category: 'Combat', title: 'Skeletons rise after sunset', seconds: 7, audio: false,
+    description: 'Watch for a bony hand breaking through the soil. At night, skeletons pull themselves out of the ground and close in with plain one-handed swords. At sunrise, they crumble into dust.',
+    note: 'Staged encounter in the Crown Acres. The crawl and sword swing play at full speed. The clock advances to sunrise during the fight.'
+  },
+  {
     id: 'lore-books', date: '2026-12-22', version: '2.35.0', category: 'World', title: 'Two sides of the same story', seconds: 40, audio: false,
     description: 'Some abandoned cottages and watchtowers hold books tied with red ribbon. Each region has a pair. Read either one for a clue to the other, then revisit both in Collected writings.',
     note: 'Staged at full speed in the Crown Acres. Read Windfalls in a cottage and The Orchard Watch in a nearby guardroom.'
