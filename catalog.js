@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'clear-digits', date: '2026-12-22', version: '2.29.4', category: 'Interface', title: 'Clearer numbers and full names', seconds: 6,
+    description: 'A stepped 7 stands apart from the new foot on 1. Stronger joins keep both loops of 8 visible. Long hero names now use the available space and wrap across all five journal tabs.',
+    note: 'Staged character sheet at full speed · Default and largest text sizes. Look for level 17, 78 points and 1,788 gold.'
+  },
+  {
     id: 'torch-return', date: '2026-12-22', version: '2.29.3', category: 'World', title: 'Back on patrol', seconds: 8,
     description: 'Guards and scouts put away their torches as soon as combat starts. They keep them stowed through the chase and the walk back, then raise them again when they resume patrol if it’s still night.',
     note: 'Staged encounter at Graymore Keep · Full speed.'
