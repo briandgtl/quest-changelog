@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'spellcraft', date: '2026-12-22', version: '2.31.1', category: 'Combat', title: 'Fire, frost and thunder', seconds: 16, audio: true,
+    description: 'Watch the ground light up before Meteor lands, ice split into six points and lightning jump between foes. All six classes have new casting flourishes and distinct sounds for release and impact.',
+    note: 'Staged encounters at full speed · Ten casts and attacks across all six classes. Press play for sound. Music and ambience muted.'
+  },
+  {
     id: 'crown-acres', date: '2026-12-22', version: '2.31.0', category: 'World', title: 'Chapter I · The Missing', seconds: 26, audio: true,
     description: 'Follow Geoff’s lead across the Crown Acres. Examine the frozen road, meet a shepherd’s daughter at Seven Graves and trace a broken seal to the Regent’s Eye.',
     note: 'Staged encounters at full speed · Travel omitted. The tower patrol has already been cleared for the duel.'
