@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'torch-return', date: '2026-12-22', version: '2.29.3', category: 'World', title: 'Back on patrol', seconds: 8,
+    description: 'Guards and scouts put away their torches as soon as combat starts. They keep them stowed through the chase and the walk back, then raise them again when they resume patrol if it’s still night.',
+    note: 'Staged encounter at Graymore Keep · Full speed.'
+  },
+  {
     id: 'tree-pan', date: '2026-12-22', version: '2.29.2', category: 'World', title: 'Steadier trees on the move', seconds: 6,
     description: 'Bark, needles and leafy crowns hold their detail as the camera moves. Branches still sway in the wind.',
     note: 'Staged camera pass at full speed · The Saffron Vale.'
