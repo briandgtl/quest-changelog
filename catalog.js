@@ -1,9 +1,9 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
-    id: 'chirp-sync', date: '2026-12-22', version: '2.29.6', category: 'Interface', title: 'Chirps follow the text', seconds: 13,
+    id: 'chirp-sync', date: '2026-12-22', version: '2.29.6', category: 'Audio', title: 'Chirps follow the text', seconds: 13, audio: true,
     description: 'Dialogue chirps follow newly revealed letters and numbers, pause between phrases and stop when you skip. Henry waits for the screen to brighten after the handoff. Instant text stays silent.',
-    note: 'Staged farmhouse conversation at full speed · Unmute to hear Henry at Classic, Fast and Faster, one line each. Music and ambience muted for clarity.'
+    note: 'Staged farmhouse conversation at full speed · Press play to hear Henry at Classic, Fast and Faster, one line each. Music and ambience muted for clarity.'
   },
   {
     id: 'text-fit', date: '2026-12-22', version: '2.29.5', category: 'Interface', title: 'Room for every label', seconds: 12,
