@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wolf-flight', date: '2026-12-22', version: '2.34.3', category: 'Combat', title: 'Wounded wolves break into a run', seconds: 7, audio: false,
+    description: 'A wolf knocked below 5% health during a pounce now turns and runs without freezing in mid-leap. Watch its paws grip the road as it pushes off.',
+    note: 'Staged encounter in the Crown Acres at full speed, followed by a half-speed close-up.'
+  },
+  {
     id: 'tree-heights', date: '2026-12-22', version: '2.34.2', category: 'World', title: 'A mix of tree heights', seconds: 9, audio: false,
     description: 'Shorter trees now grow alongside taller neighbors in all six regions, even when their trunks are the same width. Look for two low crowns flanking the tall tree on the Oathplain.',
     note: 'Staged runs at full speed through the Oathplain, the Crown Acres and the Saffron Vale. The trees grow in their usual spots.'
