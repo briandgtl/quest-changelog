@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'kill-coins', date: '2026-12-21', version: '2.24.1', category: 'Audio', title: 'Hear gold from a kill', seconds: 3, audio: true,
+    description: 'The purse clinks as soon as a defeated enemy awards gold. Several quick rewards share one sound. Gold from an elite still clinks when you pick it up.',
+    note: 'Staged at full speed · The Rogue earns one gold on the finishing hit. The coin sound is isolated at the default effects setting.'
+  },
+  {
+    id: 'pursuit-outline', date: '2026-12-21', version: '2.24.1', category: 'Combat', title: 'Red outlines within 25 meters', seconds: 3,
+    description: 'Scenery hides distant enemies even during a chase. Within 25 meters a red outline shows the hidden parts of a pursuer and their weapon. The chase continues until the gap reaches 100 meters.',
+    note: 'Staged at full speed · The camera follows a bandit closing in on the hero off screen. Watch the outline appear behind the rock.'
+  },
+  {
+    id: 'dagger-finish', date: '2026-12-21', version: '2.24.1', category: 'Weapons', title: 'Paired daggers keep their finish', seconds: 3,
+    description: 'Each of the eleven dagger designs keeps its original finish and blade length when fitted with a shorter grip. Both hands and the dropped weapon use the same model.',
+    note: 'Staged at full speed · A Rogue draws and puts away the legendary Red Ledger pair.'
+  },
+  {
     id: 'chest-jingles', date: '2026-12-21', version: '2.24.0', category: 'Audio', title: 'Hear the rarity of your loot', seconds: 10, audio: true,
     description: 'The chest plays two notes for Common gear and adds a note for each higher tier. Legendary gear gets a six-note flourish.',
     note: 'Five staged openings at full speed with isolated game sounds · Common, Uncommon, Rare, Epic, then Legendary. The left beam shows the gear tier.'
