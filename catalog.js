@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'flush-panels', date: '2026-12-21', version: '2.25.1', category: 'World', title: 'Doors and windows sit flush', seconds: 6,
+    description: 'Follow the red farmhouse door around to the side windows, then step inside to see the diamond panes. The boards and glass sit flat in their frames, while handles, sills and shutters keep their depth.',
+    note: 'Staged close-ups at full speed · Farmhouse exterior, cottage interior and armoury.'
+  },
+  {
     id: 'treetops', date: '2026-12-21', version: '2.25.0', category: 'World', title: 'Eight tree shapes in every region', seconds: 12,
     description: 'Look for low forks in the Crown Acres, bright birch crowns in the Vale and wind-bent trees on Eyr’s coast. Twisted branches rise over Old Hollow, while broad crowns shade the Oathplain. Each snowy pine grows to a single tip.',
     note: 'Staged groves at full speed · Crown Acres, Saffron Vale, Eyr, Old Hollow, Oathplain and Frostlands.'
