@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quiver-fit', date: '2026-12-22', version: '2.34.1', category: 'Weapons', title: 'A snug fit for the Ranger’s quiver', seconds: 6, audio: false,
+    description: 'A leather strap holds the quiver to the Ranger’s shoulder. It rests against the stowed bow and settles against the coat when the Ranger draws.',
+    note: 'Staged at full speed. Watch the starter longbow come free, then follow the armored Ranger on the run.'
+  },
+  {
     id: 'watch-deck', date: '2026-12-22', version: '2.34.0', category: 'World', title: 'Climb abandoned watchtowers', seconds: 15, audio: false,
     description: 'Abandoned watchtowers stand at least 400 metres apart. Climb past the cold brazier and look out over the land. Turn with the movement keys, a stick or a drag. Each cobwebbed guardroom has a 40% chance of a chest, rolled once per save.',
     note: 'Staged at full speed near the Salt Croft with a chest present. The view follows the coast before the climb back down.'
