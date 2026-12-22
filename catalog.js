@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'abandoned-inn', date: '2026-12-21', version: '2.26.0', category: 'World', title: 'The Abandoned Inn', seconds: 10,
+    description: 'Follow the road southwest of Graymore Keep to a raised toll barrier. An old wagon stands behind the overgrown fence. Inside the inn, light falls through broken tiles onto overturned stools and spilled ale.',
+    note: 'Staged walk at full speed · Crown Acres road, roof and taproom.'
+  },
+  {
+    id: 'abandoned-cottages', date: '2026-12-21', version: '2.26.0', category: 'World', title: 'Light through broken roofs', seconds: 7,
+    description: 'Ivy climbs the boarded windows of abandoned cottages across Andar. Look up at the exposed rafters, then find their shadows on the floor. Cobwebs stretch across the cold hearth.',
+    note: 'Staged visit at full speed · An abandoned cottage in the Crown Acres.'
+  },
+  {
     id: 'centered-viewer', date: '2026-12-21', version: '2.25.2', category: 'Interface', title: 'Heroes turn in place', seconds: 6,
     description: 'In character creation and on the Character screen, your hero stays centered over the pedestal as you rotate. Watch the Necro-Knight’s scythe swing from side to side while the camera holds steady.',
     note: 'Staged full turn in character creation · Normal speed.'
