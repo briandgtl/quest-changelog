@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'coin-cluster', date: '2026-12-21', version: '2.24.6', category: 'Audio', title: 'A shorter gold jingle', seconds: 3, audio: true,
+    description: 'Gold pickups now open with a handful of coins clinking together. The long first ring is gone, and the last coins still bounce and settle. Listen for the soft ticks as the total climbs.',
+    note: 'Staged pickup at full speed · The Paladin collects ten gold by the chest. The pickup and counter sounds are isolated at the default effects volume.'
+  },
+  {
     id: 'rolling-gold', date: '2026-12-21', version: '2.24.5', category: 'Interface', title: 'Watch your gold count up and down', seconds: 4, audio: true,
     description: 'Gold jingles as you collect it. The counter grows a little and ticks faster through the first coins, then slows to show the exact total. Pick up more while it rolls and the count keeps going.',
     note: 'Staged HUD close-up at full speed · Two gains of 270 and 135 gold take the balance from 9,632 to 10,037. A purchase brings it back to 9,817. Pickup, purchase and counter sounds are isolated.'
