@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'rain-impact', date: '2026-12-21', version: '2.24.12', category: 'World', title: 'Rain on the rooftops', seconds: 5,
+    description: 'Wind drives each drop onto the first surface in its path. Watch the spray bounce off tiles, leaves, armour and stone. Puddles keep their familiar rings.',
+    note: 'Staged rain at full speed · A close look at the smithy roof, then the market street.'
+  },
+  {
     id: 'compass', date: '2026-12-21', version: '2.24.11', category: 'Movement', title: 'Straight ahead with WASD', seconds: 6,
     description: 'W moves north, D east, S south and A west. Hold two neighboring directions together to run diagonally at the same speed.',
     note: 'Staged movement at full speed · The four cardinal directions, then W + D and S + A.'
