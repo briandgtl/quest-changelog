@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-rise', date: '2026-12-22', version: '2.33.0', category: 'World', title: 'A gentler climb to Graymore Keep', seconds: 11, audio: false,
+    description: 'Beyond the stone arch, the road now climbs over 80 meters instead of 26. Follow the lion banners to Elder Alden at the gate. The keep still stands 20.8 meters above the square.',
+    note: 'Staged at full speed. A wide view of the hill leads into the run up to the Great Hall.'
+  },
+  {
     id: 'watchtowers', date: '2026-12-22', version: '2.32.0', category: 'World', title: 'Watchtowers and guardrooms', seconds: 11, audio: false,
     description: 'Look for the red pennant above a wider stone tower and a timber lookout. The arched door and windows sit back in the masonry. Inside, cross the compass rose between the chart table and the stairs to rest by the brazier.',
     note: 'Staged visits at full speed in the Crown Acres and the Frostlands.'
