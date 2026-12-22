@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'travelers-watch', date: '2026-12-22', version: '2.28.1', category: 'World', title: 'Graymore guards on patrol', seconds: 9,
+    description: 'Two Graymore guards patrol Travelers Inn. Follow one past the cottage and the other down the store road. Town patrols vary their paths, slow into turns and stop to look around. Scouts at the ruins take their own pauses. Sentries keep their posts.',
+    note: 'Staged view at full speed · Both guards follow their regular patrols.'
+  },
+  {
     id: 'crater-reach', date: '2026-12-22', version: '2.28.0', category: 'World', title: 'A wider crater in Old Hollow', seconds: 5,
     description: 'At Karatak’s Banishment, the ash rises to a rim 40 meters from the center. Follow the green cracks over the crest. The longest reach 45 meters into the clearing.',
     note: 'Staged aerial view at full speed · Old Hollow.'
