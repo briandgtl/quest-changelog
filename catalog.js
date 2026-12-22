@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'centered-viewer', date: '2026-12-21', version: '2.25.2', category: 'Interface', title: 'Heroes turn in place', seconds: 6,
+    description: 'In character creation and on the Character screen, your hero stays centered over the pedestal as you rotate. Watch the Necro-Knight’s scythe swing from side to side while the camera holds steady.',
+    note: 'Staged full turn in character creation · Normal speed.'
+  },
+  {
     id: 'flush-panels', date: '2026-12-21', version: '2.25.1', category: 'World', title: 'Doors and windows sit flush', seconds: 6,
     description: 'Follow the red farmhouse door around to the side windows, then step inside to see the diamond panes. The boards and glass sit flat in their frames, while handles, sills and shutters keep their depth.',
     note: 'Staged close-ups at full speed · Farmhouse exterior, cottage interior and armoury.'
