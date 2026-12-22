@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'watchtowers', date: '2026-12-22', version: '2.32.0', category: 'World', title: 'Watchtowers and guardrooms', seconds: 11, audio: false,
+    description: 'Look for the red pennant above a wider stone tower and a timber lookout. The arched door and windows sit back in the masonry. Inside, cross the compass rose between the chart table and the stairs to rest by the brazier.',
+    note: 'Staged visits at full speed in the Crown Acres and the Frostlands.'
+  },
+  {
     id: 'back-contact', date: '2026-12-22', version: '2.31.5', category: 'Weapons', title: 'Sheathed weapons rest against armor', seconds: 10, audio: false,
     description: 'The blade or shaft now rests against your back as you stand and run. The Ranger tucks the bow under the quiver, and the Necro-Knight stacks the two runeblades together.',
     note: 'Staged near Graymore at full speed. Compare the one-handed sword, war hammer, scythe, longbow and greatsword from the side. The previous fit is on the left and the new fit is on the right.'
