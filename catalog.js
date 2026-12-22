@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'guard-draw', date: '2026-12-21', version: '2.24.2', category: 'Combat', title: 'Guards draw on alarm', seconds: 6,
+    description: 'Graymore guards draw their swords and Thelm paladins lift their hammers as soon as they go on alert. They keep their weapons in hand through the chase and stow them on the way back.',
+    note: 'Staged at full speed · A Graymore patrol chases a bandit, then a Thelm paladin draws on the harbour steps.'
+  },
+  {
+    id: 'handheld-treasure', date: '2026-12-21', version: '2.24.2', category: 'Audio', title: 'Coin pouch and chest jingles', seconds: 12, audio: true,
+    description: 'Gold from kills, pickups, sales and rewards jingles like coins settling into a pouch. The pouch and all five chest melodies now share the 32-bit handheld sound of the music.',
+    note: 'Staged at full speed · Listen for the pouch first, then Common through Legendary chests in order. Treasure sounds are isolated at the default effects volume.'
+  },
+  {
     id: 'kill-coins', date: '2026-12-21', version: '2.24.1', category: 'Audio', title: 'Hear gold from a kill', seconds: 3, audio: true,
     description: 'The purse clinks as soon as a defeated enemy awards gold. Several quick rewards share one sound. Gold from an elite still clinks when you pick it up.',
     note: 'Staged at full speed · The Rogue earns one gold on the finishing hit. The coin sound is isolated at the default effects setting.'
