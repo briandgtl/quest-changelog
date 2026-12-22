@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'watch-deck', date: '2026-12-22', version: '2.34.0', category: 'World', title: 'Climb abandoned watchtowers', seconds: 15, audio: false,
+    description: 'Abandoned watchtowers stand at least 400 metres apart. Climb past the cold brazier and look out over the land. Turn with the movement keys, a stick or a drag. Each cobwebbed guardroom has a 40% chance of a chest, rolled once per save.',
+    note: 'Staged at full speed near the Salt Croft with a chest present. The view follows the coast before the climb back down.'
+  },
+  {
     id: 'graymore-rise', date: '2026-12-22', version: '2.33.0', category: 'World', title: 'A gentler climb to Graymore Keep', seconds: 11, audio: false,
     description: 'Beyond the stone arch, the road now climbs over 80 meters instead of 26. Follow the lion banners to Elder Alden at the gate. The keep still stands 20.8 meters above the square.',
     note: 'Staged at full speed. A wide view of the hill leads into the run up to the Great Hall.'
