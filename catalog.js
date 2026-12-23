@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'mud-tracks', date: '2026-12-23', version: '2.38.1', category: 'Movement', title: 'Muddy footprints', seconds: 6, audio: false,
+    description: 'Mud clings to boots and paws. The next four steps leave brown prints that break up as you go. Stepping in a puddle rinses the mud away and leaves wet tracks.',
+    note: 'Staged gameplay at normal speed with a closer camera. Watch the first steps onto the road in the Haunted Hollow.'
+  },
+  {
     id: 'grassland-hills', date: '2026-12-23', version: '2.38.0', category: 'World', title: 'Hills and valleys in the Crown Acres', seconds: 8, audio: false,
     description: 'Follow the dirt roads down into grassy valleys and back up over rounded hilltops. The ground levels out around towns, cottages and watchtowers.',
     note: 'Staged gameplay at normal speed. An overhead view follows the descent, then the camera moves behind the hero for the climb.'
