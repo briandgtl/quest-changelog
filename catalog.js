@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'star-variety', date: '2026-12-23', version: '2.39.2', category: 'World', title: 'A quieter night sky', seconds: 8, audio: false,
+    description: 'Fewer stars fill the night sky. A few bright points stand out among the faint ones, both from a watchtower and in puddles after rain.',
+    note: 'Staged gameplay at normal speed in the Crown Acres. The lookout view cuts to a closer view of a roadside puddle.'
+  },
+  {
     id: 'puddle-stars', date: '2026-12-23', version: '2.39.1', category: 'World', title: 'Starlight in puddles', seconds: 6, audio: false,
     description: 'On clear nights, stars shine in puddles left by the rain. Passing clouds hide them, and each footstep sends ripples through the reflection.',
     note: 'Staged gameplay at normal speed with a closer camera on a road in the Crown Acres.'
