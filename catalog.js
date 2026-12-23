@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'darker-night', date: '2026-12-23', version: '2.38.3', category: 'World', title: 'Darker nights', seconds: 6, audio: false,
+    description: 'Outdoor nights are 10% darker, including the view from a watchtower. The change fades in after sunset and lifts by sunrise. Menus and the compass keep their brightness.',
+    note: 'Staged comparison at normal speed. The first three seconds show 2.38.2, followed by the same road at midnight in 2.38.3.'
+  },
+  {
+    id: 'lookout-stars', date: '2026-12-23', version: '2.38.2', category: 'World', title: 'Stars over the Crown Acres', seconds: 8, audio: false,
+    description: 'Climb a watchtower after dark and look between the rafters. Stars shine through breaks in the clouds and hold their places as you turn.',
+    note: 'Staged lookout view. A sunset time-lapse cuts to a clear night at normal speed.'
+  },
+  {
+    id: 'sun-path', date: '2026-12-23', version: '2.38.2', category: 'World', title: 'From sunrise to moonset', seconds: 10, audio: false,
+    description: 'The sun and moon rise in the east and set in the west. Follow them across the compass as shadows move the other way. A pink-orange sunset fades into cool moonlight.',
+    note: 'Staged time-lapse on the Oathplain. One full 30-minute cycle passes in ten seconds.'
+  },
+  {
     id: 'mud-tracks', date: '2026-12-23', version: '2.38.1', category: 'Movement', title: 'Muddy footprints', seconds: 6, audio: false,
     description: 'Mud clings to boots and paws. The next four steps leave brown prints that break up as you go. Stepping in a puddle rinses the mud away and leaves wet tracks.',
     note: 'Staged gameplay at normal speed with a closer camera. Watch the first steps onto the road in the Haunted Hollow.'
