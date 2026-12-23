@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'cloud-drift', date: '2026-12-22', version: '2.37.0', category: 'World', title: 'Cloud shadows and storm skies', seconds: 10, audio: false,
+    description: 'Watch shadows sweep across the grass and white clouds drift through roadside puddles. Wind stretches the clouds into wisps. As rain sets in, they gather into broad banks that turn deep blue-gray in a thunderstorm.',
+    note: 'Staged gameplay. The road after rain plays at normal speed. At 0:05 the view switches to a watchtower, where the weather clock runs at 3× speed.'
+  },
+  {
     id: 'gold-cover', date: '2026-12-22', version: '2.36.12', category: 'Interface', title: 'Gold outlines behind solid cover', seconds: 4, audio: false,
     description: 'Walk through tall grass or behind a friendly guard without flashing gold. When a tree or rock blocks your view, the outline still traces the hidden part of your hero.',
     note: 'Staged gameplay at normal speed. Watch the hero pass behind the grass, the guard and then the tree.'
