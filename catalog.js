@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'tree-sway', date: '2026-12-22', version: '2.36.4', category: 'World', title: 'Trees in a high wind', seconds: 5, audio: false,
+    description: 'Watch a gust cross the grass and reach the trees. Trunks bend gently, and the outer branches dip and spring back. The Motion slider adjusts the sway.',
+    note: 'Staged gameplay at normal speed. A steady view of the Oathplain during high winds.'
+  },
+  {
     id: 'torch-height', date: '2026-12-22', version: '2.36.3', category: 'World', title: 'Torches at dusk', seconds: 4, audio: false,
     description: 'Town guards and ruin scouts now hold their torches high from the moment they light them. The flame stays above the shoulder as they walk.',
     note: 'Staged gameplay at normal speed. A guard lights a torch on patrol at Travelers Inn with Original proportions.'
