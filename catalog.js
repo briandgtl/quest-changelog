@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'torch-height', date: '2026-12-22', version: '2.36.3', category: 'World', title: 'Torches at dusk', seconds: 4, audio: false,
+    description: 'Town guards and ruin scouts now hold their torches high from the moment they light them. The flame stays above the shoulder as they walk.',
+    note: 'Staged gameplay at normal speed. A guard lights a torch on patrol at Travelers Inn with Original proportions.'
+  },
+  {
     id: 'shield-spacing', date: '2026-12-22', version: '2.36.2', category: 'Weapons', title: 'A closer fit for shields', seconds: 6, audio: false,
     description: 'Graymore guards now carry their lion shields snugly over their swords on patrol. When you or a guard raise a shield, the leather strap wraps around the forearm and stays against the shield as you move.',
     note: 'Staged gameplay at normal speed. A guard patrols Graymore Keep, then a Warrior sets off across the Crown Acres.'
