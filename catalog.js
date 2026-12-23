@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'menu-atlas', date: '2026-12-23', version: '2.37.5', category: 'Interface', title: 'Roomier menus and a new map of Andar', seconds: 8, audio: false,
+    description: 'The main and pause menus now fit their buttons and controls to your text size. On the map, look for blue-roofed towns, purple ruins and the gold quest diamond among the peaks and forests of Andar.',
+    note: 'Staged gameplay at normal speed with text at 130%. The map zooms in twice, then returns to the full island.'
+  },
+  {
     id: 'wet-tracks', date: '2026-12-23', version: '2.37.4', category: 'Movement', title: 'Wet footprints and smaller boots', seconds: 8, audio: false,
     description: 'Boots leave crisp impressions in snow, grainy edges in sand and faint scuffs on hard floors. After a puddle, the next four steps leave progressively less water. Female characters leave a smaller version of the same tread.',
     note: 'Staged gameplay at normal speed with a closer camera. Compare the male tracks on the left with the female tracks on the right, then watch the difference between dry dirt and the road after a splash.'
