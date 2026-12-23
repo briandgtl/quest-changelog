@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'level-linger', date: '2026-12-23', version: '2.38.5', category: 'Interface', title: 'More time to read Level Up', seconds: 6, audio: true,
+    description: 'The Level Up title and skill point message stay bright for one extra second, then fade out together over 1.5 seconds.',
+    note: 'Staged level gain at normal speed. A final point of XP takes the hero from level 9 to 10.'
+  },
+  {
     id: 'quiet-bones', date: '2026-12-23', version: '2.38.4', category: 'Audio', title: 'Quieter skeletons', seconds: 9, audio: true,
     description: 'Skeletons sound 15% quieter from the first scrape of a hand through the dirt to the last rattle of bones at sunrise. Footsteps on the ground and weapon impacts keep their usual volume.',
     note: 'Two staged encounters at normal speed. The clock advances to sunrise in the second encounter. Music and ambience are off so you can hear the effects.'
