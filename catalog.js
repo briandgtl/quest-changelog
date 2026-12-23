@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wolf-gait', date: '2026-12-22', version: '2.36.7', category: 'Movement', title: 'A firmer wolf stride', seconds: 7.5, audio: false,
+    description: 'Wolves walk, trot and lope as their speed changes. Their front legs brace as each paw lands, then fold as it lifts. Watch the hind legs push off and trail behind in the leap.',
+    note: 'Staged encounter at normal speed, then a half-speed replay. The hero moves out of the landing zone.'
+  },
+  {
     id: 'steady-trees', date: '2026-12-22', version: '2.36.6', category: 'World', title: 'Smoother movement past trees', seconds: 3, audio: false,
     description: 'Tree trunks and crowns now move across the screen in step with the ground as you run. Branches still sway in the wind.',
     note: 'Staged gameplay at normal speed. A run through the Crown Acres in fog, with a turn back through the same grove.'
