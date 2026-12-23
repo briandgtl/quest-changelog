@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'boot-trail', date: '2026-12-22', version: '2.37.1', category: 'Movement', title: 'Fading footprints', seconds: 6, audio: false,
+    description: 'Your boots leave a light trail that fades over the next five steps. Grass springs back as the prints disappear, and puddles still ripple underfoot.',
+    note: 'Staged gameplay at normal speed. Watch the older prints fade along the dirt road and the last few disappear when the hero stops.'
+  },
+  {
     id: 'cloud-drift', date: '2026-12-22', version: '2.37.0', category: 'World', title: 'Cloud shadows and storm skies', seconds: 10, audio: false,
     description: 'Watch shadows sweep across the grass and white clouds drift through roadside puddles. Wind stretches the clouds into wisps. As rain sets in, they gather into broad banks that turn deep blue-gray in a thunderstorm.',
     note: 'Staged gameplay. The road after rain plays at normal speed. At 0:05 the view switches to a watchtower, where the weather clock runs at 3× speed.'
