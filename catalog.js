@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'soft-chirps', date: '2026-12-22', version: '2.36.11', category: 'Audio', title: 'Quieter dialogue chirps', seconds: 8, audio: true,
+    description: 'Chirps during conversations, narration and the settings preview are 15% quieter. Your volume settings and text speed stay the same.',
+    note: 'Staged farmhouse conversation at normal speed. Henry speaks at the previous volume first. The quieter version starts at 0:04. Music and ambience are muted.'
+  },
+  {
     id: 'stone-steps', date: '2026-12-22', version: '2.36.10', category: 'Audio', title: 'Footsteps on the road to Graymore Hall', seconds: 4, audio: true,
     description: 'Listen for the tap of boots on the cobbles as you climb to the Great Hall. Stone, wood, snow and other dry surfaces now come through as clearly as grass and dirt. Puddles and shallow water keep their familiar splash.',
     note: 'Staged gameplay at normal speed. Music and ambience are off so you can hear the steps at the default Effects volume.'
