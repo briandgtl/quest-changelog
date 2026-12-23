@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'field-guide', date: '2026-12-23', version: '2.39.0', category: 'Interface', title: 'Watch a move, then try it', seconds: 12, audio: false,
+    description: 'Open How to play from the main or pause menu. Nine lessons show how to aim, dodge, learn skills and follow a quest. Pause any example, watch at half speed or switch classes to compare all six heroes.',
+    note: 'Three staged examples at normal speed from the gameplay camera. Watch the third hit, the blue dodge cue and the Warrior’s Bull Rush.'
+  },
+  {
     id: 'guard-facing', date: '2026-12-23', version: '2.38.7', category: 'World', title: 'Guards keep watch as you pass', seconds: 6, audio: false,
     description: 'Sentries keep facing out from their posts when you walk past. Patrols still step aside, but they no longer turn to follow you. You can still talk to sentries, and the watch still responds to enemies.',
     note: 'Two staged walks at normal speed, past a Graymore Keep sentry and a patrol on the harbour steps in Thelm.'
