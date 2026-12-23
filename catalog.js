@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'stride-trails', date: '2026-12-22', version: '2.37.3', category: 'Movement', title: 'Lighter footprints and paw prints', seconds: 8, audio: false,
+    description: 'Lighter prints follow each boot as it plants, from a walk to a full run. NPCs and enemies leave their own fading trails. Look for the four toes in each wolf print.',
+    note: 'Staged gameplay at normal speed with a closer camera. At 0:04 a guard, a bandit and a wolf cross the snow.'
+  },
+  {
     id: 'leaf-shape', date: '2026-12-22', version: '2.37.2', category: 'World', title: 'Sharper leaves in the treetops', seconds: 6, audio: false,
     description: 'Sunlight catches the folds of individual leaves. Openings between branches break up the crowns, and darker pine needles reach past the snow. Look for the same pointed leaves on flowering sweetbriar.',
     note: 'Staged gameplay at normal speed. The first two seconds show the previous trees. The same run repeats with the new leaves, followed by autumn colors.'
