@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sword-alternate', date: '2026-12-22', version: '2.36.9', category: 'Combat', title: 'Backhand, then forehand', seconds: 4, audio: false,
+    description: 'Tap attack twice to open with a backhand and follow with a forehand. The second tap can come early or after the first cut settles. Hold attack to keep alternating. Drawing the sword or rolling starts a fresh pair.',
+    note: 'Staged gameplay at normal speed. Two quick taps from the front, then a held attack from the side.'
+  },
+  {
+    id: 'sword-wrist', date: '2026-12-22', version: '2.36.9', category: 'Weapons', title: 'A smoother turn of the wrist', seconds: 4, audio: false,
+    description: 'The forearm turns into each cut while the wrist bends and releases. Watch the blade follow the knuckles through the rising backhand and the descending forehand.',
+    note: 'Staged gameplay at half speed. A closer view of the sword hand.'
+  },
+  {
     id: 'sword-backhand', date: '2026-12-22', version: '2.36.8', category: 'Weapons', title: 'Backhand first', seconds: 4, audio: false,
     description: 'The one-handed sword starts low across the body and sweeps up and out. Hold attack for a descending forehand. Start a fresh attack after recovery to open with the backhand again.',
     note: 'Staged gameplay. A draw and cut at normal speed, then a fresh opening cut from the front at half speed.'
