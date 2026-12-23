@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'field-markers', date: '2026-12-23', version: '2.39.5', category: 'Combat', title: 'Read a wolf’s bite and leap', seconds: 6, audio: false,
+    description: 'The red ring follows your target and the gold ring marks where you clicked. Watch the bite arc or the landing circle turn teal for a perfect dodge. Dashed lines show where a leap or shot is headed.',
+    note: 'Staged wolf encounters at half speed. The first shows a bite and the second shows a pounce.'
+  },
+  {
+    id: 'grass-steps', date: '2026-12-23', version: '2.39.5', category: 'Audio', title: 'Footsteps in the tall grass', seconds: 6, audio: true,
+    description: 'Listen for the rustle under your footsteps, then for the bandit catching up. Enemy steps match yours up close and fade with distance. The Effects slider controls steps, rolls and rustling. Music and ambience play a little more quietly.',
+    note: 'Staged pursuit at normal speed. Tap play for sound. Music and ambience are muted here so you can hear each step.'
+  },
+  {
     id: 'fluid-stride', date: '2026-12-23', version: '2.39.4', category: 'Movement', title: 'A taller, smoother stride', seconds: 6, audio: false,
     description: 'Watch the knees bend as a walk turns into a run. Your hero pushes off farther behind the hips, keeps the elbows close and settles back into balance on stopping.',
     note: 'Staged gameplay at normal speed. A close side view follows a Warrior and a Rogue on the same path.'
