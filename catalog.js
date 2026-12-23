@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'stone-steps', date: '2026-12-22', version: '2.36.10', category: 'Audio', title: 'Footsteps on the road to Graymore Hall', seconds: 4, audio: true,
+    description: 'Listen for the tap of boots on the cobbles as you climb to the Great Hall. Stone, wood, snow and other dry surfaces now come through as clearly as grass and dirt. Puddles and shallow water keep their familiar splash.',
+    note: 'Staged gameplay at normal speed. Music and ambience are off so you can hear the steps at the default Effects volume.'
+  },
+  {
     id: 'sword-alternate', date: '2026-12-22', version: '2.36.9', category: 'Combat', title: 'Backhand, then forehand', seconds: 4, audio: false,
     description: 'Tap attack twice to open with a backhand and follow with a forehand. The second tap can come early or after the first cut settles. Hold attack to keep alternating. Drawing the sword or rolling starts a fresh pair.',
     note: 'Staged gameplay at normal speed. Two quick taps from the front, then a held attack from the side.'
