@@ -1,6 +1,36 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'fluid-stride', date: '2026-12-23', version: '2.39.4', category: 'Movement', title: 'A taller, smoother stride', seconds: 6, audio: false,
+    description: 'Watch the knees bend as a walk turns into a run. Your hero pushes off farther behind the hips, keeps the elbows close and settles back into balance on stopping.',
+    note: 'Staged gameplay at normal speed. A close side view follows a Warrior and a Rogue on the same path.'
+  },
+  {
+    id: 'swinging-blades', date: '2026-12-23', version: '2.39.4', category: 'Weapons', title: 'Paired blades swing with your stride', seconds: 6, audio: false,
+    description: 'Run with daggers or runeblades drawn and both hands swing past your hips, blades low and pointing ahead. Stop and both blades come back up to guard.',
+    note: 'Staged gameplay at normal speed. The Rogue runs first, followed by the Necro-Knight.'
+  },
+  {
+    id: 'steady-hafts', date: '2026-12-23', version: '2.39.4', category: 'Weapons', title: 'Smoother axe and hammer draws', seconds: 6, audio: false,
+    description: 'Your hands turn with the haft as a heavy weapon comes off your back. Tap attack during the draw and your leading hand follows the grip into the first swing.',
+    note: 'Staged gameplay at normal speed. The Warrior draws and stows an axe. The Paladin attacks partway through a hammer draw.'
+  },
+  {
+    id: 'sword-forearms', date: '2026-12-23', version: '2.39.4', category: 'Combat', title: 'Sword cuts from the shoulder', seconds: 4, audio: false,
+    description: 'The shoulder and forearm share the turn through a one-handed cut. Watch the sword hand as the blade crosses the body and returns to guard.',
+    note: 'Staged practice swings at normal speed with a one-handed sword and shield.'
+  },
+  {
+    id: 'idle-life', date: '2026-12-23', version: '2.39.4', category: 'Movement', title: 'A moment to catch your breath', seconds: 8, audio: false,
+    description: 'Pause on the trail and your hero glances around, shifts weight and relaxes. Each class has its own mix of small gestures, from rolling a shoulder to flexing a hand.',
+    note: 'Staged gameplay at normal speed. A close view of a Mage at rest with Motion turned up.'
+  },
+  {
+    id: 'friendly-wave', date: '2026-12-23', version: '2.39.4', category: 'World', title: 'Townsfolk wave hello', seconds: 4, audio: false,
+    description: 'Walk up to a villager and they raise an open hand overhead, wave and lower it again. They wait until you leave and return before waving again.',
+    note: 'Staged gameplay at normal speed. A Warrior approaches Orren by the village well.'
+  },
+  {
     id: 'star-shimmer', date: '2026-12-23', version: '2.39.3', category: 'World', title: 'A few stars twinkle', seconds: 8, audio: false,
     description: 'Look between the watchtower rafters to see a few stars brighten and fade at different times. Their reflections shimmer in still puddles, too. The Motion setting controls the effect.',
     note: 'Staged gameplay at normal speed in the Crown Acres. The lookout view cuts to a close view of a roadside puddle.'
