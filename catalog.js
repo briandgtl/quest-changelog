@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'leaf-shape', date: '2026-12-22', version: '2.37.2', category: 'World', title: 'Sharper leaves in the treetops', seconds: 6, audio: false,
+    description: 'Sunlight catches the folds of individual leaves. Openings between branches break up the crowns, and darker pine needles reach past the snow. Look for the same pointed leaves on flowering sweetbriar.',
+    note: 'Staged gameplay at normal speed. The first two seconds show the previous trees. The same run repeats with the new leaves, followed by autumn colors.'
+  },
+  {
     id: 'boot-trail', date: '2026-12-22', version: '2.37.1', category: 'Movement', title: 'Fading footprints', seconds: 6, audio: false,
     description: 'Your boots leave a light trail that fades over the next five steps. Grass springs back as the prints disappear, and puddles still ripple underfoot.',
     note: 'Staged gameplay at normal speed. Watch the older prints fade along the dirt road and the last few disappear when the hero stops.'
