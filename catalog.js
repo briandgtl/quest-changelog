@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'steady-trees', date: '2026-12-22', version: '2.36.6', category: 'World', title: 'Smoother movement past trees', seconds: 3, audio: false,
+    description: 'Tree trunks and crowns now move across the screen in step with the ground as you run. Branches still sway in the wind.',
+    note: 'Staged gameplay at normal speed. A run through the Crown Acres in fog, with a turn back through the same grove.'
+  },
+  {
+    id: 'torch-alarm', date: '2026-12-22', version: '2.36.5', category: 'Weapons', title: 'From torch to sword and shield', seconds: 4, audio: false,
+    description: 'When a guard answers an alarm, the torch goes out before the shield comes up. The sword now clears the guard’s gauntlet even with Motion off.',
+    note: 'Staged gameplay at normal speed. A guard at Travelers Inn responds to a bandit with Motion on, then with Motion off.'
+  },
+  {
     id: 'tree-sway', date: '2026-12-22', version: '2.36.4', category: 'World', title: 'Trees in a high wind', seconds: 5, audio: false,
     description: 'Watch a gust cross the grass and reach the trees. Trunks bend gently, and the outer branches dip and spring back. The Motion slider adjusts the sway.',
     note: 'Staged gameplay at normal speed. A steady view of the Oathplain during high winds.'
