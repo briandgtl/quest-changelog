@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hollow-bones', date: '2026-12-23', version: '2.38.6', category: 'Audio', title: 'A hollow bone rattle', seconds: 9, audio: true,
+    description: 'Listen for a low, hollow knock as a skeleton pulls itself out of the dirt. Its joints clack as it walks, then tumble into a soft rattle at sunrise. The 15% volume cut stays in place.',
+    note: 'Two staged encounters at normal speed. The clock advances to sunrise in the second. Music, ambience and the gold jingle are muted for this preview.'
+  },
+  {
     id: 'level-linger', date: '2026-12-23', version: '2.38.5', category: 'Interface', title: 'More time to read Level Up', seconds: 6, audio: true,
     description: 'The Level Up title and skill point message stay bright for one extra second, then fade out together over 1.5 seconds.',
     note: 'Staged level gain at normal speed. A final point of XP takes the hero from level 9 to 10.'
