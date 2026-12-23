@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'puddle-stars', date: '2026-12-23', version: '2.39.1', category: 'World', title: 'Starlight in puddles', seconds: 6, audio: false,
+    description: 'On clear nights, stars shine in puddles left by the rain. Passing clouds hide them, and each footstep sends ripples through the reflection.',
+    note: 'Staged gameplay at normal speed with a closer camera on a road in the Crown Acres.'
+  },
+  {
     id: 'field-guide', date: '2026-12-23', version: '2.39.0', category: 'Interface', title: 'Watch a move, then try it', seconds: 12, audio: false,
     description: 'Open How to play from the main or pause menu. Nine lessons show how to aim, dodge, learn skills and follow a quest. Pause any example, watch at half speed or switch classes to compare all six heroes.',
     note: 'Three staged examples at normal speed from the gameplay camera. Watch the third hit, the blue dodge cue and the Warrior’s Bull Rush.'
