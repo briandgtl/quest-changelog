@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'wet-tracks', date: '2026-12-23', version: '2.37.4', category: 'Movement', title: 'Wet footprints and smaller boots', seconds: 8, audio: false,
+    description: 'Boots leave crisp impressions in snow, grainy edges in sand and faint scuffs on hard floors. After a puddle, the next four steps leave progressively less water. Female characters leave a smaller version of the same tread.',
+    note: 'Staged gameplay at normal speed with a closer camera. Compare the male tracks on the left with the female tracks on the right, then watch the difference between dry dirt and the road after a splash.'
+  },
+  {
     id: 'stride-trails', date: '2026-12-22', version: '2.37.3', category: 'Movement', title: 'Lighter footprints and paw prints', seconds: 8, audio: false,
     description: 'Lighter prints follow each boot as it plants, from a walk to a full run. NPCs and enemies leave their own fading trails. Look for the four toes in each wolf print.',
     note: 'Staged gameplay at normal speed with a closer camera. At 0:04 a guard, a bandit and a wolf cross the snow.'
