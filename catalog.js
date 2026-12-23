@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'guard-facing', date: '2026-12-23', version: '2.38.7', category: 'World', title: 'Guards keep watch as you pass', seconds: 6, audio: false,
+    description: 'Sentries keep facing out from their posts when you walk past. Patrols still step aside, but they no longer turn to follow you. You can still talk to sentries, and the watch still responds to enemies.',
+    note: 'Two staged walks at normal speed, past a Graymore Keep sentry and a patrol on the harbour steps in Thelm.'
+  },
+  {
     id: 'hollow-bones', date: '2026-12-23', version: '2.38.6', category: 'Audio', title: 'A hollow bone rattle', seconds: 9, audio: true,
     description: 'Listen for a low, hollow knock as a skeleton pulls itself out of the dirt. Its joints clack as it walks, then tumble into a soft rattle at sunrise. The 15% volume cut stays in place.',
     note: 'Two staged encounters at normal speed. The clock advances to sunrise in the second. Music, ambience and the gold jingle are muted for this preview.'
