@@ -1,6 +1,46 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sword-backhand', date: '2026-12-22', version: '2.36.8', category: 'Weapons', title: 'Backhand first', seconds: 4, audio: false,
+    description: 'The one-handed sword starts low across the body and sweeps up and out. Hold attack for a descending forehand. Start a fresh attack after recovery to open with the backhand again.',
+    note: 'Staged gameplay. A draw and cut at normal speed, then a fresh opening cut from the front at half speed.'
+  },
+  {
+    id: 'hero-momentum', date: '2026-12-22', version: '2.36.8', category: 'Movement', title: 'A quicker first step and a softer stop', seconds: 4, audio: false,
+    description: 'Your stride lengthens as you pick up speed. Watch the Rogue lean forward, brake, then push off in the opposite direction. Dodges still start on the first press.',
+    note: 'Staged gameplay at half speed.'
+  },
+  {
+    id: 'armed-strides', date: '2026-12-22', version: '2.36.8', category: 'Movement', title: 'Running with a heavy weapon', seconds: 4, audio: false,
+    description: 'Each class carries its weight differently at a run. The Paladin shifts onto one foot at rest, then carries the hammer with both hands as its head dips behind each stride.',
+    note: 'Staged gameplay at normal speed.'
+  },
+  {
+    id: 'melee-weight', date: '2026-12-22', version: '2.36.8', category: 'Combat', title: 'Step into the swing', seconds: 4, audio: false,
+    description: 'A standing melee attack steps forward when there is room. The hips turn before the weapon comes through. If you attack on the run, you slow into the hit and regain speed on the follow-through.',
+    note: 'Staged gameplay at half speed. Two hammer swings on open ground.'
+  },
+  {
+    id: 'swing-release', date: '2026-12-22', version: '2.36.8', category: 'Combat', title: 'Caught mid-swing', seconds: 4, audio: false,
+    description: 'A stun interrupts the attack as the guard buckles, lowers the sword and sways. Rolling out of your own swing also carries the arm movement into the dodge.',
+    note: 'Staged encounter at half speed. The guard on the right is stunned during the windup.'
+  },
+  {
+    id: 'enemy-momentum', date: '2026-12-22', version: '2.36.8', category: 'Movement', title: 'Closing the distance', seconds: 4, audio: false,
+    description: 'Enemies build speed as they approach, slow into turns and plant their feet to attack. Off duty, wandering enemies pause between short walks.',
+    note: 'Staged encounter at half speed. The camera follows the approaching guard.'
+  },
+  {
+    id: 'soul-scaling', date: '2026-12-22', version: '2.36.8', category: 'Combat', title: 'A steadier bonus from souls', seconds: 4, audio: false,
+    description: 'Each soul gives the Necro-Knight 1% more Attack and Arcana, up to 12%. With starter gear and all twelve souls, this level 0 hero takes three hits to defeat a level 1 guard.',
+    note: 'Staged encounter at normal speed. Stationary target with critical hits disabled.'
+  },
+  {
+    id: 'enemy-health', date: '2026-12-22', version: '2.36.8', category: 'Combat', title: 'Enemies have 15% more health', seconds: 4, audio: false,
+    description: 'Ordinary enemies and elites have 15% more health. Watch this level 1 guard survive the third hit from a level 0 Warrior and fall to the fourth.',
+    note: 'Staged encounter at normal speed. Starter sword, stationary target and no critical hits.'
+  },
+  {
     id: 'wolf-gait', date: '2026-12-22', version: '2.36.7', category: 'Movement', title: 'A firmer wolf stride', seconds: 7.5, audio: false,
     description: 'Wolves walk, trot and lope as their speed changes. Their front legs brace as each paw lands, then fold as it lifts. Watch the hind legs push off and trail behind in the leap.',
     note: 'Staged encounter at normal speed, then a half-speed replay. The hero moves out of the landing zone.'
