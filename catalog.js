@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'gold-cover', date: '2026-12-22', version: '2.36.12', category: 'Interface', title: 'Gold outlines behind solid cover', seconds: 4, audio: false,
+    description: 'Walk through tall grass or behind a friendly guard without flashing gold. When a tree or rock blocks your view, the outline still traces the hidden part of your hero.',
+    note: 'Staged gameplay at normal speed. Watch the hero pass behind the grass, the guard and then the tree.'
+  },
+  {
     id: 'soft-chirps', date: '2026-12-22', version: '2.36.11', category: 'Audio', title: 'Quieter dialogue chirps', seconds: 8, audio: true,
     description: 'Chirps during conversations, narration and the settings preview are 15% quieter. Your volume settings and text speed stay the same.',
     note: 'Staged farmhouse conversation at normal speed. Henry speaks at the previous volume first. The quieter version starts at 0:04. Music and ambience are muted.'
