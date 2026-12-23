@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quiet-bones', date: '2026-12-23', version: '2.38.4', category: 'Audio', title: 'Quieter skeletons', seconds: 9, audio: true,
+    description: 'Skeletons sound 15% quieter from the first scrape of a hand through the dirt to the last rattle of bones at sunrise. Footsteps on the ground and weapon impacts keep their usual volume.',
+    note: 'Two staged encounters at normal speed. The clock advances to sunrise in the second encounter. Music and ambience are off so you can hear the effects.'
+  },
+  {
     id: 'darker-night', date: '2026-12-23', version: '2.38.3', category: 'World', title: 'Darker nights', seconds: 6, audio: false,
     description: 'Outdoor nights are 10% darker, including the view from a watchtower. The change fades in after sunset and lifts by sunrise. Menus and the compass keep their brightness.',
     note: 'Staged comparison at normal speed. The first three seconds show 2.38.2, followed by the same road at midnight in 2.38.3.'
