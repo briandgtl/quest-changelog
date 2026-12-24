@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'layered-leaves', date: '2026-12-23', version: '2.41.1', category: 'World', title: 'Smaller leaves in layered treetops', seconds: 6, audio: false,
+    description: 'Broadleaf trees have twice as many leaves, each about half as long. The leaves alternate along short twigs, with sunlit tips overlapping the darker branches below.',
+    note: 'Staged grove at normal speed. The same oak appears before the change and again at 0:02. At 0:04, look for the new layers in the autumn trees.'
+  },
+  {
     id: 'quiet-cottages', date: '2026-12-23', version: '2.41.0', category: 'World', title: 'Abandoned cottages replace farmsteads', seconds: 5, audio: false,
     description: 'Look for broken roof tiles and ivy where wilderness farmsteads once stood. Step inside to search for treasure or a regional book. Your atlas keeps the same pins, and any rewards you left behind are now indoors.',
     note: 'Staged visit to a hillside cottage in the Crown Acres at normal speed. This cottage has a chest and a copy of Windfalls. Other cottages may be empty.'
