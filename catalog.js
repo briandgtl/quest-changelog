@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'marble-vigil', date: '2026-12-23', version: '2.43.0', category: 'World', title: 'Six fires for Prince Regent Thelm', seconds: 12, audio: false,
+    description: 'Six bonfires light the open marble court on Eclipse Island. Read the plaque at Thelm’s feet to hear from the children of the last boat. Find Ehad’s prayer beneath the cracked gold bell and the exile’s account in the floor east of the statue.',
+    note: 'Staged walk at normal speed with the HUD hidden until the plaque opens at 0:06. Both writings from the old cottages still count toward your journal.'
+  },
+  {
     id: 'thelm-memorial', date: '2026-12-23', version: '2.42.0', category: 'World', title: 'Prince Regent Thelm’s memorial', seconds: 7, audio: false,
     description: 'On Eclipse Island, a 25-metre marble statue shows Prince Regent Thelm reaching out to the last boat. The cracked gold bell hangs beside him. Four paladins of the Order of Ehad keep watch, and the island is free of enemies day and night.',
     note: 'Staged visit at normal speed with the HUD hidden. Look for the crown and cloak from The Last Boat at 0:03 and the split in the bell at 0:05. Ring the smaller bell to sail home.'
