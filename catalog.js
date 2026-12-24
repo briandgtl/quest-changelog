@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-plaque', date: '2026-12-24', version: '2.44.1', category: 'World', title: 'Thelm’s dedication', seconds: 9, audio: false,
+    description: 'Candles flank the plaque at the foot of Thelm’s statue. Tap the bronze tablet or press F nearby to read the new dedication beneath the ship’s emblem.',
+    note: 'Staged approach at normal speed. The inscription can be read again without changing quest progress.'
+  },
+  {
+    id: 'isle-marble', date: '2026-12-24', version: '2.44.1', category: 'World', title: 'Steady marble underfoot', seconds: 12, audio: false,
+    description: 'The gold and ivory stars stay in place as you cross Eclipse Island. The joints between the marble tiles are sealed, and the blue and gold trim now meets each step cleanly along all five flights.',
+    note: 'Staged walks at normal speed with the HUD hidden. Watch the trim while climbing from the quay and descending from the memorial.'
+  },
+  {
     id: 'eclipse-landing', date: '2026-12-24', version: '2.44.0', category: 'World', title: 'From the ferry to Thelm’s memorial', seconds: 13, audio: false,
     description: 'Four paladins greet the ferry at the new Eclipse Island dock. Climb five flights of marble steps past a garden terrace to see Prince Regent Thelm raise his hand toward the harbour. The cracked bell stands behind him, across the court.',
     note: 'Staged visit at normal speed with the HUD hidden. Three stretches of the climb lead into a close-up of the statue and bell.'
