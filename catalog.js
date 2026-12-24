@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'resume-hero', date: '2026-12-24', version: '2.45.5', category: 'Interface', title: 'Choose your hero in Resume Game', seconds: 6, audio: false,
+    description: 'Select Resume Game to see your saved heroes. Choose a portrait to continue with that hero, or go back without loading a save. New Character still takes you straight to class selection.',
+    note: 'Staged saves at normal speed. The controller moves down to Rowan in slot 3, then resumes the game in Graymore.'
+  },
+  {
     id: 'graymore-arch', date: '2026-12-24', version: '2.45.4', category: 'World', title: 'Steady stonework at Graymore’s gate', seconds: 6, audio: false,
     description: 'The stones inside Graymore’s outer arch no longer flicker as you walk past the red banners. The road through the gate stays the same width.',
     note: 'Two staged walks at normal speed. Watch the stonework above the left banner up close, then see the whole arch from the road at 0:03.'
