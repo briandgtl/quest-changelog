@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'cliff-gardens', date: '2026-12-24', version: '2.45.1', category: 'World', title: 'Cliff gardens of Thelm', seconds: 10, audio: false,
+    description: 'Thelm’s coastal bushes now grow in pockets of soil and moss along the cliff face. Broken layers of stone run down to the harbor, where the tide darkens the rocks.',
+    note: 'Staged harbor views at normal speed. Compare the east cliff at 0:02 and the west cliff at 0:06. The final view follows the rocks at the waterline.'
+  },
+  {
+    id: 'fieldstone', date: '2026-12-24', version: '2.45.0', category: 'World', title: 'Weathered rock and deeper grass shadows', seconds: 10, audio: false,
+    description: 'Boulders have chipped edges, mineral flecks and cracks that run across their faces. Moss and snow settle on the ledges. Darker roots and patches of exposed soil break up the grass.',
+    note: 'Staged comparison at normal speed. The meadow changes at 0:02 and the bare rocks at 0:06. At 0:08, follow the seams over the sea arch.'
+  },
+  {
     id: 'isle-survey', date: '2026-12-24', version: '2.44.5', category: 'World', title: 'From the ferry to Thelm’s memorial', seconds: 11, audio: false,
     description: 'The gold edging and marble meet cleanly at the pier ends and quay corners. Both boats have smooth rails, and the stonework and flowers stay steady as you circle Thelm’s statue and the bell.',
     note: 'Four staged walks at normal speed with the HUD hidden.'
