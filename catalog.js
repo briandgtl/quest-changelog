@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'softer-radiance', date: '2026-12-23', version: '2.39.7', category: 'Audio', title: 'A softer level-up chime', seconds: 8, audio: true,
+    description: 'Radiance plays 12% quieter when you gain a level. The twinkles still land with the golden stars.',
+    note: 'Staged level gains at normal speed with music and ambience muted. Hear the old level first and the quieter chime at 0:04.'
+  },
+  {
+    id: 'storm-crack', date: '2026-12-23', version: '2.39.7', category: 'Audio', title: 'A sharper crack of thunder', seconds: 12, audio: true,
+    description: 'Listen after the flash for a burst of electrical snaps at the start of the boom. The crackle fades into the low roll of thunder.',
+    note: 'Staged storm at normal speed with two lightning flashes. The first three seconds preview the old sound. The second strike plays the full new roll. Music and rain audio are muted.'
+  },
+  {
     id: 'chirps-80', date: '2026-12-23', version: '2.39.6', category: 'Audio', title: 'Softer voices and narration', seconds: 8, audio: true,
     description: 'Chirps during conversations, narration and the settings preview are another 20% quieter. Your volume settings and text speed stay the same.',
     note: 'Staged farmhouse conversation at normal speed. Henry speaks at the previous volume first. The quieter version starts at 0:04. Music and ambience are muted.'
