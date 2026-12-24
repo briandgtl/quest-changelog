@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-memorial', date: '2026-12-23', version: '2.42.0', category: 'World', title: 'Prince Regent Thelm’s memorial', seconds: 7, audio: false,
+    description: 'On Eclipse Island, a 25-metre marble statue shows Prince Regent Thelm reaching out to the last boat. The cracked gold bell hangs beside him. Four paladins of the Order of Ehad keep watch, and the island is free of enemies day and night.',
+    note: 'Staged visit at normal speed with the HUD hidden. Look for the crown and cloak from The Last Boat at 0:03 and the split in the bell at 0:05. Ring the smaller bell to sail home.'
+  },
+  {
     id: 'layered-leaves', date: '2026-12-23', version: '2.41.1', category: 'World', title: 'Smaller leaves in layered treetops', seconds: 6, audio: false,
     description: 'Broadleaf trees have twice as many leaves, each about half as long. The leaves alternate along short twigs, with sunlit tips overlapping the darker branches below.',
     note: 'Staged grove at normal speed. The same oak appears before the change and again at 0:02. At 0:04, look for the new layers in the autumn trees.'
