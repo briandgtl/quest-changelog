@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'regent-sculpt', date: '2026-12-23', version: '2.43.1', category: 'World', title: 'Thelm reaches for the last boat', seconds: 7, audio: false,
+    description: 'Prince Regent Thelm leans over a bent knee and looks down toward the next passenger. The marble figure has a slimmer crown, smaller boots and a more natural reach. It still stands 25 metres tall.',
+    note: 'Staged visit at normal speed with the HUD hidden. See the whole figure from the side, the open circlet up close, then the court from the usual gameplay angle.'
+  },
+  {
     id: 'marble-vigil', date: '2026-12-23', version: '2.43.0', category: 'World', title: 'Six fires for Prince Regent Thelm', seconds: 12, audio: false,
     description: 'Six bonfires light the open marble court on Eclipse Island. Read the plaque at Thelm’s feet to hear from the children of the last boat. Find Ehad’s prayer beneath the cracked gold bell and the exile’s account in the floor east of the statue.',
     note: 'Staged walk at normal speed with the HUD hidden until the plaque opens at 0:06. Both writings from the old cottages still count toward your journal.'
