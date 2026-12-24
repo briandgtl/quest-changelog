@@ -3,7 +3,7 @@ const changes = [
   {
     id: 'quiet-cottages', date: '2026-12-23', version: '2.41.0', category: 'World', title: 'Abandoned cottages replace farmsteads', seconds: 5, audio: false,
     description: 'Look for broken roof tiles and ivy where wilderness farmsteads once stood. Step inside to search for treasure or a regional book. Your atlas keeps the same pins, and any rewards you left behind are now indoors.',
-    note: 'Staged visit in the Crown Acres at normal speed. This cottage has a chest and a copy of Windfalls. Other cottages may be empty.'
+    note: 'Staged visit to a hillside cottage in the Crown Acres at normal speed. This cottage has a chest and a copy of Windfalls. Other cottages may be empty.'
   },
   {
     id: 'skill-preview', date: '2026-12-23', version: '2.40.0', category: 'Interface', title: 'Preview skills before you learn them', seconds: 10, audio: false,
