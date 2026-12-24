@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sun-bearings', date: '2026-12-24', version: '2.45.3', category: 'World', title: 'Sunrise in the east, sunset in the west', seconds: 10, audio: false,
+    description: 'Face east from a watchtower to see the sun rise. Turn west at dusk to watch it slip below the horizon. Morning shadows stretch west, and evening shadows stretch east.',
+    note: 'Staged time-lapse from one Oathplain watchtower at 15× speed. The compass points east over the keep at dawn, then west over the trees at 0:05.'
+  },
+  {
     id: 'island-stone', date: '2026-12-24', version: '2.45.2', category: 'World', title: 'Sharper cliffs and safer footing', seconds: 10, audio: false,
     description: 'Across all six regions and Eclipse Island, grass now breaks sharply into layers of weathered stone. Walk, roll or dash toward a cliff and your character stops on solid ground. The outer map boundary also blocks movement.',
     note: 'Staged views at normal speed. Compare the cliffs beside the Eclipse stairs at 0:02, then visit two mainland coasts. At 0:07, watch a roll stop at the island’s edge and the player step back.'
