@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quiet-cottages', date: '2026-12-23', version: '2.41.0', category: 'World', title: 'Abandoned cottages replace farmsteads', seconds: 5, audio: false,
+    description: 'Look for broken roof tiles and ivy where wilderness farmsteads once stood. Step inside to search for treasure or a regional book. Your atlas keeps the same pins, and any rewards you left behind are now indoors.',
+    note: 'Staged visit in the Crown Acres at normal speed. This cottage has a chest and a copy of Windfalls. Other cottages may be empty.'
+  },
+  {
     id: 'skill-preview', date: '2026-12-23', version: '2.40.0', category: 'Interface', title: 'Preview skills before you learn them', seconds: 10, audio: false,
     description: 'Watch all 35 active skills and ultimates in the skill tree, even while locked. On a controller, highlight a skill or item and press A once to learn or equip it. Press X for more options.',
     note: 'Staged Mage session at normal speed with simulated controller input. Frost Nova moves to slot 2, followed by previews of Glacial Spike and Blizzard against wolves. Turn Motion off for stills.'
