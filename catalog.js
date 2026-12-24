@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-neck', date: '2026-12-23', version: '2.43.2', category: 'World', title: 'Thelm’s profile', seconds: 7, audio: false,
+    description: 'Prince Regent Thelm’s head sits closer to his shoulders. The carved neck tapers below his jaw, and the blue and gold trim of his cloak follows his collarbones.',
+    note: 'Staged visit at normal speed with the HUD hidden. Two close views show the neck and collar before the camera returns to the usual gameplay angle.'
+  },
+  {
     id: 'regent-sculpt', date: '2026-12-23', version: '2.43.1', category: 'World', title: 'Thelm reaches for the last boat', seconds: 7, audio: false,
     description: 'Prince Regent Thelm leans over a bent knee and looks down toward the next passenger. The marble figure has a slimmer crown, smaller boots and a more natural reach. It still stands 25 metres tall.',
     note: 'Staged visit at normal speed with the HUD hidden. See the whole figure from the side, the open circlet up close, then the court from the usual gameplay angle.'
