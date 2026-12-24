@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eclipse-grass', date: '2026-12-24', version: '2.43.3', category: 'World', title: 'Eclipse Island before the memorial', seconds: 12, audio: false,
+    description: 'Wild grass grows at the edge of the bluff. Ehad and Thelm face each other on worn flagstones beneath the altar bell, with only the sea and a rocky headland beyond.',
+    note: 'Four scenes from the opening, shown for three seconds each. The full story holds each illustration for ten seconds.'
+  },
+  {
     id: 'thelm-neck', date: '2026-12-23', version: '2.43.2', category: 'World', title: 'Thelm’s profile', seconds: 7, audio: false,
     description: 'Prince Regent Thelm’s head sits closer to his shoulders. The carved neck tapers below his jaw, and the blue and gold trim of his cloak follows his collarbones.',
     note: 'Staged visit at normal speed with the HUD hidden. Two close views show the neck and collar before the camera returns to the usual gameplay angle.'
