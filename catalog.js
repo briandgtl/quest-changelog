@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'moonlit-bell', date: '2026-12-24', version: '2.43.4', category: 'World', title: 'The altar bell in the moonlight', seconds: 6, audio: false,
+    description: 'A single ivy-covered arch holds the unbroken bell above the grass on Eclipse Island. The bell overlooks the ritual and the fight that follows.',
+    note: 'Eclipse Island and The Host from the opening, shown for three seconds each. Both illustrations run for ten seconds in the game.'
+  },
+  {
     id: 'eclipse-grass', date: '2026-12-24', version: '2.43.3', category: 'World', title: 'Eclipse Island before the memorial', seconds: 12, audio: false,
     description: 'Wild grass grows at the edge of the bluff. Ehad and Thelm face each other on worn flagstones beneath the altar bell, with only the sea and a rocky headland beyond.',
     note: 'Four scenes from the opening, shown for three seconds each. The full story holds each illustration for ten seconds.'
