@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'chirps-80', date: '2026-12-23', version: '2.39.6', category: 'Audio', title: 'Softer voices and narration', seconds: 8, audio: true,
+    description: 'Chirps during conversations, narration and the settings preview are another 20% quieter. Your volume settings and text speed stay the same.',
+    note: 'Staged farmhouse conversation at normal speed. Henry speaks at the previous volume first. The quieter version starts at 0:04. Music and ambience are muted.'
+  },
+  {
     id: 'field-markers', date: '2026-12-23', version: '2.39.5', category: 'Combat', title: 'Read a wolf’s bite and leap', seconds: 6, audio: false,
     description: 'The red ring follows your target and the gold ring marks where you clicked. Watch the bite arc or the landing circle turn teal for a perfect dodge. Dashed lines show where a leap or shot is headed.',
     note: 'Staged wolf encounters at half speed. The first shows a bite and the second shows a pounce.'
