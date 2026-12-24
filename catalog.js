@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'isle-walls', date: '2026-12-24', version: '2.44.3', category: 'World', title: 'Marble walls on Eclipse Island', seconds: 7, audio: false,
+    description: 'The pale marble below the blue trim stays visible as you climb the stairs and cross the garden terrace. The dark foundation no longer flashes through the wall beside the flower beds.',
+    note: 'Staged walk at normal speed with the HUD hidden. The camera follows the outside of the stair wall.'
+  },
+  {
     id: 'thelm-horizon', date: '2026-12-24', version: '2.44.2', category: 'World', title: 'The view toward Thelm', seconds: 6, audio: false,
     description: 'In both moonlit views of Eclipse Island, the burning harbour lies across the water to the right of the ritual. The city still bears its old name, Port Ivory.',
     note: 'Eclipse Island and The Host from the opening, shown for three seconds each. Each scene lasts ten seconds in the game.'
