@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'resume-red', date: '2026-12-23', version: '2.39.8', category: 'Interface', title: 'One red for menu buttons', seconds: 8, audio: false,
+    description: 'Save and return to title, New Character and other red buttons now match Resume. Selected tabs share the same red, with a brighter edge when you hover.',
+    note: 'Staged menu tour at normal speed. Compare the buttons on Pause, Settings, the world map and the title menu.'
+  },
+  {
     id: 'softer-radiance', date: '2026-12-23', version: '2.39.7', category: 'Audio', title: 'A softer level-up chime', seconds: 8, audio: true,
     description: 'Radiance plays 12% quieter when you gain a level. The twinkles still land with the golden stars.',
     note: 'Staged level gains at normal speed with music and ambience muted. Hear the old level first and the quieter chime at 0:04.'
