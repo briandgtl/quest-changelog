@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'isle-survey', date: '2026-12-24', version: '2.44.5', category: 'World', title: 'From the ferry to Thelm’s memorial', seconds: 11, audio: false,
+    description: 'The gold edging and marble meet cleanly at the pier ends and quay corners. Both boats have smooth rails, and the stonework and flowers stay steady as you circle Thelm’s statue and the bell.',
+    note: 'Four staged walks at normal speed with the HUD hidden.'
+  },
+  {
     id: 'round-bell', date: '2026-12-24', version: '2.44.4', category: 'World', title: 'The ivy on Eclipse Island’s bell arch', seconds: 16, audio: false,
     description: 'The same round arch frames the bell from the ritual to the memorial. Ivy trails down both pillars, with a longer vine on the left. The bell hangs higher in the court and its chain reaches just above the altar.',
     note: 'All six opening scenes are shown for two seconds each. The final four seconds show a staged camera move around the in-game bell at normal speed with the HUD hidden.'
