@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'graymore-arch', date: '2026-12-24', version: '2.45.4', category: 'World', title: 'Steady stonework at Graymore’s gate', seconds: 6, audio: false,
+    description: 'The stones inside Graymore’s outer arch no longer flicker as you walk past the red banners. The road through the gate stays the same width.',
+    note: 'Two staged walks at normal speed. Watch the stonework above the left banner up close, then see the whole arch from the road at 0:03.'
+  },
+  {
     id: 'sun-bearings', date: '2026-12-24', version: '2.45.3', category: 'World', title: 'Sunrise in the east, sunset in the west', seconds: 10, audio: false,
     description: 'Face east from a watchtower to see the sun rise. Turn west at dusk to watch it slip below the horizon. Morning shadows stretch west, and evening shadows stretch east.',
     note: 'Staged time-lapse from one Oathplain watchtower at 15× speed. The compass points east over the keep at dawn, then west over the trees at 0:05.'
