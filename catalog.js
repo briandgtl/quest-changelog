@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'thelm-horizon', date: '2026-12-24', version: '2.44.2', category: 'World', title: 'The view toward Thelm', seconds: 6, audio: false,
+    description: 'In both moonlit views of Eclipse Island, the burning harbour lies across the water to the right of the ritual. The city still bears its old name, Port Ivory.',
+    note: 'Eclipse Island and The Host from the opening, shown for three seconds each. Each scene lasts ten seconds in the game.'
+  },
+  {
     id: 'thelm-plaque', date: '2026-12-24', version: '2.44.1', category: 'World', title: 'Thelm’s dedication', seconds: 9, audio: false,
     description: 'Candles flank the plaque at the foot of Thelm’s statue. Tap the bronze tablet or press F nearby to read the new dedication beneath the ship’s emblem.',
     note: 'Staged approach at normal speed. The inscription can be read again without changing quest progress.'
