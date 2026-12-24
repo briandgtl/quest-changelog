@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eclipse-landing', date: '2026-12-24', version: '2.44.0', category: 'World', title: 'From the ferry to Thelm’s memorial', seconds: 13, audio: false,
+    description: 'Four paladins greet the ferry at the new Eclipse Island dock. Climb five flights of marble steps past a garden terrace to see Prince Regent Thelm raise his hand toward the harbour. The cracked bell stands behind him, across the court.',
+    note: 'Staged visit at normal speed with the HUD hidden. Three stretches of the climb lead into a close-up of the statue and bell.'
+  },
+  {
     id: 'moonlit-bell', date: '2026-12-24', version: '2.43.4', category: 'World', title: 'The altar bell in the moonlight', seconds: 6, audio: false,
     description: 'A single ivy-covered arch holds the unbroken bell above the grass on Eclipse Island. The bell overlooks the ritual and the fight that follows.',
     note: 'Eclipse Island and The Host from the opening, shown for three seconds each. Both illustrations run for ten seconds in the game.'
