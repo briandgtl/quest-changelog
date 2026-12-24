@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'island-stone', date: '2026-12-24', version: '2.45.2', category: 'World', title: 'Sharper cliffs and safer footing', seconds: 10, audio: false,
+    description: 'Across all six regions and Eclipse Island, grass now breaks sharply into layers of weathered stone. Walk, roll or dash toward a cliff and your character stops on solid ground. The outer map boundary also blocks movement.',
+    note: 'Staged views at normal speed. Compare the cliffs beside the Eclipse stairs at 0:02, then visit two mainland coasts. At 0:07, watch a roll stop at the island’s edge and the player step back.'
+  },
+  {
     id: 'cliff-gardens', date: '2026-12-24', version: '2.45.1', category: 'World', title: 'Cliff gardens of Thelm', seconds: 10, audio: false,
     description: 'Thelm’s coastal bushes now grow in pockets of soil and moss along the cliff face. Broken layers of stone run down to the harbor, where the tide darkens the rocks.',
     note: 'Staged harbor views at normal speed. Compare the east cliff at 0:02 and the west cliff at 0:06. The final view follows the rocks at the waterline.'
