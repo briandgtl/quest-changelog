@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'skill-preview', date: '2026-12-23', version: '2.40.0', category: 'Interface', title: 'Preview skills before you learn them', seconds: 10, audio: false,
+    description: 'Watch all 35 active skills and ultimates in the skill tree, even while locked. On a controller, highlight a skill or item and press A once to learn or equip it. Press X for more options.',
+    note: 'Staged Mage session at normal speed with simulated controller input. Frost Nova moves to slot 2, followed by previews of Glacial Spike and Blizzard against wolves. Turn Motion off for stills.'
+  },
+  {
     id: 'resume-red', date: '2026-12-23', version: '2.39.8', category: 'Interface', title: 'One red for menu buttons', seconds: 8, audio: false,
     description: 'Save and return to title, New Character and other red buttons now match Resume. Selected tabs share the same red, with a brighter edge when you hover.',
     note: 'Staged menu tour at normal speed. Compare the buttons on Pause, Settings, the world map and the title menu.'
