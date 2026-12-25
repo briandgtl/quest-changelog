@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'shop-buyback', date: '2026-12-24', version: '2.47.0', category: 'Interface', title: 'Sell and buy back gear', seconds: 10, audio: false,
+    description: 'At a shop, press A or Cross to sell the highlighted item. Switch to Buyback with a shoulder button to get it back for exactly what you received. Your hero’s sold gear stays available at every shop, even after reloading. Salvage is permanent.',
+    note: 'Staged shop visit at normal speed. Watch a +2 axe sell for 91 gold at Bram’s smithy, then return to the backpack for the same 91 gold.'
+  },
+  {
     id: 'frame-modes', date: '2026-12-24', version: '2.46.1', category: 'Interface', title: '30 and 24 FPS modes', seconds: 10, audio: false,
     description: 'Open Settings → Sound & video and choose 30 FPS or 24 FPS under Frame rate. The change takes effect immediately. Select the active lower rate again to return to 60 FPS. Back or Resume saves your choice.',
     note: 'Staged comparison at normal speed. Watch the same run at 30 FPS and 24 FPS, then see the 60 FPS default restored. The GIF shows the settings only.'
