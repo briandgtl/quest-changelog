@@ -21,9 +21,9 @@ const changes = [
     note: 'Staged walk through a marsh pool at normal speed. Music off.'
   },
   {
-    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 78, audio: true,
-    description: 'Kit vanished in the night. His boots are still under the bed. Follow the trail from the Crown Acres to Thelm, then watch all six classes fight across Andar.',
-    note: 'DGTL intro and the Quest Title Theme. Staged encounters at normal speed. The opening flyovers frame the journey. Runs, conversations and battles use the gameplay camera.'
+    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 85, audio: true, mediaRevision: 33,
+    description: 'Kit vanished before dawn. His boots are still under the bed. Follow the trail to Thelm, dodge through a wolf pack at dusk and call down meteors in the Frostlands at night.',
+    note: 'DGTL intro and the Quest Title Theme. All six classes in staged encounters at normal speed. The runs, conversations and fights use the gameplay camera.'
   },
   {
     id: 'andar-rivers', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Seven rivers across Andar', seconds: 9, audio: true,
