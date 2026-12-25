@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'lifelike-people', date: '2026-12-25', version: '2.48.0', category: 'World', title: 'New faces across Andar', seconds: 12, audio: false,
+    description: 'Heroes, townsfolk, guards and bandits have new faces, hair and body shapes. Watch their eyes follow a glance and their shoulders and wrists move as they reach for a weapon. Your saved appearance and gear carry over.',
+    note: 'Staged gameplay at normal speed. A Warrior and a Ranger in the Crown Acres, then Mara and Henry by the fields. The Warrior puts away his sword, runs and draws it again.'
+  },
+  {
+    id: 'night-bones', date: '2026-12-25', version: '2.48.0', category: 'World', title: 'Skeletons after dark', seconds: 6, audio: false,
+    description: 'Look for the new skull, ribs and spine as a skeleton pulls itself out of the soil. The fingers on its free hand brace against the ground before it lifts its sword.',
+    note: 'Staged nighttime encounter at normal speed. The camera follows a skeleton from the roadside into its first two swings.'
+  },
+  {
+    id: 'enemy-pursuit', date: '2026-12-25', version: '2.48.0', category: 'Combat', title: 'Faster pursuit and shorter rests', seconds: 8, audio: false,
+    description: 'Enemies move 10% faster and rest less between strikes. Their attack warnings last as long as before. When you run, melee fighters can chase at 9 metres per second and wolves at 10.5. Only wolves and frost wolves flee below 5% health.',
+    note: 'Two staged chases at normal speed. Each pursuer drops to 4% health near the end. The bandit finishes the attack and the wolf turns away. Town guards can still send any enemy running.'
+  },
+  {
     id: 'classic-colors', date: '2026-12-25', version: '2.47.3', category: 'Interface', title: 'The original Quest colors return', seconds: 8, audio: false,
     description: 'The familiar dark panels, cream lettering, gold trim and red buttons are back. The HUD and inventory use their original colors again, and the Menu appearance option is gone.',
     note: 'Staged gameplay at normal speed. Pause in the Crown Acres, open Settings, then check the character sheet and backpack. The GIF starts on the pause menu.'
