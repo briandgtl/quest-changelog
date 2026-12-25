@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'rolling-thunder', date: '2026-12-24', version: '2.45.6', category: 'Audio', title: 'Lightning and rolling thunder', seconds: 10, audio: true,
+    description: 'Watch the stone and banners at Graymore light up, then listen for a deeper crack that rolls into a low rumble. Lightning now reaches watchtower views and the two storm scenes in the prologue. Turn Motion off to keep the sound without the flash.',
+    note: 'Staged storm at normal speed with one lightning flash. The full seven-second roll plays at 65% Effects with music and ambience muted.'
+  },
+  {
     id: 'resume-hero', date: '2026-12-24', version: '2.45.5', category: 'Interface', title: 'Choose your hero in Resume Game', seconds: 6, audio: false,
     description: 'Select Resume Game to see your saved heroes. Choose a portrait to continue with that hero, or go back without loading a save. New Character still takes you straight to class selection.',
     note: 'Staged saves at normal speed. The controller moves down to Rowan in slot 3, then resumes the game in Graymore.'
