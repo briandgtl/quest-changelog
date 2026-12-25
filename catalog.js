@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'place-titles', date: '2026-12-25', version: '2.53.1', category: 'Interface', title: 'A name for each arrival', seconds: 10, audio: true,
+    description: 'As you reach a new place, its name drops into view in the same lettering as the Quest title screen. At the lighthouses, listen for the first notes of the local theme as the name appears.',
+    note: 'Staged approach on the Eyr coast at normal speed with a tracking camera. Music only.'
+  },
+  {
     id: 'town-rounds', date: '2026-12-25', version: '2.53.0', category: 'World', title: 'On patrol in Graymore', seconds: 12, audio: false,
     description: 'Moss and Tern now walk the lanes between the well, shops and cottages. Stop any of the 21 guards and paladins for a chat. Each has different stories to tell when you come back. City wells no longer offer rest.',
     note: 'Staged at normal speed by the well. Guard Moss stops twice to talk. The last line stays on screen for reading.'
