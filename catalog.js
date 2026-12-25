@@ -1,6 +1,36 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'andar-rivers', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Seven rivers across Andar', seconds: 9, audio: true,
+    description: 'Follow a river from the hills to the sea. Seven bridges and three shallow fords carry the roads across the water. Open the map to trace the rivers, lakes and falls.',
+    note: 'Staged crossing at normal speed. The camera follows the hero over a stone bridge. Music off.'
+  },
+  {
+    id: 'hollow-swamp', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Wading through the Hollow', seconds: 8, audio: true,
+    description: 'Reeds and drowned trees break up the dark pools of the Hollow. You can wade through most of the marsh or follow the dry roads around it. Listen for bubbles under the surface.',
+    note: 'Staged walk in a shallow pool at normal speed. Music off.'
+  },
+  {
+    id: 'andar-falls', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'A 29-metre drop to the sea', seconds: 8, audio: true,
+    description: 'Four waterfalls break up the rivers of Andar. On the coast, the tallest tumbles over a cliff into the surf. You can hear the roar from the path above.',
+    note: 'Staged offshore camera pass at normal speed. The sound comes from the hero’s position on the cliff. Music off.'
+  },
+  {
+    id: 'living-water', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Ripples at Truceford', seconds: 8, audio: true,
+    description: 'Walk into a ford and watch your wake drift downstream. Roll through the shallows for a bigger splash. Ripples bounce off the banks and settle once you climb out.',
+    note: 'Staged crossing and roll at normal speed. Music off.'
+  },
+  {
+    id: 'andar-hills', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Higher ground in the Frostlands', seconds: 8, audio: true,
+    description: 'Snowy ridges rise to 124 metres in the Frostlands. Roads follow gentler slopes through the valleys, and the coast now curves around coves and rocky headlands.',
+    note: 'Staged camera pass over a Frostlands summit at normal speed. Music off.'
+  },
+  {
+    id: 'water-sounds', date: '2026-12-25', version: '2.55.0', category: 'Audio', title: 'Waves on the sand', seconds: 9, audio: true,
+    description: 'Each wave breaks in time with the surf. Listen for a softer wash on sand and a sharper crash on rock. Ambience controls the water around you. Effects controls your splash when you roll.',
+    note: 'Staged beach view at normal speed with Ambience raised and music off.'
+  },
+  {
     id: 'frost-music', date: '2026-12-25', version: '2.54.0', category: 'Audio', title: 'The bells of Ninth Lamp', seconds: 12, audio: true,
     description: 'Listen for the bell on every ninth beat as you enter Ninth Lamp. The Frostlands also have new themes for day, night, battle and the King’s Cairn. A chase keeps its battle music across a border.',
     note: 'Staged approach at normal speed with music only. The city theme begins four seconds into the walk.'
