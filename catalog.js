@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'firm-stride', date: '2026-12-25', version: '2.56.3', category: 'Movement', title: 'Firmer strides and a sprint key', seconds: 6, audio: true,
+    description: 'Walking, jogging and sprinting look steadier for every class. Knees and elbows bend at an even pace and the arms swing from the shoulder. The normal jog is 5% slower. On keyboard and mouse, tap R while moving to sprint. Sprinting is as fast as before.',
+    note: 'Staged run in the Crown Acres at normal speed. A walk, a jog, then a tap of R to sprint. Music off and Effects at full to hear the footsteps.'
+  },
+  {
     id: 'clean-bars', date: '2026-12-25', version: '2.56.2', category: 'Interface', title: 'Clearer enemy health bars', seconds: 5, audio: false,
     description: 'Enemy health bars still move up to make room in close fights. The thin dark line that hung below a raised bar and crossed nearby characters is gone.',
     note: 'Staged fight against two wolves in the Crown Acres at normal speed. Silent clip.'
