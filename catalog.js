@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'treasure-volume', date: '2026-12-24', version: '2.45.7', category: 'Audio', title: 'Quieter chests and gold pickups', seconds: 8, audio: true,
+    description: 'Gold pickups and chest openings are 15% quieter. That includes the jingle for each rarity and the little pops as loot springs out. The coin counter ticks at the same volume as before.',
+    note: 'Staged comparison at normal speed with Effects at 65%. Listen to the same chest and ten-gold pickup twice. The new mix starts at 0:04. Music, ambience and counter ticks are off for both takes.'
+  },
+  {
     id: 'rolling-thunder', date: '2026-12-24', version: '2.45.6', category: 'Audio', title: 'Lightning and rolling thunder', seconds: 10, audio: true,
     description: 'Watch the stone and banners at Graymore light up, then listen for a deeper crack that rolls into a low rumble. Lightning now reaches watchtower views and the two storm scenes in the prologue. Turn Motion off to keep the sound without the flash.',
     note: 'Staged storm at normal speed with one lightning flash. The full seven-second roll plays at 65% Effects with music and ambience muted.'
