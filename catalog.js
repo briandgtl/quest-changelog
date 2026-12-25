@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'arrival-pacing', date: '2026-12-25', version: '2.53.3', category: 'Interface', title: 'More time to read place names', seconds: 10, audio: true,
+    description: 'Place names ease into view and stay fully visible for 3.75 seconds, giving you an extra second and a half to read them. The first notes of the local theme still cue the title.',
+    note: 'Staged walk toward the Votive lighthouse on the Eyr coast at normal speed. The camera follows the hero. Music only.'
+  },
+  {
     id: 'mage-bolts', date: '2026-12-25', version: '2.53.2', category: 'Combat', title: 'Mage bolts fly straight', seconds: 6, audio: false,
     description: 'Staff orbs and wand sparks now fly straight from the tip of your weapon without dipping and bouncing up. The Mage’s basic A attack deals 15% less damage. Active spells keep their full power.',
     note: 'Staged uphill shots at half speed in the Crown Acres. With 100 Arcana, the staff and wand each hit the bandit for 85.'
