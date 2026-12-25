@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'forehand-first', date: '2026-12-25', version: '2.49.1', category: 'Combat', title: 'Forehand first, quicker backhand', seconds: 6, audio: false,
+    description: 'The one-handed sword opens with a descending forehand that winds up 25% faster. Tap again or hold Attack for a rising backhand. At base speed it starts 0.68 seconds after the forehand, down from 0.85.',
+    note: 'Staged sword practice in the Crown Acres. Watch the pair at normal speed, then at half speed from above.'
+  },
+  {
     id: 'pixel-filter', date: '2026-12-25', version: '2.49.0', category: 'Interface', title: 'Play Quest in 16-bit', seconds: 11, audio: false,
     description: 'A new Pixel filter option in Settings redraws Quest with 64 colors for a 16-bit console look. The world, story scenes, portraits and cursor all change together, and your choice is saved. 32-bit is still the default.',
     note: 'Staged encounters and loot at normal speed. The clip starts in the default 32-bit filter, switches to 16-bit in Settings, then stays in 16-bit for the village, a fight and the bonfires at night.'
