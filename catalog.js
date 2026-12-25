@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eyr-music', date: '2026-12-25', version: '2.51.0', category: 'Audio', title: 'Music along the Eyr coast', seconds: 12, audio: true,
+    description: 'Four new themes follow you along Eyr’s coast. The daytime melody slows at dusk, a sea jig takes over in battle, and the lighthouses have a tune of their own. Music now blends more evenly as you travel between regions.',
+    note: 'Staged run at normal speed with only the in-game music audible. Listen for the lighthouse theme as the tower comes closer, about four seconds in.'
+  },
+  {
+    id: 'menu-cues', date: '2026-12-25', version: '2.51.0', category: 'Audio', title: 'Five sounds for navigating menus', seconds: 10, audio: true,
+    description: 'Moving the highlight, choosing an item, opening a page and going back each have a distinct sound. A fifth cue tells you when a choice is unavailable. The Sound effects setting controls all five.',
+    note: 'Staged menu navigation at normal speed with menu sounds isolated at 65% Effects. Listen for the refusal when the hero tries to spend a skill point, then the sound of backing out.'
+  },
+  {
     id: 'crown-music', date: '2026-12-25', version: '2.50.0', category: 'Audio', title: 'From the fields to battle', seconds: 16, audio: true,
     description: 'The Crown Acres melody slows at night and gives way to battle music when an enemy spots you. Graymore Keep, Traveler’s Inn and Thelm Harbor each have their own theme. The opening melody returns on Eclipse Island.',
     note: 'Staged fight at normal speed with only the in-game music audible. Listen for the switch at 0:02. After the bandit falls, the battle theme holds for four seconds before the field melody fades back in.'
