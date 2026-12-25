@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'classic-colors', date: '2026-12-25', version: '2.47.3', category: 'Interface', title: 'The original Quest colors return', seconds: 8, audio: false,
+    description: 'The familiar dark panels, cream lettering, gold trim and red buttons are back. The HUD and inventory use their original colors again, and the Menu appearance option is gone.',
+    note: 'Staged gameplay at normal speed. Pause in the Crown Acres, open Settings, then check the character sheet and backpack. The GIF starts on the pause menu.'
+  },
+  {
     id: 'menu-colors', date: '2026-12-25', version: '2.47.2', category: 'Interface', title: 'Light and dark menus', seconds: 10, audio: false,
     description: 'Choose System, Light or Dark under Settings → Accessibility → Menu appearance. High contrast sharpens text and borders in both palettes. A diamond marks your selection, and the marks on each item show its rarity.',
     note: 'Staged gameplay at normal speed. Compare Wren’s character sheet and backpack before and after switching from light parchment to dark menus with High contrast. The GIF starts on the character sheet.'
