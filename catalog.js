@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'crown-music', date: '2026-12-25', version: '2.50.0', category: 'Audio', title: 'From the fields to battle', seconds: 16, audio: true,
+    description: 'The Crown Acres melody slows at night and gives way to battle music when an enemy spots you. Graymore Keep, Traveler’s Inn and Thelm Harbor each have their own theme. The opening melody returns on Eclipse Island.',
+    note: 'Staged fight at normal speed with only the in-game music audible. Listen for the switch at 0:02. After the bandit falls, the battle theme holds for four seconds before the field melody fades back in.'
+  },
+  {
     id: 'sprint-stride', date: '2026-12-25', version: '2.49.2', category: 'Movement', title: 'A stronger sprint', seconds: 9, audio: false,
     description: 'Your hero leans forward, lifts each knee higher and drives the arms faster at a sprint. Belted daggers swing clear of the coat, and two-handed weapons stay ahead of the knees. Speed and stamina are unchanged.',
     note: 'Staged runs at normal speed in the Crown Acres. Watch the Rogue accelerate, the Warrior draw a sword mid-sprint and the Necro-Knight run with a scythe.'
