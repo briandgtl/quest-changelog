@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pixel-filter', date: '2026-12-25', version: '2.49.0', category: 'Interface', title: 'Play Quest in 16-bit', seconds: 11, audio: false,
+    description: 'A new Pixel filter option in Settings redraws Quest with 64 colors for a 16-bit console look. The world, story scenes, portraits and cursor all change together, and your choice is saved. 32-bit is still the default.',
+    note: 'Staged encounters and loot at normal speed. The clip starts in the default 32-bit filter, switches to 16-bit in Settings, then stays in 16-bit for the village, a fight and the bonfires at night.'
+  },
+  {
     id: 'lifelike-people', date: '2026-12-25', version: '2.48.0', category: 'World', title: 'New faces across Andar', seconds: 12, audio: false,
     description: 'Heroes, townsfolk, guards and bandits have new faces, hair and body shapes. Watch their eyes follow a glance and their shoulders and wrists move as they reach for a weapon. Your saved appearance and gear carry over.',
     note: 'Staged gameplay at normal speed. A Warrior and a Ranger in the Crown Acres, then Mara and Henry by the fields. The Warrior puts away his sword, runs and draws it again.'
