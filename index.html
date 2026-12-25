@@ -196,11 +196,18 @@ aside{display:flex;flex-direction:column;min-width:0}
 .about p{max-width:70ch;margin-bottom:12px}
 #lore-panel article p{margin:0 0 .9em;color:#f2e5d5}
 #lore-panel article{max-width:680px;margin:auto;padding:clamp(24px,4vw,46px) 4px 48px;line-height:1.7;font-size:1.0625rem}
+#lore-panel article+article{border-top:1px solid #84512f}
+#lore-panel .chapter-links{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
+#lore-panel .chapter-links a,#lore-chapter-1>a{display:inline-block;font-size:.9375rem;padding-block:10px}
+#lore-chapter-1>a:first-of-type{margin-right:24px}
+#lore-panel h2,#lore-panel h3{text-wrap:balance}
+#lore-panel .years{color:var(--pale);font:italic 1.15rem Georgia,serif}
 #lore-panel .folio,#lore-panel footer{color:var(--gold);font:600 .85rem/1.6 system-ui,sans-serif}
 #lore-panel .folio{text-transform:uppercase;letter-spacing:.07em}
 #lore-panel .folio span{margin-left:12px;font-size:inherit;color:#cbb3a5}
 @media(max-width:520px){#lore-panel .folio span{display:block;margin:3px 0 0}}
 #lore-panel h2{font-size:clamp(2.2rem,5vw,3.5rem);color:var(--pale);margin:.15em 0 .5em}
+@media(max-width:365px){#lore-panel #prologue-title{font-size:max(1.9rem,9.6vw)}}
 #lore-panel h3{font-size:1.5rem;color:var(--pale);margin:1.2em 0 .5em}
 #lore-panel blockquote{margin:24px 0;padding:18px clamp(14px,4vw,28px);border-left:3px solid var(--gold);background:#4b19225e;font:1.17rem/1.55 Georgia,serif}
 #lore-panel .spoilers{border-block:1px solid var(--line);margin:24px 0;padding-bottom:0}
@@ -258,7 +265,7 @@ aside{display:flex;flex-direction:column;min-width:0}
    <div class="meta"><span class="version"></span><span class="cat"></span><span class="dot"></span><time></time></div>
    <h2 id="title">Quest gameplay</h2>
    <p id="desc"></p><p id="note"></p>
-   <a id="readLore" href="#lore" hidden>Read the Crown Acres lore</a>
+   <a id="readLore" href="#lore-chapter-1" hidden>Read the Crown Acres lore</a>
   </div>
   <div class="actions">
    <a class="tool" id="mp4"><svg viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z" fill="currentColor"/></svg>Open video</a>
@@ -287,7 +294,50 @@ aside{display:flex;flex-direction:column;min-width:0}
 </div>
 </section>
 <section class="wrap about" role="tabpanel" id="lore-panel" aria-labelledby="lore-tab" tabindex="0" hidden>
- <article aria-labelledby="lore-title">
+ <article aria-labelledby="prologue-title">
+  <div class="chapter-links">
+   <div class="folio">Prologue</div>
+   <a href="#lore-chapter-1">Skip to Chapter I</a>
+  </div>
+  <h2 id="prologue-title">The Borrowed Dawn</h2>
+  <p>In the beginning, the dawn was small enough to hold in two hands. A woman carried it across Andar, and the world awoke.</p>
+  <h3>Graymore’s coast, 117 years ago</h3>
+  <p>Generations later, Sir Draxius Tysh stood guard at Port Ivory, rehearsing that tale for his unborn child. He never got to tell it. His wife Lysa and their baby died in childbirth.</p>
+  <p>Nine nights he prayed. On the tenth, the dark lord Karatak came as a healer. “Two heartbeats for every prayer.”</p>
+  <p>Each prayer killed a sleeper. Regent Ehad Tabosh noticed nobody died on Draxius’s watch and exiled the knight.</p>
+  <h3>Ten years later</h3>
+  <p>Draxius returned for revenge. His raiders burned the ports and slipped around Port Ivory’s walls at low tide.</p>
+  <p>Ehad begged Graymore’s king, Ulaine, for twelve riders. Ulaine sent them north, seeking eternal power beneath the ice.</p>
+  <h3>The last boat</h3>
+  <p>At Port Ivory, Ehad’s son Prince Regent Thelm Tabosh stripped iron from the gates to mend boats carrying families to safety.</p>
+  <blockquote>The pilot’s licence allowed forty passengers. “Forty souls aboard,” he called. Thelm handed him another child. The pilot counted again. “Forty.”</blockquote>
+  <p>Thelm stayed behind. Draxius killed him, then raised him as the first Necro Knight, bound to obey Karatak.</p>
+  <h3>Eclipse Island</h3>
+  <p>Ulaine ignored Ehad’s plea for justice. Ehad rallied the coast and pursued Draxius to Eclipse Island.</p>
+  <p>Draxius meant to trap Karatak inside Thelm’s armour and trade the dark lord’s freedom for Lysa and their child.</p>
+  <p>Thelm reached for his father. Karatak forced him to attack. Ehad summoned the sacred Light of the paladins. The black armour shattered, freeing Thelm.</p>
+  <p>“Father.” Thelm’s voice was his own again. In Ehad’s arms, he drew his last breath for the second time.</p>
+  <p>Ehad laid his son ashore. “Light, guide me.” He slew Draxius. The altar bell cracked.</p>
+  <h3>Seven years of civil war</h3>
+  <p><em class="years">The first year.</em> The coast rebelled against the king who had abandoned it. Ehad seized Ulaine’s capital, Graymore Keep.</p>
+  <p><em class="years">The fifth year.</em> Ulaine retook the Keep. For two more years, farmers flew whichever banner kept their families alive.</p>
+  <p><em class="years">The seventh year, Old Hollow.</em> Karatak’s followers bound a thousand voices into a choir. Their chant summoned him in the flesh.</p>
+  <p>Neither army could face Karatak alone. At Truceford, Ehad and Ulaine ended seven years of war.</p>
+  <p>Together they drove Karatak back to Old Hollow. Ehad banished him forever. The trees still bear the scars of that day.</p>
+  <h3>The birth of Eyr</h3>
+  <p>Graymore’s coast became the sovereign realm of Eyr. Ehad rebuilt Port Ivory as Thelm, honouring his son.</p>
+  <p>When Ehad died, his paladins elected Seran Holt to govern Eyr. Thelm had lifted him into the last boat.</p>
+  <h3>100 years later</h3>
+  <blockquote>
+   <p>Eyr’s captains still keep one place free for a stranger. “Leave room for one more.”</p>
+   <footer>The Harbour Oath</footer>
+  </blockquote>
+  <p>Regent-Paladin Maelin Vey now leads the Order of Ehad and rules Eyr from Thelm.</p>
+  <p>Ulaine had no children and left no heir. The Council of Nobles now rules Graymore beneath his empty throne.</p>
+  <p>People across Andar are disappearing in their sleep without a trace.</p>
+  <p>Below Graymore Keep, a farmer named Henry finds you beside the road, barely breathing.</p>
+ </article>
+ <article id="lore-chapter-1" aria-labelledby="lore-title">
   <div class="folio">Chapter I &nbsp; ◆ &nbsp; The Crown Acres <span>Levels 0–10</span></div>
   <h2 id="lore-title">The Missing</h2>
   <p>Three nights ago, Kit Reed disappeared from his bed. His mother, Mara, remembers what frightened him the night before. He dreamed of an empty throne, a crown breaking in midair and a voice asking him a question.</p>
@@ -318,6 +368,7 @@ aside{display:flex;flex-direction:column;min-width:0}
    <p>The pilot’s name is Iven Gull. The west road leads to him in Thelm. One question follows you out of the Crown Acres. Who is paying for the seals, and why is yours worth twice as much whole?</p>
   </details>
   <a href="#crown-acres">Watch the Crown Acres preview</a>
+  <a href="#lore">Back to the prologue</a>
  </article>
 </section>
 <section class="wrap" role="tabpanel" id="trailer-panel" aria-labelledby="trailer-tab" hidden></section>
@@ -569,7 +620,7 @@ function showTab(tab){
  if(previous)window.scrollTo(0,0)
 }
 function openTab(tab){
- if(activeTab===tab)return
+ if(activeTab===tab&&location.hash!=='#lore-chapter-1')return
  updateHash(tab.hash.slice(1),true)
  fromHash()
 }
@@ -595,7 +646,12 @@ for(const [index,tab] of tabs.entries()){
 }
 function fromHash(){
  const hash=location.hash
- if(hash==='#lore')return showTab($('#lore-tab'))
+ if(hash==='#lore'||hash==='#lore-chapter-1'){
+  showTab($('#lore-tab'))
+  if(hash==='#lore-chapter-1')$('#lore-chapter-1').scrollIntoView()
+  else window.scrollTo(0,0)
+  return
+ }
  if(hash==='#quest-trailer'||hash==='#gameplay-trailer')return showTab($('#trailer-tab'))
  showTab($('#changes-tab'))
  if(hash==='#changelog'&&(lastChange||search.value))return
