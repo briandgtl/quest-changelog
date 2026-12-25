@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sprint-stride', date: '2026-12-25', version: '2.49.2', category: 'Movement', title: 'A stronger sprint', seconds: 9, audio: false,
+    description: 'Your hero leans forward, lifts each knee higher and drives the arms faster at a sprint. Belted daggers swing clear of the coat, and two-handed weapons stay ahead of the knees. Speed and stamina are unchanged.',
+    note: 'Staged runs at normal speed in the Crown Acres. Watch the Rogue accelerate, the Warrior draw a sword mid-sprint and the Necro-Knight run with a scythe.'
+  },
+  {
+    id: 'gold-chime', date: '2026-12-25', version: '2.49.2', category: 'Audio', title: 'A softer, higher gold chime', seconds: 8, audio: true,
+    description: 'Collecting gold sounds 20% quieter and one semitone higher. The chest, shop and gold counter keep their original sound levels.',
+    note: 'Staged comparison at normal speed. Listen for the coins after the chest opens, first in 2.49.1 and then in 2.49.2. Both use 65% Effects volume.'
+  },
+  {
     id: 'forehand-first', date: '2026-12-25', version: '2.49.1', category: 'Combat', title: 'Forehand first, quicker backhand', seconds: 6, audio: false,
     description: 'The one-handed sword opens with a descending forehand that winds up 25% faster. Tap again or hold Attack for a rising backhand. At base speed it starts 0.68 seconds after the forehand, down from 0.85.',
     note: 'Staged sword practice in the Crown Acres. Watch the pair at normal speed, then at half speed from above.'
