@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'town-rounds', date: '2026-12-25', version: '2.53.0', category: 'World', title: 'On patrol in Graymore', seconds: 12, audio: false,
+    description: 'Moss and Tern now walk the lanes between the well, shops and cottages. Stop any of the 21 guards and paladins for a chat. Each has different stories to tell when you come back. City wells no longer offer rest.',
+    note: 'Staged at normal speed by the well. Guard Moss stops twice to talk. The last line stays on screen for reading.'
+  },
+  {
     id: 'eyr-beacon', date: '2026-12-25', version: '2.52.0', category: 'World', title: 'The cliff road to Eyr Beacon', seconds: 9, audio: false,
     description: 'The road from Thelm narrows to a footpath at the lighthouse door. High above the cliff, an iron brazier burns on the stone battlements. Look for the oak hatch beside the fire.',
     note: 'Staged approach at normal speed. A closer view of the roof starts four seconds in, followed by the view from the road during play.'
