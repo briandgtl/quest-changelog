@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'frost-music', date: '2026-12-25', version: '2.54.0', category: 'Audio', title: 'The bells of Ninth Lamp', seconds: 12, audio: true,
+    description: 'Listen for the bell on every ninth beat as you enter Ninth Lamp. The Frostlands also have new themes for day, night, battle and the King’s Cairn. A chase keeps its battle music across a border.',
+    note: 'Staged approach at normal speed with music only. The city theme begins four seconds into the walk.'
+  },
+  {
     id: 'arrival-pacing', date: '2026-12-25', version: '2.53.3', category: 'Interface', title: 'More time to read place names', seconds: 10, audio: true,
     description: 'Place names ease into view and stay fully visible for 3.75 seconds, giving you an extra second and a half to read them. The first notes of the local theme still cue the title.',
     note: 'Staged walk toward the Votive lighthouse on the Eyr coast at normal speed. The camera follows the hero. Music only.'
