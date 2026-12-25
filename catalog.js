@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'menu-colors', date: '2026-12-25', version: '2.47.2', category: 'Interface', title: 'Light and dark menus', seconds: 10, audio: false,
+    description: 'Choose System, Light or Dark under Settings → Accessibility → Menu appearance. High contrast sharpens text and borders in both palettes. A diamond marks your selection, and the marks on each item show its rarity.',
+    note: 'Staged gameplay at normal speed. Compare Wren’s character sheet and backpack before and after switching from light parchment to dark menus with High contrast. The GIF starts on the character sheet.'
+  },
+  {
     id: 'soft-thunder', date: '2026-12-25', version: '2.47.1', category: 'Audio', title: 'The original thunder roll', seconds: 10, audio: true,
     description: 'The original seven-second rumble is back in storms and the prologue. The added crack is gone. Lightning still flashes before the thunder reaches you.',
     note: 'Staged storm at Graymore at normal speed. Listen after the flash for the full roll at 65% Effects, with music and ambience muted.'
