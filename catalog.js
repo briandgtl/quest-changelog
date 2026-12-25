@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 78, audio: true,
+    description: 'Kit vanished in the night. His boots are still under the bed. Follow the trail from the Crown Acres to Thelm, then watch all six classes fight across Andar.',
+    note: 'DGTL intro and the Quest Title Theme. Staged encounters at normal speed. The opening flyovers frame the journey. Runs, conversations and battles use the gameplay camera.'
+  },
+  {
     id: 'andar-rivers', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Seven rivers across Andar', seconds: 9, audio: true,
     description: 'Follow a river from the hills to the sea. Seven bridges and three shallow fords carry the roads across the water. Open the map to trace the rivers, lakes and falls.',
     note: 'Staged crossing at normal speed. The camera follows the hero over a stone bridge. Music off.'
