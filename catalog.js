@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'river-current', date: '2026-12-25', version: '2.56.0', category: 'World', title: 'Follow the current', seconds: 8, audio: true,
+    description: 'Watch the foam split around the bridge piers and trail downstream. Each river and stream follows its own bends, running faster through narrows and slowing along the banks.',
+    note: 'Staged view from a stone bridge at normal speed. Music off.'
+  },
+  {
+    id: 'wading-boots', date: '2026-12-25', version: '2.56.0', category: 'Audio', title: 'Boots in the shallows', seconds: 8, audio: true,
+    description: 'Each step flicks up spray and leaves rings that drift downstream. Listen for four different swishes that get louder as you pick up speed or wade deeper. Adjust footsteps with Effects and the river with Ambience.',
+    note: 'Staged crossing at Truceford at normal speed. Music off and Ambience lowered to hear the footsteps.'
+  },
+  {
+    id: 'marsh-lilies', date: '2026-12-25', version: '2.56.0', category: 'World', title: 'Water lilies in Old Hollow', seconds: 8, audio: true,
+    description: 'Look for pink blooms in the quiet pools of Old Hollow. Wade past a cluster and the leaves part, tip and bob back into place behind you.',
+    note: 'Staged walk through a marsh pool at normal speed. Music off.'
+  },
+  {
     id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 78, audio: true,
     description: 'Kit vanished in the night. His boots are still under the bed. Follow the trail from the Crown Acres to Thelm, then watch all six classes fight across Andar.',
     note: 'DGTL intro and the Quest Title Theme. Staged encounters at normal speed. The opening flyovers frame the journey. Runs, conversations and battles use the gameplay camera.'
