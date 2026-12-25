@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'lighter-rain', date: '2026-12-25', version: '2.56.1', category: 'World', title: 'Lighter rain across Andar', seconds: 8, audio: true,
+    description: 'Showers and thunderstorms now have 10% fewer raindrops. You can see more of the path ahead while the wind still drives the rain sideways and puddles fill underfoot.',
+    note: 'Staged walk in the Crown Acres at normal speed. Regular rain for four seconds, then a thunderstorm with one lightning flash. Music off.'
+  },
+  {
     id: 'river-current', date: '2026-12-25', version: '2.56.0', category: 'World', title: 'Follow the current', seconds: 8, audio: true,
     description: 'Watch the foam split around the bridge piers and trail downstream. Each river and stream follows its own bends, running faster through narrows and slowing along the banks.',
     note: 'Staged view from a stone bridge at normal speed. Music off.'
