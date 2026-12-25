@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'eyr-beacon', date: '2026-12-25', version: '2.52.0', category: 'World', title: 'The cliff road to Eyr Beacon', seconds: 9, audio: false,
+    description: 'The road from Thelm narrows to a footpath at the lighthouse door. High above the cliff, an iron brazier burns on the stone battlements. Look for the oak hatch beside the fire.',
+    note: 'Staged approach at normal speed. A closer view of the roof starts four seconds in, followed by the view from the road during play.'
+  },
+  {
+    id: 'keepers-room', date: '2026-12-25', version: '2.52.0', category: 'World', title: 'Inside the keeper’s room', seconds: 9, audio: false,
+    description: 'Step inside a lighthouse to rest by the brazier and collect two books for your journal. The ladder is broken. A note by the charts tells you where the missing rungs went.',
+    note: 'Staged visit at normal speed. The open book reveals the story of the ladder.'
+  },
+  {
     id: 'quest-title-theme', date: '2026-12-25', version: '2.51.1', category: 'Audio', title: 'Quest Title Theme', seconds: 8, audio: true,
     description: 'The first piece you hear as the camera glides over Graymore now has a name, Quest Title Theme. The music and the order of the three title tracks are unchanged.',
     note: 'The opening title-screen pan at normal speed with the music isolated.'
