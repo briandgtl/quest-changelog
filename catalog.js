@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hill-paths', date: '2026-12-24', version: '2.46.0', category: 'World', title: 'A clear run down the hill', seconds: 8, audio: false,
+    description: 'Run down the grassy bank to the cottage near Graymore and back up again. Smoother slopes also open up paths around yards, village edges and snowy roads across Andar. Sea cliffs still stop you at the edge.',
+    note: 'Staged route in the Crown Acres at normal speed. The first run shows where the old slope stopped the hero. At 0:03 the same run continues down to the cottage and back up the hill.'
+  },
+  {
     id: 'active-target', date: '2026-12-24', version: '2.45.8', category: 'Combat', title: 'Red ring only on your target', seconds: 6, audio: false,
     description: 'Nearby enemies stay unmarked until you point at them, touch them, aim with the stick or lock on. The red ring disappears as soon as you stop targeting them.',
     note: 'Staged encounter at normal speed. The pointer moves from the Bandit to the Ranger. Lock-on keeps the ring on the Ranger until the right mouse button is released.'
