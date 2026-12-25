@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'frame-modes', date: '2026-12-24', version: '2.46.1', category: 'Interface', title: '30 and 24 FPS modes', seconds: 10, audio: false,
+    description: 'Open Settings → Sound & video and choose 30 FPS or 24 FPS under Frame rate. The change takes effect immediately. Select the active lower rate again to return to 60 FPS. Back or Resume saves your choice.',
+    note: 'Staged comparison at normal speed. Watch the same run at 30 FPS and 24 FPS, then see the 60 FPS default restored. The GIF shows the settings only.'
+  },
+  {
     id: 'hill-paths', date: '2026-12-24', version: '2.46.0', category: 'World', title: 'A clear run down the hill', seconds: 8, audio: false,
     description: 'Run down the grassy bank to the cottage near Graymore and back up again. Smoother slopes also open up paths around yards, village edges and snowy roads across Andar. Sea cliffs still stop you at the edge.',
     note: 'Staged route in the Crown Acres at normal speed. The first run shows where the old slope stopped the hero. At 0:03 the same run continues down to the cottage and back up the hill.'
