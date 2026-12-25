@@ -21,9 +21,9 @@ const changes = [
     note: 'Staged walk through a marsh pool at normal speed. Music off.'
   },
   {
-    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 92, audio: true, mediaRevision: 34,
+    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 92, audio: true, mediaRevision: 35,
     description: 'Kit vanished before dawn. His boots are still under the bed. Follow the trail to Thelm, dodge through a wolf pack at dusk and call down meteors in the Frostlands at night.',
-    note: 'Opens with DGTL STUDIOS INTRO and features the Quest Title Theme. All six classes in staged encounters at normal speed. The runs, conversations and fights use the gameplay camera.'
+    note: 'DGTL STUDIOS INTRO opens the trailer. Listen for footsteps, rolls and weapon strikes under the Quest Title Theme. All six classes in staged encounters at normal speed. The runs, conversations and fights use the gameplay camera.'
   },
   {
     id: 'andar-rivers', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Seven rivers across Andar', seconds: 9, audio: true,
