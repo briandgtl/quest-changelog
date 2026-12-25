@@ -35,30 +35,50 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-hei
 .wrap{width:min(1420px,94%);margin:auto}
 .mast{--opening-width:min(48vw,720px);--opening-height:clamp(176px,18.5vw,238px);background:linear-gradient(90deg,#30090f,#65131c 35%,#450e17 72%,#24090e);border-top:3px solid #dcad5e;border-bottom:1px solid #8c5131;position:relative}
 .mast:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(45deg,#0001 0 2px,transparent 2px 10px),repeating-linear-gradient(-45deg,#0001 0 2px,transparent 2px 10px)}
-.opening{position:absolute;width:var(--opening-width);height:var(--opening-height);left:50%;transform:translateX(-50%);overflow:hidden}
+.opening{position:relative;width:var(--opening-width);height:var(--opening-height);margin:auto;overflow:hidden}
 .opening a,.opening picture,.opening img{display:block;width:100%;height:100%}
 .opening a:focus-visible{outline-offset:-4px}
 .opening img{object-fit:cover;object-position:50% 25%;image-rendering:pixelated;mask-image:linear-gradient(90deg,transparent,#000 22% 78%,transparent)}
 @media(prefers-reduced-motion:reduce){.opening img{object-position:50% 21%}}
-.brandbar,.tools,.tool,.filters,.filter,.row,.listhead,.meta,.actions,.feedtitle,.navbtn,.empty,.jump{display:flex;align-items:center}
-.brandbar{min-height:var(--opening-height);justify-content:space-between;pointer-events:none;position:relative}
-.brandbar>*{pointer-events:auto}
-.brand{display:flex;align-items:center;gap:15px}
-.brand:before{content:"";width:9px;height:9px;transform:rotate(45deg);background:#a82a2b;border:1px solid var(--gold);box-shadow:0 0 0 3px #3b1014,0 0 0 4px #bd7f3e}
-h1{font-size:clamp(27px,2.58vw,38px);color:#ffe1a1;letter-spacing:-.02em;text-shadow:0 2px #2c060b}
+.tools,.tool,.filters,.filter,.row,.listhead,.meta,.actions,.feedtitle,.navbtn,.empty,.jump{display:flex;align-items:center}
+.sections{background:linear-gradient(#41151c,#261015);border-bottom:1px solid #84512f;box-shadow:inset 0 1px #f3c46d18}
+.sections .wrap{display:flex;align-items:center;justify-content:center;gap:22px}
+.sections .wrap:before,.sections .wrap:after{content:"";flex:1;height:1px;background:linear-gradient(to right,transparent,#b78545)}
+.sections .wrap:after{transform:scaleX(-1)}
+[role=tablist]{display:flex;justify-content:center}
+[role=tab]{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 clamp(18px,3.2vw,50px);color:#e9c9ab;white-space:nowrap;font:normal 1.25rem/1.2 Georgia,serif;text-shadow:0 2px 2px #180509}
+[role=tab] svg{color:var(--gold);width:21px;height:21px;stroke-width:1.45}
+[role=tab]:hover{color:var(--cream);background:#8d353433}
+[role=tab]:focus-visible{outline-offset:-4px}
+[role=tab][aria-selected=true]{color:#fff0c5;background:linear-gradient(#66172255,#881d2b);box-shadow:inset 0 -3px var(--gold),inset 1px 0 #f3c46d30,inset -1px 0 #f3c46d30}
+[role=tab][aria-selected=true]:after{content:"";position:absolute;bottom:-3px;height:7px;width:7px;border:1px solid var(--pale);background:#af2934;transform:rotate(45deg);z-index:1}
+#trailer-panel{max-width:1000px;padding:clamp(20px,3vw,36px) 0 48px}
+#trailer-panel .navbtn{display:none}
+#trailer-panel #desc{max-width:none}
+@media(max-width:660px){
+ .sections .wrap{width:100%}
+ .sections .wrap:before,.sections .wrap:after{display:none}
+ [role=tablist]{width:100%}
+ [role=tab]{flex:1 0 auto;padding-inline:5px;gap:6px;font-size:clamp(1rem,3.55vw,1.125rem);min-height:50px}
+ [role=tab] svg{width:17px;height:17px}
+}
+@media(max-width:400px){[role=tab] svg{display:none}}
+@media(max-width:340px){[role=tab]{font-size:.925rem}}
 .search{position:relative;width:clamp(192px,21vw,310px)}
 .search input{width:100%;background:#180b10ba;border:1px solid #99513c;box-shadow:inset 0 2px 5px #15030761;padding:10px 6px 10px 39px;height:44px;border-radius:6px;font-size:.96rem}
 .search input::placeholder{color:#cfb9a7}
 .search>svg{position:absolute;top:13px;left:14px;color:#e2b377}
 .ribbon{background:#1c1115;border-bottom:1px solid #593731;box-shadow:0 5px 25px #0003}
-.filters{gap:clamp(7px,1.4vw,25px);overflow-x:auto;scrollbar-width:thin;scrollbar-color:#8d5233 transparent}
+.filterbar{display:flex;flex-direction:row-reverse;align-items:center;gap:24px;justify-content:space-between}
+.filters{gap:clamp(4px,1vw,20px);overflow-x:auto;scrollbar-width:thin;scrollbar-color:#8d5233 transparent}
 .filter{position:relative;color:#d3bdb0;font-size:.95rem;white-space:nowrap;font-weight:600;gap:8px;min-height:61px;padding:3px 8px;justify-content:center}
 .filter img{image-rendering:pixelated;width:24px;height:24px}
 .filter:after{position:absolute;content:"";inset:auto 0 0;height:3px;background:transparent}
 .filter:hover,.filter[aria-pressed=true]{color:var(--pale);background:linear-gradient(transparent,#821b292f)}
 .filter[aria-pressed=true]:after{background:var(--gold);box-shadow:0 -4px 16px #ef972854}
 .filter:last-child{margin-left:auto}
-main{display:grid;grid-template-columns:minmax(0,2.04fr) minmax(330px,1fr);gap:clamp(20px,2.6vw,40px);align-items:start;padding:30px 0 48px}
+@media(min-width:851px) and (max-width:1199px){.filterbar{gap:12px}.filters{gap:4px}.filter{gap:5px;font-size:.875rem;padding-inline:4px}.filter img{width:19px;height:19px}.search{width:clamp(168px,19vw,218px)}}
+.gallery{display:grid;grid-template-columns:minmax(0,2.04fr) minmax(330px,1fr);gap:clamp(20px,2.6vw,40px);align-items:start;padding:30px 0 48px}
 .stage{position:relative;background:#0a080a;padding:5px;border:1px solid #96663c;box-shadow:0 15px 33px #0006,inset 0 0 0 2px #2c1816}
 .corner{position:absolute;pointer-events:none;width:24px;height:24px;top:-2px;left:-2px;border:solid #e6ae59;border-width:3px 0 0 3px;z-index:1}
 .corner:after{content:"";position:absolute;top:-5px;left:-5px;width:6px;height:6px;transform:rotate(45deg);background:var(--red);border:1px solid #ffe298}
@@ -150,10 +170,11 @@ aside{display:flex;flex-direction:column;min-width:0}
 @media(max-width:850px){
  .wrap{width:93%}
  .mast{--opening-width:min(100%,640px);--opening-height:clamp(132px,40vw,204px)}
- .opening{position:relative}
- .brandbar{min-height:66px;gap:12px;pointer-events:auto}
- .brand{gap:12px;margin-left:6px}.brand h1{font-size:26px}.search{width:42vw}
- #player{scroll-margin-top:12px}main{grid-template-columns:minmax(0,1fr);padding-top:22px;gap:26px}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+ .filterbar{flex-direction:column;gap:0}
+ .tools{width:100%;gap:16px;padding-top:12px}
+ .search{flex:1;min-width:0}
+ .filters{width:100%;padding-block:4px}
+ #player{scroll-margin-top:12px}.gallery{grid-template-columns:minmax(0,1fr);padding-top:22px;gap:26px}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
  .filter{margin:0!important;min-height:42px;padding:0 1px;font-size:.88rem}.filter:after{height:2px}.filter img{width:18px;height:18px}
  #feed{max-height:none;overflow:visible;padding:0}.thumb{width:108px}.row{min-height:80px;gap:14px}.meta{margin-top:17px}
  .listhead{margin-bottom:6px}.tool{flex:1;min-width:max-content}.actions{margin-top:17px;padding-top:14px}.navbtn{display:flex}
@@ -161,62 +182,113 @@ aside{display:flex;flex-direction:column;min-width:0}
 }
 @media(max-width:630px){
  .opening img{mask-image:linear-gradient(0deg,transparent,#000 15%)}
- .brandbar{display:grid;grid-template-columns:1fr auto;padding:4px 0 12px;gap:6px}
- .brand h1{font-size:1.38rem}.brand:before{width:7px;height:7px}
- .tools{grid-column:1/-1;grid-row:2}.search{width:100%}.search input{height:39px;font-size:1rem}.search>svg{top:10px}
+ .tools{gap:12px}.search input{height:39px;font-size:1rem}.search>svg{top:10px}
  .filter{flex-direction:column;gap:3px;min-height:55px;font-size:.8rem}.filter img{height:21px;width:21px}.filters{padding:2px 0}
  .wrap{width:92%}.stage{padding:3px}.meta{gap:8px;font-size:.8rem}.actions{gap:7px}.tool{gap:5px;padding:7px 9px;font-size:.82rem}.tool svg{width:15px}
  .navbtn{display:none}#desc{font-size:.98rem}#note{font-size:.85rem}#title{font-size:1.86rem}.row{padding:10px 8px}.thumb{width:94px}
  .rowtitle{font-size:.95rem}.rowmeta{font-size:.76rem}.jump{font-size:.79rem}.rowcopy{gap:4px}.listhead{scroll-margin-top:10px}
 }
-@media(max-width:375px){.brand h1{font-size:1.28rem}.tool{font-size:.76rem;padding-inline:6px}.jump svg{display:none}.filter{font-size:.72rem}.thumb{width:80px}.row{gap:10px}}
+@media(max-width:375px){.tool{font-size:.76rem;padding-inline:6px}.jump svg{display:none}.filter{font-size:.72rem}.thumb{width:80px}.row{gap:10px}}
 .about{border-bottom:1px solid var(--line)}
 .about summary{cursor:pointer;color:var(--pale);font:1.2rem/1.4 Georgia,serif;padding:12px 0}
 .about summary:focus-visible{outline:2px solid var(--gold)}
 .about span{display:inline-block;margin-left:12px;color:var(--gold);font:600 .82rem/1.5 system-ui,sans-serif}
 .about p{max-width:70ch;margin-bottom:12px}
-#lore{scroll-margin-top:10px}
-#lore article{max-width:680px;margin:auto;padding:clamp(16px,4vw,46px) 4px 32px;line-height:1.7}
-#lore .folio,#lore footer{color:var(--gold);font:600 .85rem/1.6 system-ui,sans-serif}
-#lore .folio{text-transform:uppercase;letter-spacing:.1em}
-#lore h2{font-size:clamp(2.2rem,5vw,3.5rem);color:var(--pale);margin:.15em 0 .5em}
-#lore h3{font-size:1.5rem;color:var(--pale);margin:1.2em 0 .5em}
-#lore blockquote{margin:24px 0;padding:18px clamp(14px,4vw,28px);border-left:3px solid var(--gold);background:#4b19225e;font:1.17rem/1.55 Georgia,serif}
-#lore .spoilers{border-block:1px solid var(--line);margin:24px 0;padding-bottom:0}
-#lore .spoilers[open]{padding-bottom:12px}
-#lore .spoilers span{display:block;margin-left:1.4em}
+#lore-panel article p{margin:0 0 .9em;color:#f2e5d5}
+#lore-panel article{max-width:680px;margin:auto;padding:clamp(24px,4vw,46px) 4px 48px;line-height:1.7;font-size:1.0625rem}
+#lore-panel .folio,#lore-panel footer{color:var(--gold);font:600 .85rem/1.6 system-ui,sans-serif}
+#lore-panel .folio{text-transform:uppercase;letter-spacing:.07em}
+#lore-panel .folio span{margin-left:12px;font-size:inherit;color:#cbb3a5}
+@media(max-width:520px){#lore-panel .folio span{display:block;margin:3px 0 0}}
+#lore-panel h2{font-size:clamp(2.2rem,5vw,3.5rem);color:var(--pale);margin:.15em 0 .5em}
+#lore-panel h3{font-size:1.5rem;color:var(--pale);margin:1.2em 0 .5em}
+#lore-panel blockquote{margin:24px 0;padding:18px clamp(14px,4vw,28px);border-left:3px solid var(--gold);background:#4b19225e;font:1.17rem/1.55 Georgia,serif}
+#lore-panel .spoilers{border-block:1px solid var(--line);margin:24px 0;padding-bottom:0}
+#lore-panel .spoilers[open]{padding-bottom:12px}
+#lore-panel .spoilers span{display:block;margin-left:1.4em}
 #readLore{display:inline-block;margin-top:12px}
-#lore a,#readLore{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:.25em}
+#lore-panel a,#readLore{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:.25em}
 </style>
 </head>
 <body>
 <header>
  <div class="mast">
-  <div class="opening">
+  <h1 class="opening">
    <a href="./" aria-label="Quest changelog home">
     <picture>
      <source media="(prefers-reduced-motion: reduce)" srcset="quest-title.png">
      <img src="quest-title.gif" alt="Quest" width="640" height="270">
     </picture>
    </a>
+  </h1>
+ </div>
+ <nav class="sections" aria-label="Quest">
+  <div class="wrap">
+   <div role="tablist" aria-label="Quest sections">
+    <a href="#changelog" role="tab" id="changes-tab" aria-controls="changes-panel" aria-selected="true">
+     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 17H4a2 2 0 0 1-2-2v-1h11v1a2 2 0 0 0 4 0V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9"/><path d="M7 7h7M7 10h5"/></svg>Change-log</a>
+    <a href="#lore" role="tab" id="lore-tab" aria-controls="lore-panel" aria-selected="false" tabindex="-1">
+     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 6Q6 3 2 4v11q4-1 8 2 4-3 8-2V4q-4-1-8 2v11"/><path d="M5 8l2 .5M13 8.5l2-.5"/></svg>Lore</a>
+    <a href="#quest-trailer" role="tab" id="trailer-tab" aria-controls="trailer-panel" aria-selected="false" tabindex="-1">
+     <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path fill="currentColor" stroke="none" d="M8 5.8v8.4l6-4.2z"/></svg>Gameplay Trailer</a>
+   </div>
   </div>
-  <div class="wrap brandbar">
-  <a class="brand" href="./"><h1>Change log</h1></a>
-  <div class="tools"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search changes, classes or versions" placeholder="Search changelog"></label></div>
-  <a class="jump" href="#history">History <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
- </div></div>
- <div class="ribbon"><nav class="filters wrap" aria-label="Filter by category"></nav></div>
+ </nav>
 </header>
+<main>
+<section id="changes-panel" role="tabpanel" aria-labelledby="changes-tab">
+ <div class="ribbon">
+  <div class="filterbar wrap">
+  <div class="tools"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" aria-label="Search changes, classes or versions" placeholder="Search changelog"></label><a class="jump" href="#history">History <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a></div>
+   <nav class="filters" aria-label="Filter by category"></nav>
+  </div>
+ </div>
 <details class="about wrap">
  <summary>About Quest <span>Work in progress</span></summary>
  <p>Quest is a fantasy action RPG with a top-down, isometric view of a 3D world. Choose a class and set out on an adventure across Andar, where people are vanishing in their sleep.</p>
  <p>Explore villages and ports, talk to locals for clues and take on bounties. Combat unfolds in real time as you aim your attacks, dodge enemy strikes and put your class abilities to use.</p>
  <p>Quest is still in development. The clips below show how the world, story and combat change from one version to the next.</p>
 </details>
-<details class="about wrap" id="lore">
- <summary>Lore <span>Chapter I · The Missing</span></summary>
+<div class="wrap gallery">
+ <section id="player" aria-labelledby="title">
+  <div class="stage"><i class="corner"></i><i class="corner"></i><i class="corner"></i><i class="corner"></i>
+   <div id="screen"><video controls muted loop playsinline preload="metadata" aria-label="Quest gameplay"></video><img hidden alt="Animated gameplay"></div>
+  </div>
+  <div aria-live="polite">
+   <div class="meta"><span class="version"></span><span class="cat"></span><span class="dot"></span><time></time></div>
+   <h2 id="title">Quest gameplay</h2>
+   <p id="desc"></p><p id="note"></p>
+   <a id="readLore" href="#lore" hidden>Read the Crown Acres lore</a>
+  </div>
+  <div class="actions">
+   <a class="tool" id="mp4"><svg viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z" fill="currentColor"/></svg>Open video</a>
+   <a class="tool" id="gif"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m4 16 5-5 4 4 3-3 5 5M15 9h1"/></svg>Open GIF</a>
+   <button class="tool" id="copy"><svg viewBox="0 0 24 24"><path d="m10 14 4-4M8 10l-3 3a4 4 0 0 0 6 6l3-3M16 14l3-3a4 4 0 0 0-6-6l-3 3"/></svg><span aria-live="polite">Copy link</span></button>
+   <button id="prev" class="navbtn" aria-label="Previous in list" title="Previous in list"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+   <button id="next" class="navbtn" aria-label="Next in list" title="Next in list"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+  <noscript>Enable JavaScript to browse the gallery.</noscript>
+ </section>
+ <aside id="history" aria-labelledby="feedname">
+  <div class="listhead">
+   <div class="feedtitle"><h2 id="feedname">History</h2><span id="count" aria-live="polite"></span></div>
+   <label class="order"><select aria-label="Sort changes" id="order"><option value="new">Newest first</option><option value="old">Oldest first</option></select><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></label>
+  </div>
+  <div class="views">
+   <div class="switch" role="group" aria-label="History view">
+    <button id="versions" aria-pressed="true" aria-controls="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>By version</button>
+    <button id="timeline" aria-pressed="false" aria-controls="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13"/></svg>Timeline</button>
+   </div>
+   <button id="toggleAll" aria-controls="feed">Expand all</button>
+  </div>
+  <nav id="feed" aria-label="Gameplay previews"></nav>
+ </aside>
+ <div class="empty" hidden><h2>No matches</h2><p>Try another search or browse all changes.</p><button class="tool" id="reset">Show all changes</button></div>
+</div>
+</section>
+<section class="wrap about" role="tabpanel" id="lore-panel" aria-labelledby="lore-tab" tabindex="0" hidden>
  <article aria-labelledby="lore-title">
-  <div class="folio">The Crown Acres &nbsp; ◆ &nbsp; Levels 0–10</div>
+  <div class="folio">Chapter I &nbsp; ◆ &nbsp; The Crown Acres <span>Levels 0–10</span></div>
   <h2 id="lore-title">The Missing</h2>
   <p>Three nights ago, Kit Reed disappeared from his bed. His mother, Mara, remembers what frightened him the night before. He dreamed of an empty throne, a crown breaking in midair and a voice asking him a question.</p>
   <p>You know the question. In your dream, the voice used your name.</p>
@@ -245,51 +317,23 @@ aside{display:flex;flex-direction:column;min-width:0}
    <p>Back at the Traveler’s Inn, Geoff remembers a pilot who raised his glass to “forty souls aboard” before every first drink. Without those passengers, he said, he’d never have been born.</p>
    <p>The pilot’s name is Iven Gull. The west road leads to him in Thelm. One question follows you out of the Crown Acres. Who is paying for the seals, and why is yours worth twice as much whole?</p>
   </details>
-  <a href="#crown-acres">Watch the Crown Acres preview <span aria-hidden="true">→</span></a>
+  <a href="#crown-acres">Watch the Crown Acres preview</a>
  </article>
-</details>
-<main class="wrap">
- <section id="player" aria-labelledby="title">
-  <div class="stage"><i class="corner"></i><i class="corner"></i><i class="corner"></i><i class="corner"></i>
-   <div id="screen"><video controls muted loop playsinline preload="metadata" aria-label="Quest gameplay"></video><img hidden alt="Animated gameplay"></div>
-  </div>
-  <div aria-live="polite">
-   <div class="meta"><span class="version"></span><span class="cat"></span><span class="dot"></span><time></time></div>
-   <h2 id="title">Quest gameplay</h2>
-   <p id="desc"></p><p id="note"></p>
-   <a id="readLore" href="#lore" hidden>Read the Crown Acres lore →</a>
-  </div>
-  <div class="actions">
-   <a class="tool" id="mp4"><svg viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z" fill="currentColor"/></svg>Open video</a>
-   <a class="tool" id="gif"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m4 16 5-5 4 4 3-3 5 5M15 9h1"/></svg>Open GIF</a>
-   <button class="tool" id="copy"><svg viewBox="0 0 24 24"><path d="m10 14 4-4M8 10l-3 3a4 4 0 0 0 6 6l3-3M16 14l3-3a4 4 0 0 0-6-6l-3 3"/></svg><span aria-live="polite">Copy link</span></button>
-   <button id="prev" class="navbtn" aria-label="Previous in list" title="Previous in list"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
-   <button id="next" class="navbtn" aria-label="Next in list" title="Next in list"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-  </div>
-  <noscript>Enable JavaScript to browse the gallery.</noscript>
- </section>
- <aside id="history" aria-labelledby="feedname">
-  <div class="listhead">
-   <div class="feedtitle"><h2 id="feedname">History</h2><span id="count" aria-live="polite"></span></div>
-   <label class="order"><select aria-label="Sort changes" id="order"><option value="new">Newest first</option><option value="old">Oldest first</option></select><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></label>
-  </div>
-  <div class="views">
-   <div class="switch" role="group" aria-label="History view">
-    <button id="versions" aria-pressed="true" aria-controls="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>By version</button>
-    <button id="timeline" aria-pressed="false" aria-controls="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13"/></svg>Timeline</button>
-   </div>
-   <button id="toggleAll" aria-controls="feed">Expand all</button>
-  </div>
-  <nav id="feed" aria-label="Gameplay previews"></nav>
- </aside>
- <div class="empty" hidden><h2>No matches</h2><p>Try another search or browse all changes.</p><button class="tool" id="reset">Show all changes</button></div>
+</section>
+<section class="wrap" role="tabpanel" id="trailer-panel" aria-labelledby="trailer-tab" hidden></section>
 </main>
-<script src="catalog.js?v=b6c2c5f4a7f7"></script>
+<script src="catalog.js?v=1c5b5ff064da"></script>
 <script>
 const $=selector=>document.querySelector(selector)
 const video=$('video'), fallback=$('#screen img'), feed=$('#feed'), search=$('#search')
 const types={'All changes':'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAATFJREFUOI2Vk79Lw0AYhp8Uh4i1Lg7FoouIFITgLBSxoNDFTQRxFuzgkNG/IaP+A12KmyABhzicOMdgwcHNECm1CNqUZhB0uja/re92d+/73Hd33ymENDe7+MM/NBz1FSUe9jvNqcLFjQsAlEj44x7e2niWmAqyfvbEjBz4nSZe6xSAhbtSakDYPdzqgOXnedzqAGACkHKMgNpmCWH3EoBW4Zvt2FwCIKXpKpV6DQDPEjhGkOrLBACwdCiLz7TkAuSd5KmQtSBLdowgs/xcQBiSp8QRNF3lky+0HTVh1gAoQgNcM/aMniWoHF/+uWO80caAG/Odk3o74ffPHxF2j4a5m8qLtLKxV04YjtTVcQeGpd92J4AwJK7u/hbl6weuVtY4eH2JrEV+Y5rSoMNRP5L5BZ4LZenIe43pAAAAAElFTkSuQmCC',Combat:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAQ5JREFUOI1jZCABcHOK/CdFPYZmbk6R//+/X///7tv//+++/f/PzSnyn4kUm7+8O8zw/r8GAwMDA8Ou03cZGBgYGFhwOfHr9zeM+DTv2XIAhxPv1v+HsbE5e8XBO/9TSufA5VC88OXdYRQal83Lp1SguBLFBU9mORJlM9aAQnY+sZoxYuHmRF3inY1uAI/OVAjj2QqGXafvEtSM1Rswr4Q8uoQSHrj0oMQ1zAtbtr1mYGBgYEjvDWZ4uvcQg3r+ZdwuQLZ1RoDO/whN0//IMfL/bj3cJdhcwMLAwMDw5Uo2w9O9hxgO3ORk2PzgPlwSYvNlhl53Cfz+fjLL8f+MAB2s/kVOkVjDAF2CYEijAQCVkvaZ4wJDKAAAAABJRU5ErkJggg==',Weapons:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAO1JREFUOI1jYKAQMOKT5OYU+Y9N/Ov3N3B9OA2Aaf5yJZvh6d5DcHH1/MsohmA1AF2zdOw0hpWnWOHyyR4WcEOYcLkAl+Y9Ww4wROZ0wPk4DcClGR2w4DJgy7bXDALqrCgaG1SXwuWWQ9XhDYNedwkGBgYGBh8vUQZpZzt4YEo72zHw6Exl+Pr9DSOGC2Cab07URXGNDwPESwwMDAxPF2fB5RjxaYbZBAO97hIMAoUbUGKBEZfmLdteMxTvfAFXiJ6oUNIBIc3YwgkG4GHw5Uo2w8zitQwMDAxEa2ZgQEoHsBAmRTOGF2CAWM1UAQD0gn4hIu3AXwAAAABJRU5ErkJggg==',Movement:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAANtJREFUOI1jYKAQMBJSwM0p8h/G/vr9DYZ6JmJsuTlRF8MwFBdgk0AGX65kMzzde4hBPf8yhksYYZo9b+7D64rVv9diNYSRm1Pkv+fNfQwXl6zHqflW+D84G2YIzAAWBgYGhotL1jM8a56M2/pwVC8gA0ZsoYweJjcn6mL1P1bAzSnyn5tT5P+TWY7/YWwYxqaeBV0zzEZpZzsGBgZUJ6Mb8vX7G0ZGXJpDWYPxunS7uhPD1+9vGFFcgLAZEm1qKwmnM5wu4NGZSlAzRoCiByBBExiwZCZCmYfqAABj027jlkfWbQAAAABJRU5ErkJggg==',World:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAXtJREFUOI19ks1LAlEUxX/aB5iSQRJFVIuUoFIicisDiSvXbvsTahVBC23RXqGgRa6DdtEsRKcYjEAyMLSNiIuKWqQSQWFBYAt500zOeOEx79xz3uHeO9eGRTgdno4V99lu2sR90EoEUE35cV+Oki+9arnYY82g6WsA4NpfIbR7B8Dk2XUPb2qgL9+1fMjprE/j9OUDGID+cTXl13ILmxVrA7NhVVN+ptdDGn6+yBtM9GEHeGo10H8B3qYS2hEh+HSmoN3tANlinadWg2yxbnBfmvEasNABbMfTAAwMD40knGNeOi43iqxi//ohttpmKLDBw7uTnFpCGq+Qf1nk43uQnFri/PiIiTkv9zdKdwbpTAGASHDetM//VQAossrJwU73NyqySjgqkS3WUWS1r0E4KhmwYQ9EBYqsslZLavlb3xbhqEQkON8zp55FEo/3rtpaLk4SRTZv0a4HYrJWIXh9mzanw9MJBKQecbn8JzLjhcZ0E0V8tpt9eYBfjaaSJQHyrlQAAAAASUVORK5CYII=',Interface:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAU5JREFUOI2lkr9LQlEUxz9PHBJr0wYfjiENUf0DDrmJWxAuLS2CDg6O/QMtDi1BU4OLBW0iNLS8aDbzQUhboYgvgupFb7Phea/3Pl9h9J3OPed8z/2eHwZTxGOJCX/E59eLYahk164sRBxcW2SqPQAiwunaFUgVf2dO4622Q/94A4CoWhUszFxWvoUtcxplaQsF0aDDtbOQKmLmwkWIPPBnEBUGzGYxaJRptR2ZWMgnNTUiX1Og9mnmoPSDgiDmC+D3ryoo1Xe1eDyWmAgVRjAQtkr38A4AqzNms7ZEptqTbURUsmhBw31cmtntVbp1TwtHVLJrV2DY1H8/v2X57Ii3nXesznhOnZyB+3oDw+b0HmZoeQ7prQMAntc/qF2NwgsIsrl/It8ABSy6Dx57T49csAaMwtd4WrukkE9q1wb+2aZZmZMuoB3QolAV/BvfuHGF5l6k2DAAAAAASUVORK5CYII=',Audio:'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22%23241121%22%20d%3D%22M1%205h3V4h1V3h1V2h3v12H6v-1H5v-1H4v-1H1z%22%2F%3E%3Cpath%20fill%3D%22%23ffdd7f%22%20d%3D%22M2%206h4V5h1V4h1v8H7v-1H6v-1H2zM10%206h1v4h-1zm2-2h1v1h1v6h-1v1h-1v-2h1V6h-1z%22%2F%3E%3Cpath%20fill%3D%22%23c52131%22%20d%3D%22M2%206h2v4H2z%22%2F%3E%3C%2Fsvg%3E',Classes:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAZlJREFUOI2Nk88rg3Ecx19bu6xdyJz8aDJJmtphLs+sFcmBdiLlyhmJOJH/YCUnTopxoSxNUfYt5aCemnZ42kQrWpsU+XFRXweeb56HB5/L8/38eL2/n8+n5+vCwXxev3TKATy/3rkAXL+B5YSm4kKvqPNIqaBE3D/BT5tzChZ6xQJvuN/YaW5TvscOlxMaT9unChopFTCSIQDaJy8YCrRYOvZ8dcoJDaFX2HC/sV+6wkiGMAjR0BsDwEh+iGATUR34vH452hGRPq9fprJFef8iZSpblPJyUaayRTk+uybHZ9ekWQugdmBudf/6ivXMGf2R1u+3fFpXV1yd3fbkX7DdPPZA1JigtjH2xRfQvUr0eILo5/LThSozOQeB9EGVQQSRhZKK3famLP5ij9d5hJrpPZYKYwSCYTR915LT9F0CwTDnbVPOI5jz50WGm+FlAG6Oxcd3eJnO2ICl/puAaWbhdVEnfVC1xPIi4zxCU109R+kT+gbj5EWGx5cHZg7LBIJhBedyJz8LmP/C1sq8U2MKdnyN8P+nDPAOR2epwNl/qv0AAAAASUVORK5CYII='}
 const all=[...changes,...classes]
+const trailer=changes.find(c=>c.id==='quest-trailer')
+// A trailer inside History keeps previous/next controls. Its shared link opens the full player.
+const inlineLink=clip=>clip===trailer?'changelog/quest-trailer':clip.id
+const tabs=Array.from(document.querySelectorAll('[role=tab]'))
+const player=$('#player'), gallery=$('.gallery')
+let activeTab=null, lastChange=null
 const categoryOrder=Object.keys(types)
 const day=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})
 const onPhone=()=>matchMedia('(max-width:850px)').matches
@@ -324,10 +368,13 @@ function selectClip(clip,user=false){
    if(box.top<view.top+inset||box.bottom>view.bottom)feed.scrollTop+=box.top-view.top-inset-5
  }
  if(user){
-   lore.open=false
-   updateHash(clip.id,true)
+   updateHash(inlineLink(clip),true)
    if(onPhone())$('#player').scrollIntoView({block:'start'})
  }
+ lastChange=clip
+ present(clip,user)
+}
+function present(clip,user=false){
  if(current===clip)return
  current=clip
  $('#screen').style.aspectRatio=clip.aspect||'16 / 9'
@@ -354,7 +401,7 @@ function selectClip(clip,user=false){
    fallback.hidden=false
    video.hidden=true
  }
- video.setAttribute('aria-label',clip.title+' gameplay')
+ video.setAttribute('aria-label',clip===trailer?clip.title:clip.title+' gameplay')
  video.poster=media(clip,'.jpg')
  video.defaultMuted=video.muted=!clip.audio
  video.src=media(clip,'.mp4')
@@ -464,7 +511,12 @@ function draw(preferred,update=false){
  $('#player').hidden=$('#history').hidden=!visible.length
  $('.jump').hidden=!visible.length
  feed.replaceChildren()
- if(!visible.length){video.pause();current=null;return}
+ if(!visible.length){
+   video.pause()
+   current=lastChange=null
+   if(update)updateHash('changelog',false)
+   return
+ }
  if(grouped){
    for(const [version,items] of groupBy(entries,'version'))addRelease(version,items,!!query)
  }else feed.append(...entries.map(clipRow))
@@ -473,9 +525,10 @@ function draw(preferred,update=false){
  feed.scrollTop=0
  const clip=visible.includes(preferred)?preferred:visible[0]
  selectClip(clip)
- if(update){lore.open=false;updateHash(clip.id,false)}
+ if(update)updateHash(inlineLink(clip),false)
 }
 function browse(name){
+ showTab($('#changes-tab'))
  category=name
  search.value=''
  $('#order').value='new'
@@ -489,29 +542,66 @@ for(const [name,icon] of Object.entries(types)){
  btn.onclick=()=>browse(name)
  $('.filters').append(btn)
 }
-const lore=$('#lore')
-lore.addEventListener('toggle',()=>{
- if(lore.open){
-  video.pause()
-  updateHash('lore',true)
- }else{
-  $('.spoilers').open=false
-  if(location.hash==='#lore')updateHash(current?.id||changes[0].id,false)
+// Keep one media element and the same catalog entry in both player layouts.
+function showTab(tab){
+ if(tab===activeTab)return
+ const previous=activeTab
+ video.pause()
+ activeTab=tab
+ for(const item of tabs){
+  const active=item===tab
+  item.setAttribute('aria-selected',String(active))
+  item.tabIndex=active?0:-1
+  document.getElementById(item.getAttribute('aria-controls')).hidden=!active
  }
-})
+ if(previous===$('#lore-tab'))$('.spoilers').open=false
+ if(tab===$('#trailer-tab')){
+  $('#trailer-panel').append(player)
+  player.hidden=false
+  video.loop=false
+  present(trailer)
+ }else if(tab===$('#changes-tab')){
+  if(player.parentElement!==gallery)gallery.prepend(player)
+  video.loop=true
+  player.hidden=!lastChange
+  if(lastChange)present(lastChange)
+ }
+ if(previous)window.scrollTo(0,0)
+}
+function openTab(tab){
+ if(activeTab===tab)return
+ updateHash(tab.hash.slice(1),true)
+ fromHash()
+}
+for(const [index,tab] of tabs.entries()){
+ tab.onclick=event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+  event.preventDefault()
+  openTab(tab)
+ }
+ tab.onkeydown=event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey)return
+  const targets={ArrowRight:(index+1)%tabs.length,ArrowLeft:(index+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}
+  if(event.key===' '){
+   event.preventDefault()
+   openTab(tab)
+  }else if(Object.hasOwn(targets,event.key)){
+   event.preventDefault()
+   const target=tabs[targets[event.key]]
+   target.focus()
+   openTab(target)
+  }
+ }
+}
 function fromHash(){
- const reading=location.hash==='#lore'
- const leaving=lore.open&&!reading
- lore.open=reading
- if(reading){
-  if(!current)draw(changes[0])
-  video.pause()
-  lore.scrollIntoView({block:'start'})
-  return
- }
-
- if(['#deep-thud','#wall-bump','#lower-bump'].includes(location.hash))updateHash('wall-thud',false)
- const clip=all.find(c=>location.hash==='#'+c.id)||changes[0]
+ const hash=location.hash
+ if(hash==='#lore')return showTab($('#lore-tab'))
+ if(hash==='#quest-trailer'||hash==='#gameplay-trailer')return showTab($('#trailer-tab'))
+ showTab($('#changes-tab'))
+ if(hash==='#changelog'&&(lastChange||search.value))return
+ if(['#deep-thud','#wall-bump','#lower-bump'].includes(hash))updateHash('wall-thud',false)
+ const id=location.hash.slice(1)
+ const clip=id==='changelog/quest-trailer'?trailer:all.find(c=>id===c.id)||changes[0]
  if(visible.includes(clip))selectClip(clip)
  else{
   category=classes.includes(clip)?'Classes':'All changes'
@@ -519,7 +609,6 @@ function fromHash(){
   $('#order').value='new'
   draw(clip)
  }
- if(leaving)$('#player').scrollIntoView({block:'start'})
 }
 window.addEventListener('hashchange',fromHash)
 $('.jump').onclick=e=>{e.preventDefault();$('#history').scrollIntoView({block:'start'})}
