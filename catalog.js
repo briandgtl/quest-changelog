@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'soft-thunder', date: '2026-12-25', version: '2.47.1', category: 'Audio', title: 'The original thunder roll', seconds: 10, audio: true,
+    description: 'The original seven-second rumble is back in storms and the prologue. The added crack is gone. Lightning still flashes before the thunder reaches you.',
+    note: 'Staged storm at Graymore at normal speed. Listen after the flash for the full roll at 65% Effects, with music and ambience muted.'
+  },
+  {
     id: 'shop-buyback', date: '2026-12-24', version: '2.47.0', category: 'Interface', title: 'Sell and buy back gear', seconds: 10, audio: false,
     description: 'At a shop, press A or Cross to sell the highlighted item. Switch to Buyback with a shoulder button to get it back for exactly what you received. Your hero’s sold gear stays available at every shop, even after reloading. Salvage is permanent.',
     note: 'Staged shop visit at normal speed. Watch a +2 axe sell for 91 gold at Bram’s smithy, then return to the backpack for the same 91 gold.'
