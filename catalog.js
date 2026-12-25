@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'quest-title-theme', date: '2026-12-25', version: '2.51.1', category: 'Audio', title: 'Quest Title Theme', seconds: 8, audio: true,
+    description: 'The first piece you hear as the camera glides over Graymore now has a name, Quest Title Theme. The music and the order of the three title tracks are unchanged.',
+    note: 'The opening title-screen pan at normal speed with the music isolated.'
+  },
+  {
     id: 'eyr-music', date: '2026-12-25', version: '2.51.0', category: 'Audio', title: 'Music along the Eyr coast', seconds: 12, audio: true,
     description: 'Four new themes follow you along Eyr’s coast. The daytime melody slows at dusk, a sea jig takes over in battle, and the lighthouses have a tune of their own. Music now blends more evenly as you travel between regions.',
     note: 'Staged run at normal speed with only the in-game music audible. Listen for the lighthouse theme as the tower comes closer, about four seconds in.'
