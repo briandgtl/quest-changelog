@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'active-target', date: '2026-12-24', version: '2.45.8', category: 'Combat', title: 'Red ring only on your target', seconds: 6, audio: false,
+    description: 'Nearby enemies stay unmarked until you point at them, touch them, aim with the stick or lock on. The red ring disappears as soon as you stop targeting them.',
+    note: 'Staged encounter at normal speed. The pointer moves from the Bandit to the Ranger. Lock-on keeps the ring on the Ranger until the right mouse button is released.'
+  },
+  {
     id: 'treasure-volume', date: '2026-12-24', version: '2.45.7', category: 'Audio', title: 'Quieter chests and gold pickups', seconds: 8, audio: true,
     description: 'Gold pickups and chest openings are 15% quieter. That includes the jingle for each rarity and the little pops as loot springs out. The coin counter ticks at the same volume as before.',
     note: 'Staged comparison at normal speed with Effects at 65%. Listen to the same chest and ten-gold pickup twice. The new mix starts at 0:04. Music, ambience and counter ticks are off for both takes.'
