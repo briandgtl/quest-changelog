@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'mage-bolts', date: '2026-12-25', version: '2.53.2', category: 'Combat', title: 'Mage bolts fly straight', seconds: 6, audio: false,
+    description: 'Staff orbs and wand sparks now fly straight from the tip of your weapon without dipping and bouncing up. The Mage’s basic A attack deals 15% less damage. Active spells keep their full power.',
+    note: 'Staged uphill shots at half speed in the Crown Acres. With 100 Arcana, the staff and wand each hit the bandit for 85.'
+  },
+  {
+    id: 'radiance-volume', date: '2026-12-25', version: '2.53.2', category: 'Audio', title: 'A quieter Radiance on level up', seconds: 8, audio: true,
+    description: 'The Radiance chime plays 10% quieter when you gain a level. The notes still land in time with the golden stars.',
+    note: 'Two staged level gains at normal speed with Effects at 65%. Turn on sound to hear the previous volume first. The quieter version starts four seconds in.'
+  },
+  {
     id: 'place-titles', date: '2026-12-25', version: '2.53.1', category: 'Interface', title: 'A name for each arrival', seconds: 10, audio: true,
     description: 'As you reach a new place, its name drops into view in the same lettering as the Quest title screen. At the lighthouses, listen for the first notes of the local theme as the name appears.',
     note: 'Staged approach on the Eyr coast at normal speed with a tracking camera. Music only.'
