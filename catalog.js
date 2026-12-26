@@ -71,9 +71,9 @@ const changes = [
     note: 'Staged walk through a marsh pool at normal speed. Music off.'
   },
   {
-    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 122, audio: true, mediaRevision: 41,
+    id: 'quest-trailer', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Quest · Gameplay trailer', seconds: 122, audio: true, mediaRevision: 42,
     description: 'Kit vanished before dawn. His boots are still under the bed. Follow the trail to Thelm, dodge through a wolf pack at dusk and call down meteors in the Frostlands at night.',
-    note: 'DGTL STUDIOS INTRO leads into a silent vision of Graymore’s throne. The Quest Title Theme begins with “The realm calls to you” and continues through the final shot. Watch daylight turn to a thunderstorm on the bridge, then see all six classes swap gear in stride. The runs and fights are staged at normal speed with the gameplay camera.'
+    note: 'In the vision of Graymore’s throne, listen for the crown shattering and the soldiers stepping forward together. The Quest Title Theme begins with “The realm calls to you” and continues through the final shot. Watch daylight turn to a thunderstorm on the bridge, then see all six classes swap gear in stride. The runs and fights are staged at normal speed with the gameplay camera.'
   },
   {
     id: 'andar-rivers', date: '2026-12-25', version: '2.55.0', category: 'World', title: 'Seven rivers across Andar', seconds: 9, audio: true,
