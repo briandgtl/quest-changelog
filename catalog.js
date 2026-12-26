@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'long-arrow', date: '2026-12-26', version: '2.56.7', category: 'Weapons', title: 'Follow the arrow', seconds: 4, audio: false,
+    description: 'Longer, thicker arrows leave a few pale streaks that fade behind the feathers. The bowstring is 10% thicker, too.',
+    note: 'Staged Ranger shot at one-fifth speed. Silent clip.'
+  },
+  {
     id: 'court-camera', date: '2026-12-25', version: '2.56.6', category: 'World', title: 'A steady view at the memorial', seconds: 5, audio: false,
     description: 'The camera keeps your chosen zoom as you climb the steps and approach Prince Thelm.',
     note: 'Staged approach in rain at normal speed. Silent clip.'
