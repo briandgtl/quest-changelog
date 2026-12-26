@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'click-to-lock', date: '2026-12-25', version: '2.56.5', category: 'Combat', title: 'Right-click an enemy to lock on', seconds: 5, audio: false,
+    description: 'Right-click a foe to lock on. Right-click another to switch targets or the same one again to unlock. Press V or right-click open ground to roll.',
+    note: 'Staged encounter in the Crown Acres at normal speed with input labels. Watch the red ring move between two wolves. Silent clip.'
+  },
+  {
     id: 'shift-roll', date: '2026-12-25', version: '2.56.4', category: 'Movement', title: 'Shift to sprint, V or right-click to roll', seconds: 5, audio: true,
     description: 'Tap Shift while moving to sprint. Tap it again or stop moving to return to a jog. Roll with V or the right mouse button. To lock on, point at an enemy and hold R.',
     note: 'Staged run in the Crown Acres at normal speed with input labels. The first roll uses V while sprinting. The second uses right-click while jogging. Music off.'
