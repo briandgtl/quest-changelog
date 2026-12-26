@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pad-icons', date: '2026-12-26', version: '2.56.8', category: 'Interface', title: 'Buttons that match your controller', seconds: 6, audio: false,
+    description: 'Xbox prompts use green A, red B, blue X and yellow Y. PlayStation shows colored symbols. Switch 2 uses its own letter layout in the same neutral style as keyboard keys.',
+    note: 'Staged HUD close-up with simulated Xbox, PlayStation and Switch 2 inputs, in order. Skill 1 is remapped to show all four buttons. Silent clip.'
+  },
+  {
     id: 'long-arrow', date: '2026-12-26', version: '2.56.7', category: 'Weapons', title: 'Follow the arrow', seconds: 4, audio: false,
     description: 'Longer, thicker arrows leave a few pale streaks that fade behind the feathers. The bowstring is 10% thicker, too.',
     note: 'Staged Ranger shot at one-fifth speed. Silent clip.'
