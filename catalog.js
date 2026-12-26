@@ -1,6 +1,26 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'court-camera', date: '2026-12-25', version: '2.56.6', category: 'World', title: 'A steady view at the memorial', seconds: 5, audio: false,
+    description: 'The camera keeps your chosen zoom as you climb the steps and approach Prince Thelm.',
+    note: 'Staged approach in rain at normal speed. Silent clip.'
+  },
+  {
+    id: 'court-rain', date: '2026-12-25', version: '2.56.6', category: 'World', title: 'Rain on the marble', seconds: 5, audio: false,
+    description: 'Rain gathers in shallow pools across the memorial court. Watch the reflections ripple as drops hit the marble.',
+    note: 'Staged rain after the paving has had time to soak. Normal speed. Silent clip.'
+  },
+  {
+    id: 'exile-book', date: '2026-12-25', version: '2.56.6', category: 'World', title: 'The watchman’s book', seconds: 5, audio: false,
+    description: 'Look for The Tenth Year of Exile inside the watchman’s house in Thelm. Your journal keeps the entry if you read it on Eclipse Island.',
+    note: 'Staged reading in the house at normal speed. Silent clip.'
+  },
+  {
+    id: 'thelm-tribute', date: '2026-12-25', version: '2.56.6', category: 'World', title: 'In memory of our Prince Regent', seconds: 5, audio: false,
+    description: 'Read the dedication at Prince Regent Thelm Tabosh’s feet on Eclipse Island.',
+    note: 'Staged reading at the memorial at normal speed. Silent clip.'
+  },
+  {
     id: 'click-to-lock', date: '2026-12-25', version: '2.56.5', category: 'Combat', title: 'Right-click an enemy to lock on', seconds: 5, audio: false,
     description: 'Right-click a foe to lock on. Right-click another to switch targets or the same one again to unlock. Press V or right-click open ground to roll.',
     note: 'Staged encounter in the Crown Acres at normal speed with input labels. Watch the red ring move between two wolves. Silent clip.'
