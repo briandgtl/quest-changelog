@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'shift-roll', date: '2026-12-25', version: '2.56.4', category: 'Movement', title: 'Shift to sprint, V or right-click to roll', seconds: 5, audio: true,
+    description: 'Tap Shift while moving to sprint. Tap it again or stop moving to return to a jog. Roll with V or the right mouse button. To lock on, point at an enemy and hold R.',
+    note: 'Staged run in the Crown Acres at normal speed with input labels. The first roll uses V while sprinting. The second uses right-click while jogging. Music off.'
+  },
+  {
     id: 'firm-stride', date: '2026-12-25', version: '2.56.3', category: 'Movement', title: 'Firmer strides and a sprint key', seconds: 6, audio: true,
     description: 'Walking, jogging and sprinting look steadier for every class. Knees and elbows bend at an even pace and the arms swing from the shoulder. The normal jog is 5% slower. On keyboard and mouse, tap R while moving to sprint. Sprinting is as fast as before.',
     note: 'Staged run in the Crown Acres at normal speed. A walk, a jog, then a tap of R to sprint. Music off and Effects at full to hear the footsteps.'
