@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'field-packs', date: '2026-12-26', version: '2.56.9', category: 'World', title: 'Room between enemy packs', seconds: 5, audio: false,
+    description: 'Wilderness packs start at three enemies and grow to twelve at level 50. Even the closest members of neighboring packs spawn at least 30 m apart.',
+    note: 'Staged in the same clearing with level limits widened for comparison. Level 3 wolves, then level 50 wolves. Silent, one-fifth speed.'
+  },
+  {
     id: 'pad-icons', date: '2026-12-26', version: '2.56.8', category: 'Interface', title: 'Buttons that match your controller', seconds: 6, audio: false,
     description: 'Xbox prompts use green A, red B, blue X and yellow Y. PlayStation shows colored symbols. Switch 2 uses its own letter layout in the same neutral style as keyboard keys.',
     note: 'Staged HUD close-up with simulated Xbox, PlayStation and Switch 2 inputs, in order. Skill 1 is remapped to show all four buttons. Silent clip.'
