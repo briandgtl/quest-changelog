@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'steady-4k', date: '2026-12-29', version: '2.59.8', category: 'Combat', title: 'Smoother loot drops', seconds: 3, audio: false,
+    description: 'The game prepares loot effects before the first fight and reuses equipment models when they drop. The game also checks weapon clearance earlier, so the first slope after a gear change is smoother.',
+    note: 'Staged encounter with two bandits in the Crown Acres. Captured at 4K on High. Normal speed, silent clip.'
+  },
+  {
     id: 'first-warning', date: '2026-12-29', version: '2.59.7', category: 'Combat', title: 'A smoother first strike', seconds: 3, audio: false,
     description: 'The first attack warning appears more smoothly. The minimap also updates in the background as you travel or return to town after a defeat.',
     note: 'Staged encounter with a bandit in the Crown Acres. Normal speed, silent clip.'
