@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'north-gem', date: '2026-12-29', version: '2.59.4', category: 'Interface', title: 'One red gem marks north', seconds: 6, aspect: '4 / 5', audio: false,
+    description: 'A single red gem sits above N on the compass. It stays put as you turn, and both sides of the rim are clear.',
+    note: 'Staged close-up in the Crown Acres. The hero turns once while the day and night cycle runs at 150× speed. Silent clip.'
+  },
+  {
     id: 'partly-cloudy', date: '2026-12-29', version: '2.59.3', category: 'Interface', title: 'Partly Cloudy by day and night', seconds: 8, aspect: '1 / 1', audio: false,
     description: 'Look for the sun or a crescent moon behind a cloud. Partly Cloudy can last a whole dry spell or appear as the sky shifts between Fair and Cloudy.',
     note: 'Two staged close-ups in the Crown Acres. The daytime weather clock runs at 4× speed. At 0:06 the view switches to a partly cloudy night at normal speed. Silent clip.'
