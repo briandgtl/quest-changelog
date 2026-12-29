@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'patrol-frames', date: '2026-12-29', version: '2.59.9', category: 'Combat', title: 'Smoother fights near patrols', seconds: 3, audio: false,
+    description: 'Distant patrols keep moving and watching for you. The game saves time during fights by pausing their skeletal animation while they are far outside the camera view.',
+    note: 'Staged fight with three bandits in a thunderstorm. A second patrol is active off screen. Captured at 4K on High. Normal speed, silent clip.'
+  },
+  {
     id: 'steady-4k', date: '2026-12-29', version: '2.59.8', category: 'Combat', title: 'Smoother loot drops', seconds: 3, audio: false,
     description: 'The game prepares loot effects before the first fight and reuses equipment models when they drop. The game also checks weapon clearance earlier, so the first slope after a gear change is smoother.',
     note: 'Staged encounter with two bandits in the Crown Acres. Captured at 4K on High. Normal speed, silent clip.'
