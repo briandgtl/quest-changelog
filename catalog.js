@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'fast-frames', date: '2026-12-29', version: '2.59.6', category: 'World', title: 'Smoother travel and combat', seconds: 6, audio: false,
+    description: 'Run through dense grass, pass through crowded towns and fight in heavy rain with fewer hitches. High keeps its full grass density and shadows.',
+    note: 'Staged run across a meadow in the Crown Acres during a thunderstorm. Normal speed, silent clip. Includes a lightning flash.'
+  },
+  {
     id: 'smooth-rain', date: '2026-12-29', version: '2.59.5', category: 'World', title: 'A smoother run through rain', seconds: 6, audio: false,
     description: 'Rain and thunderstorms run more smoothly. Gusts still sweep the rain across the road, and each footstep sends ripples through the puddles.',
     note: 'Staged run in the Crown Acres during a thunderstorm. Normal speed, silent clip. Includes a lightning flash.'
