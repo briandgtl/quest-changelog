@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'angled-sunlight', date: '2026-12-29', version: '2.58.1', category: 'World', title: 'Sunlight angles into the room', seconds: 6, audio: false,
+    description: 'Even at noon, the light through the windows falls diagonally across the room. Dust follows the beams as the sun moves. Fog, rain and thunderstorms still block the sunlight.',
+    note: 'Staged in the same cottage in the morning, at noon and in the afternoon. Normal speed. Silent clip.'
+  },
+  {
     id: 'rolling-fog', date: '2026-12-29', version: '2.58.0', category: 'World', title: 'Fog rolls across the Crown Acres', seconds: 5, audio: false,
     description: 'Banks of mist follow the ground and drift with the wind. Sunlight and nearby village lamps cast shadows through the fog, which thins around your character.',
     note: 'Staged at a farmhouse as rain gives way to fog. The weather clock runs at 2.5× speed. Movement is at normal speed. Silent clip.'
