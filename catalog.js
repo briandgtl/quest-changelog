@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'first-warning', date: '2026-12-29', version: '2.59.7', category: 'Combat', title: 'A smoother first strike', seconds: 3, audio: false,
+    description: 'The first attack warning appears more smoothly. The minimap also updates in the background as you travel or return to town after a defeat.',
+    note: 'Staged encounter with a bandit in the Crown Acres. Normal speed, silent clip.'
+  },
+  {
     id: 'fast-frames', date: '2026-12-29', version: '2.59.6', category: 'World', title: 'Smoother travel and combat', seconds: 6, audio: false,
     description: 'Run through dense grass, pass through crowded towns and fight in heavy rain with fewer hitches. High keeps its full grass density and shadows.',
     note: 'Staged run across a meadow in the Crown Acres during a thunderstorm. Normal speed, silent clip. Includes a lightning flash.'
