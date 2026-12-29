@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'cloudy-status', date: '2026-12-29', version: '2.59.1', category: 'Interface', title: 'Cloudy on the compass', seconds: 6, aspect: '1 / 1', audio: false,
+    description: 'Two overlapping clouds and the word “Cloudy” now appear beneath the compass when the sky turns overcast in the Crown Acres, Old Hollow or Eyr.',
+    note: 'Staged close-up in the Crown Acres. The weather clock runs at 4× speed. Watch Fair change to Cloudy at 0:03. Silent clip.'
+  },
+  {
     id: 'random-weather', date: '2026-12-29', version: '2.59.0', category: 'World', title: 'Weather that changes on its own', seconds: 15, audio: false,
     description: 'The weather no longer repeats on a loop. Clouds bring rain, storms grow out of it and fog gathers as it clears. A spell can linger or end early, and your save keeps its own sky.',
     note: 'Staged from one spot in the Crown Acres, with a sky from the random weather. The weather clock runs at 20× speed. Rain and wind move at normal speed. Silent clip.'
