@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'combat-pacing', date: '2026-12-29', version: '2.59.10', category: 'Combat', title: 'A smoother first hit', seconds: 3, audio: false,
+    description: 'Quest prepares the damage and health numbers before combat so the first blow can land without a pause to draw new digits. Rain and footwork also take less processing.',
+    note: 'Staged fight with three bandits in a thunderstorm. Captured at 4K on High. Normal speed, silent clip.'
+  },
+  {
     id: 'patrol-frames', date: '2026-12-29', version: '2.59.9', category: 'Combat', title: 'Smoother fights near patrols', seconds: 3, audio: false,
     description: 'Distant patrols keep moving and watching for you. The game saves time during fights by pausing their skeletal animation while they are far outside the camera view.',
     note: 'Staged fight with three bandits in a thunderstorm. A second patrol is active off screen. Captured at 4K on High. Normal speed, silent clip.'
