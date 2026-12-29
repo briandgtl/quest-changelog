@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'random-weather', date: '2026-12-29', version: '2.59.0', category: 'World', title: 'Weather that changes on its own', seconds: 15, audio: false,
+    description: 'The weather no longer repeats on a loop. Clouds bring rain, storms grow out of it and fog gathers as it clears. A spell can linger or end early, and your save keeps its own sky.',
+    note: 'Staged from one spot in the Crown Acres, with a sky from the random weather. The weather clock runs at 20× speed. Rain and wind move at normal speed. Silent clip.'
+  },
+  {
     id: 'cottage-dust', date: '2026-12-29', version: '2.58.5', category: 'World', title: 'Sun through a broken roof', seconds: 6, audio: false,
     description: 'Sunlight slants through holes in the cottage roof, catching dust above the floorboards. The angle depends on when you enter. The beams and dust disappear at night and in fog, rain or thunderstorms.',
     note: 'Three staged visits to the same abandoned cottage in the morning, at noon and in the afternoon. Normal speed. Silent clip.'
