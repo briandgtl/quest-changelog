@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'teal-light', date: '2026-12-29', version: '2.57.0', category: 'World', title: 'Light that follows the sun and moon', seconds: 8, audio: false,
+    description: 'Shade turns a deep blue-teal and nights are darker. In clear weather, soft bands of light cross the ground in line with the shadows. They turn with the sun or moon and take its color.',
+    note: 'Staged run along one path in the Crown Acres, in the morning, at low sun and by moonlight. The hour changes between shots. Normal speed. Silent clip.'
+  },
+  {
     id: 'field-packs', date: '2026-12-26', version: '2.56.9', category: 'World', title: 'Room between enemy packs', seconds: 5, audio: false,
     description: 'Wilderness packs start at three enemies and grow to twelve at level 50. Even the closest members of neighboring packs spawn at least 30 m apart.',
     note: 'Staged in the same clearing with level limits widened for comparison. Level 3 wolves, then level 50 wolves. Silent, one-fifth speed.'
