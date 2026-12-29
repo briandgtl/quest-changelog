@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'cottage-dust', date: '2026-12-29', version: '2.58.5', category: 'World', title: 'Sun through a broken roof', seconds: 6, audio: false,
+    description: 'Sunlight slants through holes in the cottage roof, catching dust above the floorboards. The angle depends on when you enter. The beams and dust disappear at night and in fog, rain or thunderstorms.',
+    note: 'Three staged visits to the same abandoned cottage in the morning, at noon and in the afternoon. Normal speed. Silent clip.'
+  },
+  {
     id: 'pain-voices', date: '2026-12-29', version: '2.58.4', category: 'Audio', title: 'Hear the third hit land', seconds: 13, audio: true,
     description: 'Bandits, wolves and bone knights cry out on every third hit and as they fall. Wolves have a deeper final growl. A brief red flash shows who took damage, with a softer tint for poison, fire and bleeding.',
     note: 'Staged fight with a bandit, a wolf and a bone knight. Extra hero health, no critical hits and loot hidden. Normal speed with game audio.'
