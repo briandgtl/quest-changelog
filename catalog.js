@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hdr-output', date: '2026-12-29', version: '2.60.0', category: 'World', title: 'Lightning in HDR', seconds: 3, audio: false,
+    description: 'On a supported display, choose Auto under Settings → Sound & video → HDR output. Lightning and fire can shine above normal white while text and controls stay at their usual brightness.',
+    note: 'Storm gameplay captured in HDR at 4K on High. Converted to SDR for this gallery. Normal speed, silent clip.'
+  },
+  {
+    id: 'rain-cadence', date: '2026-12-29', version: '2.60.0', category: 'World', title: 'A steadier run in the rain', seconds: 3, audio: false,
+    description: 'At 60 FPS on Mac, Quest now waits in shorter steps between frames. That keeps the camera and falling rain moving more evenly, with the full weather effects still on.',
+    note: 'Gameplay captured at 4K on High. Normal speed, silent clip.'
+  },
+  {
     id: 'combat-pacing', date: '2026-12-29', version: '2.59.10', category: 'Combat', title: 'A smoother first hit', seconds: 3, audio: false,
     description: 'Quest prepares the damage and health numbers before combat so the first blow can land without a pause to draw new digits. Rain and footwork also take less processing.',
     note: 'Staged fight with three bandits in a thunderstorm. Captured at 4K on High. Normal speed, silent clip.'
