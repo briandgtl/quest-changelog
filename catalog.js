@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'clear-minimap', date: '2026-12-29', version: '2.59.2', category: 'Interface', title: 'Minimap without the sundial', seconds: 6, aspect: '1 / 1', audio: false,
+    description: 'The sun and moon no longer travel around the minimap. Both red gems stay in view, and the map still darkens at night.',
+    note: 'Staged close-up in the Crown Acres with the clock at 150× speed. At sunset, “The dead walk” appears beneath the weather. Silent clip.'
+  },
+  {
     id: 'cloudy-status', date: '2026-12-29', version: '2.59.1', category: 'Interface', title: 'Cloudy on the compass', seconds: 6, aspect: '1 / 1', audio: false,
     description: 'Two overlapping clouds and the word “Cloudy” now appear beneath the compass when the sky turns overcast in the Crown Acres, Old Hollow or Eyr.',
     note: 'Staged close-up in the Crown Acres. The weather clock runs at 4× speed. Watch Fair change to Cloudy at 0:03. Silent clip.'
