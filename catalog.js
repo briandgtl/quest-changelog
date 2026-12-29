@@ -1,6 +1,31 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'rolling-fog', date: '2026-12-29', version: '2.58.0', category: 'World', title: 'Fog rolls across the Crown Acres', seconds: 5, audio: false,
+    description: 'Banks of mist follow the ground and drift with the wind. Sunlight and nearby village lamps cast shadows through the fog, which thins around your character.',
+    note: 'Staged at a farmhouse as rain gives way to fog. The weather clock runs at 2.5× speed. Movement is at normal speed. Silent clip.'
+  },
+  {
+    id: 'sun-dust', date: '2026-12-29', version: '2.58.0', category: 'World', title: 'Sunlight through the windows', seconds: 6, audio: false,
+    description: 'Watch dust drift through a shaft of light as the sun changes position. Only windows facing the sun catch the light. The beams and dust disappear at night and in fog, rain and thunderstorms.',
+    note: 'Staged in the same cottage in the morning, at noon and in the rain. Normal speed. Silent clip.'
+  },
+  {
+    id: 'puddle-footfalls', date: '2026-12-29', version: '2.58.0', category: 'Audio', title: 'A splash under each boot', seconds: 5, audio: true,
+    description: 'Walk from grass across a puddle and listen for the change underfoot. Four different splashes sound where your boot lands. Turn Effects down to zero and you can still see the rings.',
+    note: 'Staged walk after rain. Footsteps isolated and raised together for the preview. Normal speed.'
+  },
+  {
+    id: 'eaves', date: '2026-12-29', version: '2.58.0', category: 'World', title: 'Rain spills from the eaves', seconds: 4, audio: false,
+    description: 'Water runs along the gutters of village houses and inns. Watch it spill from the corners and bend with the wind.',
+    note: 'Staged beside a farmhouse during a shower. Normal speed. Silent clip.'
+  },
+  {
+    id: 'wet-boots', date: '2026-12-29', version: '2.58.0', category: 'World', title: 'Wet sleeves and boot prints', seconds: 6, audio: false,
+    description: 'Clothing darkens and catches the light in the rain. Step inside and drops fall from your sleeves while your boots leave a fading trail across the floor.',
+    note: 'Staged walk from the rain into a cottage. Normal speed. Silent clip.'
+  },
+  {
     id: 'teal-light', date: '2026-12-29', version: '2.57.0', category: 'World', title: 'Light that follows the sun and moon', seconds: 8, audio: false,
     description: 'Shade turns a deep blue-teal and nights are darker. In clear weather, soft bands of light cross the ground in line with the shadows. They turn with the sun or moon and take its color.',
     note: 'Staged run along one path in the Crown Acres, in the morning, at low sun and by moonlight. The hour changes between shots. Normal speed. Silent clip.'
