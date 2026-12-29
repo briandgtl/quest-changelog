@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'smooth-refresh', date: '2026-12-29', version: '2.60.1', category: 'World', title: 'Smoother motion at 144 Hz', seconds: 3, audio: false,
+    description: 'On Mac displays such as 144 Hz, the 60 FPS setting could get stuck at 48 FPS. Quest now times movement separately from the display refresh while keeping VSync on.',
+    note: 'Gameplay captured in a 4K window on a 144 Hz display, on High. Normal speed, silent clip.'
+  },
+  {
     id: 'hdr-output', date: '2026-12-29', version: '2.60.0', category: 'World', title: 'Lightning in HDR', seconds: 3, audio: false,
     description: 'On a supported display, choose Auto under Settings → Sound & video → HDR output. Lightning and fire can shine above normal white while text and controls stay at their usual brightness.',
     note: 'Storm gameplay captured in HDR at 4K on High. Converted to SDR for this gallery. Normal speed, silent clip.'
