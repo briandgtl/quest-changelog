@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'smooth-rain', date: '2026-12-29', version: '2.59.5', category: 'World', title: 'A smoother run through rain', seconds: 6, audio: false,
+    description: 'Rain and thunderstorms run more smoothly. Gusts still sweep the rain across the road, and each footstep sends ripples through the puddles.',
+    note: 'Staged run in the Crown Acres during a thunderstorm. Normal speed, silent clip. Includes a lightning flash.'
+  },
+  {
     id: 'north-gem', date: '2026-12-29', version: '2.59.4', category: 'Interface', title: 'One red gem marks north', seconds: 6, aspect: '4 / 5', audio: false,
     description: 'A single red gem sits above N on the compass. It stays put as you turn, and both sides of the rim are clear.',
     note: 'Staged close-up in the Crown Acres. The hero turns once while the day and night cycle runs at 150× speed. Silent clip.'
