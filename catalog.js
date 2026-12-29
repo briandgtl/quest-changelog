@@ -1,6 +1,41 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'pain-voices', date: '2026-12-29', version: '2.58.4', category: 'Audio', title: 'Hear the third hit land', seconds: 13, audio: true,
+    description: 'Bandits, wolves and bone knights cry out on every third hit and as they fall. Wolves have a deeper final growl. A brief red flash shows who took damage, with a softer tint for poison, fire and bleeding.',
+    note: 'Staged fight with a bandit, a wolf and a bone knight. Extra hero health, no critical hits and loot hidden. Normal speed with game audio.'
+  },
+  {
+    id: 'mage-forms', date: '2026-12-29', version: '2.58.3', category: 'Combat', title: 'New ways to cast a spell', seconds: 6, audio: false,
+    description: 'The Mage can sweep the staff across the body, raise it overhead or thrust it forward. Staff and wand each have five new basic attacks and a distinct gesture for each of the six abilities.',
+    note: 'Staged staff attacks against a target held at range. Normal speed. Silent clip.'
+  },
+  {
+    id: 'mage-stance', date: '2026-12-29', version: '2.58.3', category: 'Movement', title: 'The Mage stands taller', seconds: 4, audio: false,
+    description: 'The Mage holds the staff steady and stands straighter between spells. The front of the coat hangs closer to the legs and opens up for sideways and backward steps.',
+    note: 'Staged camera move around a Mage on guard. Normal speed. Silent clip.'
+  },
+  {
+    id: 'paladin-forms', date: '2026-12-29', version: '2.58.3', category: 'Combat', title: 'Paladin hammer swings and slams', seconds: 6, audio: false,
+    description: 'The Paladin mixes sweeping blows with high swings that finish at the ground. The war hammer and two-handed sword each have five new basic attacks and their own moves for all six abilities.',
+    note: 'Staged hammer attacks against a practice target. Normal speed. Silent clip.'
+  },
+  {
+    id: 'warrior-forms', date: '2026-12-29', version: '2.58.3', category: 'Combat', title: 'Warrior strikes flow into finishers', seconds: 5, audio: false,
+    description: 'A Warrior can follow a cut from the side where the last swing ended and finish a three-hit chain with a different blow. Swords and axes share 15 new basic attacks and 10 ability poses. Hit timing and damage stay the same.',
+    note: 'Staged sword and shield attacks against a practice target. Normal speed. Silent clip.'
+  },
+  {
+    id: 'stride-draw', date: '2026-12-29', version: '2.58.2', category: 'Weapons', title: 'Draw a weapon mid-stride', seconds: 5, audio: false,
+    description: 'The Warrior keeps the free arm clear while drawing a sword. The Ranger reaches for the bow more smoothly. Draws, swings and returns to guard now account for where each foot is in the stride.',
+    note: 'Staged running draws and returns with a sword and a bow. Normal speed. Silent clip.'
+  },
+  {
+    id: 'steady-ground', date: '2026-12-29', version: '2.58.2', category: 'World', title: 'Ground loads ahead of you', seconds: 5, audio: false,
+    description: 'The terrain around you loads before you set off. Grass fills in as you travel, patrols gather out of sight and guards spend less time adjusting their footing off camera. The title flyover also prepares the next view early.',
+    note: 'Staged run across a terrain boundary in the Crown Acres. Normal speed. Silent clip.'
+  },
+  {
     id: 'angled-sunlight', date: '2026-12-29', version: '2.58.1', category: 'World', title: 'Sunlight angles into the room', seconds: 6, audio: false,
     description: 'Even at noon, the light through the windows falls diagonally across the room. Dust follows the beams as the sun moves. Fog, rain and thunderstorms still block the sunlight.',
     note: 'Staged in the same cottage in the morning, at noon and in the afternoon. Normal speed. Silent clip.'
