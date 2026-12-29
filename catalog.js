@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'partly-cloudy', date: '2026-12-29', version: '2.59.3', category: 'Interface', title: 'Partly Cloudy by day and night', seconds: 8, aspect: '1 / 1', audio: false,
+    description: 'Look for the sun or a crescent moon behind a cloud. Partly Cloudy can last a whole dry spell or appear as the sky shifts between Fair and Cloudy.',
+    note: 'Two staged close-ups in the Crown Acres. The daytime weather clock runs at 4× speed. At 0:06 the view switches to a partly cloudy night at normal speed. Silent clip.'
+  },
+  {
     id: 'clear-minimap', date: '2026-12-29', version: '2.59.2', category: 'Interface', title: 'Minimap without the sundial', seconds: 6, aspect: '1 / 1', audio: false,
     description: 'The sun and moon no longer travel around the minimap. Both red gems stay in view, and the map still darkens at night.',
     note: 'Staged close-up in the Crown Acres with the clock at 150× speed. At sunset, “The dead walk” appears beneath the weather. Silent clip.'
