@@ -1,9 +1,9 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
-    id: 'quest-reshoot', date: '2026-12-30', version: '2.61.1', category: 'World', title: 'Quest · Gameplay trailer 2.61.1', seconds: 122, audio: true, mediaRevision: 43,
+    id: 'quest-reshoot', date: '2026-12-30', version: '2.61.1', category: 'World', title: 'Quest · Gameplay trailer 2.61.1', seconds: 122, audio: true, mediaRevision: 44,
     description: 'Kit’s boots are still under the bed. Follow his trail from the farm to Thelm, then watch all six classes change in stride. See the Ranger draw, the Rogue switch hands and the Necro-Knight hook a foe with the scythe.',
-    note: 'Filmed in Quest 2.61.1. The staged fights play at normal speed, with close-ups between gameplay shots. The bridge crossing speeds up the weather and sunset. Turn on sound for the crown breaking, the Quest Title Theme and the new ability sounds.'
+    note: 'Every Quest shot uses the game’s 32-bit filter. The DGTL intro plays in its original form. The staged fights and close-ups run at normal speed. Only the weather and sunset speed up on the bridge. Turn on sound for the crown breaking, the Quest Title Theme and the new ability sounds.'
   },
   {
     id: 'weapon-tips', date: '2026-12-30', version: '2.61.1', category: 'Weapons', title: 'At the tip of the scythe', seconds: 3, audio: false,
