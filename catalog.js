@@ -1,6 +1,36 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'handmade-props', date: '2026-12-30', version: '2.61.0', category: 'World', title: 'A closer look inside Andar', seconds: 6, audio: false,
+    description: 'Mirra’s shelves hold glass bottles and bundles of herbs. Look for turned furniture in the cottages and open books in the lighthouse. Chests, carts, camp supplies and street signs have new models across the island.',
+    note: 'In-game camera tour of the shop, a cottage and the lighthouse. Normal speed, silent clip.'
+  },
+  {
+    id: 'ability-impact', date: '2026-12-30', version: '2.61.0', category: 'Combat', title: 'A sound and shape for every ability', seconds: 5, audio: true,
+    description: 'Each of the 35 abilities has its own visual effect, cast sound and impact sound. Watch the Warrior’s roar ripple outward, the Paladin’s strike raise golden pillars and the Mage’s meteor leave burning ground.',
+    note: 'Three staged encounters at normal speed. Turn on sound for the cast and hit cues, synced to the game events.'
+  },
+  {
+    id: 'clear-swings', date: '2026-12-30', version: '2.61.0', category: 'Weapons', title: 'More room for each swing', seconds: 4, audio: false,
+    description: 'Hands shift along long handles to keep them clear of armor. Paired blades pass in front of each other, and the shield arm makes room for the knee during a roll.',
+    note: 'Staged encounter with dual runeblades. Normal speed, silent clip.'
+  },
+  {
+    id: 'necro-cuts', date: '2026-12-30', version: '2.61.0', category: 'Combat', title: 'Five ways to swing a scythe', seconds: 4, audio: false,
+    description: 'The Necro-Knight chains hooks and sweeping cuts with the scythe. Dual runeblades have five attacks of their own. Hit timing stays the same.',
+    note: 'Staged encounter with a scythe. Normal speed, silent clip.'
+  },
+  {
+    id: 'ranger-draw', date: '2026-12-30', version: '2.61.0', category: 'Combat', title: 'From the bowstring to the dash', seconds: 4, audio: false,
+    description: 'The Ranger draws, releases and returns to guard in one motion. Watch the bow follow the hand into the dash after the last shot.',
+    note: 'Staged encounter at normal speed. Silent clip.'
+  },
+  {
+    id: 'rogue-cuts', date: '2026-12-30', version: '2.61.0', category: 'Combat', title: 'Six dagger attacks', seconds: 4, audio: false,
+    description: 'The Rogue switches the leading hand across six basic attacks. Each cut sets up the next without changing your attack speed.',
+    note: 'Staged encounter with paired daggers. Normal speed, silent clip.'
+  },
+  {
     id: 'smooth-refresh', date: '2026-12-29', version: '2.60.1', category: 'World', title: 'Smoother motion at 144 Hz', seconds: 3, audio: false,
     description: 'On Mac displays such as 144 Hz, the 60 FPS setting could get stuck at 48 FPS. Quest now times movement separately from the display refresh while keeping VSync on.',
     note: 'Gameplay captured in a 4K window on a 144 Hz display, on High. Normal speed, silent clip.'
