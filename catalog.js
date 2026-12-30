@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'weapon-tips', date: '2026-12-30', version: '2.61.1', category: 'Weapons', title: 'At the tip of the scythe', seconds: 3, audio: false,
+    description: 'A blade or hammer that reaches past its usual attack arc can now hit the foe it touches. Watch the Necro-Knight catch a bone knight with the very end of the scythe.',
+    note: 'Staged encounter at half speed. Silent clip.'
+  },
+  {
     id: 'handmade-props', date: '2026-12-30', version: '2.61.0', category: 'World', title: 'A closer look inside Andar', seconds: 6, audio: false,
     description: 'Mirra’s shelves hold glass bottles and bundles of herbs. Look for turned furniture in the cottages and open books in the lighthouse. Chests, carts, camp supplies and street signs have new models across the island.',
     note: 'In-game camera tour of the shop, a cottage and the lighthouse. Normal speed, silent clip.'
