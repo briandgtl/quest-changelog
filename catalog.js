@@ -1,6 +1,21 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'travel-pace', date: '2026-12-31', version: '2.69.1', category: 'Movement', title: 'A steadier pace', seconds: 6, audio: false,
+    description: 'All six classes now jog and sprint 10% slower. Shorter strides keep the same footfall rhythm. Your gear still sets how long you can sprint.',
+    note: 'Staged run toward Thelm at normal speed. The Paladin starts sprinting partway down the road. Silent clip.'
+  },
+  {
+    id: 'shrine-roads', date: '2026-12-31', version: '2.69.1', category: 'World', title: 'Clear paths around the shrines', seconds: 8, audio: false,
+    description: 'Nell, Cob and Linn now stand clear of the shrine paths. The Eclipse Island road curves around the memorial and meets the ferry walk. Travel between regions also loads more reliably.',
+    note: 'Four staged runs at normal speed. Silent clip.'
+  },
+  {
+    id: 'softer-lines', date: '2026-12-31', version: '2.69.1', category: 'World', title: 'Softer light and shadow', seconds: 6, audio: false,
+    description: 'The fine lines on stonework, furniture and figures are 10% softer. Bright corners and dark seams still follow the same one-pixel grid.',
+    note: 'Staged in-game camera tour at normal speed. Silent clip.'
+  },
+  {
     id: 'opening-quest', date: '2026-12-31', version: '2.69.0', category: 'Interface', title: 'From Henry’s farm to Mara', seconds: 12, audio: false,
     description: 'Open the first chapter in Quest Writer and follow Henry’s directions to Elder Alden, then find Mara at the millpond. You can read and edit all three conversations or jump straight to either quest giver.',
     note: 'Two staged in-game playtests at normal speed. The cut skips the walk to the Keep and back. Silent clip.'
