@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'story-flowcharts', aspect: '13 / 18', date: '2026-12-31', version: '2.67.0', category: 'Interface', title: 'Story and quest flowcharts', seconds: 8, audio: false,
+    description: 'Open Flowchart in Quest Writer 2.9 to follow chapter prerequisites, quest steps and conversation branches. Select a reply to edit it or choose Playtest to jump to the quest giver.',
+    note: 'Staged playtest at normal speed. Accept Iven’s request in The Salt Ledger to reveal the first objective and rewards.'
+  },
+  {
+    id: 'studio-choir', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Voices in Music Studio', seconds: 9, audio: true,
+    description: 'Try male voices, female voices or a full choir in Quest Writer 2.9. Choose Choir, Forest or Battle for an editable starting point. Listen to instruments and effects before adding them, then adjust volume and balance.',
+    note: 'Turn on sound for Chapel Echoes. Three vocal parts sing Ah, Oh and Ooh in a staged Frost giant fight at normal speed.'
+  },
+  {
     id: 'orchestral-percussion', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Orchestral percussion', seconds: 9, audio: true,
     description: 'Write for timpani, bass drum, snare, cymbals and tubular bells in Quest Writer 2.8. Give a drum its own track for rolls and crescendos, or switch the Drums track to the Orchestral kit.',
     note: 'Turn on sound to hear The Iron Watch in a staged Ghoul fight at normal speed.'
