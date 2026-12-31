@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'strings-and-winds', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Strings and woodwinds', seconds: 9, audio: true,
+    description: 'Write for violin, viola, cello, piccolo, flute, oboe, clarinet and bassoon in Quest Writer 2.7. Choose a full string or woodwind section for a layered sound, or ask Generate for individual parts.',
+    note: 'Turn on sound for Above the Tide. Violin and flute trade the melody over viola, cello and the full string section. Staged Captain Ruskett fight at normal speed.'
+  },
+  {
     id: 'studio-horns', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Horns in Music Studio', seconds: 9, audio: true,
     description: 'Pick French horn, trumpet, trombone, war horn or a brass section in Quest Writer 2.6. Play them on the piano roll or ask Generate for a trumpet melody with French horn chords and trombone bass.',
     note: 'Turn on sound to hear all five voices in The Gatehouse Guard. Staged Bone knight encounter at normal speed.'
