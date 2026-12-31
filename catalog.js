@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'area-albums', aspect: '1 / 1', date: '2026-12-31', version: '2.69.0', category: 'Audio', title: 'The music of Andar', seconds: 6, audio: true,
+    description: 'Find all 24 Quest recordings in Music Studio. Browse the six regions, Eclipse Island and the title themes, play an album in order, or select a track to mix and assign it. Sound Studio keeps effects, voices and ambience.',
+    note: 'Staged walk down the harbor steps at normal speed. Turn on sound to hear Thelm Harbor from the Eyr album, assigned to Thelm through Game Link.'
+  },
+  {
     id: 'branching-paths', aspect: '13 / 18', date: '2026-12-31', version: '2.68.0', category: 'Interface', title: 'Draw your own quest paths', seconds: 10, audio: false,
     description: 'Drag quests, steps and dialogue cards in Quest Writer 2.10. Connect the blue dots to add choices, bring paths back together or unlock a follow-up quest on one route. The game remembers your choice and pays only the rewards you earn.',
     note: 'Staged playtest at normal speed. After Iven’s opening step, the player questions the ferryman and skips the reward at the mooring post.'
