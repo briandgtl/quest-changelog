@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'weapon-hover', aspect: '9 / 5', date: '2026-12-31', version: '2.66.0', category: 'Weapons', title: 'A line for every weapon', seconds: 6, audio: false,
+    description: 'Hover over a weapon in your inventory or Quest Writer to read its flavor text. All 133 weapons now have their own lines, from a common sword to a legendary bow.',
+    note: 'Two stills from staged inventory playtests show the Eclipse 2H War Hammer and Gale Longbow. Silent.'
+  },
+  {
+    id: 'sound-assignments', aspect: '1 / 1', date: '2026-12-31', version: '2.66.0', category: 'Audio', title: 'Choose the sound of a fight', seconds: 4.5, audio: true,
+    description: 'Sound Studio highlights the selected track. Save the mix, then use Attack, Enemy or Boss to choose a weapon, skill or individual move. Add more uses to share one sound across fights.',
+    note: 'Staged Wolf playtest at normal speed. Listen for a sword with the swing and impact of an axe, and a separate cue for the Wolf bite. Music and ambience are muted.'
+  },
+  {
     id: 'enemy-playtest', aspect: '1 / 1', date: '2026-12-31', version: '2.65.0', category: 'Interface', title: 'Fight any enemy or boss', seconds: 7, audio: false,
     description: 'Choose Playtest on an enemy in Quest Writer to fight it alone in the Crown Acres. You start with a Warrior at its level. Choose Rematch in the upper right to try again, or pick your next opponent in Writer.',
     note: 'Staged playtests with isolated saves. A level 1 Wolf and the level 40 Frost giant boss face the Warrior at normal speed. Silent.'
