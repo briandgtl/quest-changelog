@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'branching-paths', aspect: '13 / 18', date: '2026-12-31', version: '2.68.0', category: 'Interface', title: 'Draw your own quest paths', seconds: 10, audio: false,
+    description: 'Drag quests, steps and dialogue cards in Quest Writer 2.10. Connect the blue dots to add choices, bring paths back together or unlock a follow-up quest on one route. The game remembers your choice and pays only the rewards you earn.',
+    note: 'Staged playtest at normal speed. After Iven’s opening step, the player questions the ferryman and skips the reward at the mooring post.'
+  },
+  {
     id: 'story-flowcharts', aspect: '13 / 18', date: '2026-12-31', version: '2.67.0', category: 'Interface', title: 'Story and quest flowcharts', seconds: 8, audio: false,
     description: 'Open Flowchart in Quest Writer 2.9 to follow chapter prerequisites, quest steps and conversation branches. Select a reply to edit it or choose Playtest to jump to the quest giver.',
     note: 'Staged playtest at normal speed. Accept Iven’s request in The Salt Ledger to reveal the first objective and rewards.'
