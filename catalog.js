@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'orchestral-percussion', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Orchestral percussion', seconds: 9, audio: true,
+    description: 'Write for timpani, bass drum, snare, cymbals and tubular bells in Quest Writer 2.8. Give a drum its own track for rolls and crescendos, or switch the Drums track to the Orchestral kit.',
+    note: 'Turn on sound to hear The Iron Watch in a staged Ghoul fight at normal speed.'
+  },
+  {
     id: 'strings-and-winds', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Strings and woodwinds', seconds: 9, audio: true,
     description: 'Write for violin, viola, cello, piccolo, flute, oboe, clarinet and bassoon in Quest Writer 2.7. Choose a full string or woodwind section for a layered sound, or ask Generate for individual parts.',
     note: 'Turn on sound for Above the Tide. Violin and flute trade the melody over viola, cello and the full string section. Staged Captain Ruskett fight at normal speed.'
