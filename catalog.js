@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'music-studio', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Write the soundtrack', seconds: 8, audio: true,
+    description: 'Compose a 32-bit score in Music Studio, arrange up to eight tracks, then set a loop point so the opening plays just once. Assign the mix to a boss, quest or place and export an album with individual instrument stems.',
+    note: 'Staged Frost giant fight at normal speed. Turn on sound to hear Beneath the Ice, an original Quest Writer score. The opening bar plays once.'
+  },
+  {
+    id: 'legendary-flavor', aspect: '9 / 5', date: '2026-12-31', version: '2.67.0', category: 'Weapons', title: 'A story for every legendary', seconds: 6, audio: false,
+    description: 'All 211 legendary items now have their own hover lines. Open Items in Quest Writer, choose a piece, then edit Flavor text on its Lore tab. The 57 legendary accessories also have individual stories to read in Quest.',
+    note: 'Two stills from staged inventory playtests show the Hail Pendant and Aftershock Signet. Silent.'
+  },
+  {
     id: 'weapon-hover', aspect: '9 / 5', date: '2026-12-31', version: '2.66.0', category: 'Weapons', title: 'A line for every weapon', seconds: 6, audio: false,
     description: 'Hover over a weapon in your inventory or Quest Writer to read its flavor text. All 133 weapons now have their own lines, from a common sword to a legendary bow.',
     note: 'Two stills from staged inventory playtests show the Eclipse 2H War Hammer and Gale Longbow. Silent.'
