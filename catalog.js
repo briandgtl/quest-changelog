@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'legendary-lore', aspect: '10 / 9', date: '2026-12-31', version: '2.63.0', category: 'Interface', title: 'A story in every legendary set', seconds: 18, audio: false,
+    description: 'Hover over a legendary item for a line of flavor text. Inspect it and open Lore to read the rest. Each of the 114 armor pieces, 37 weapons and three shields has a story you can edit in Quest Writer.',
+    note: 'Staged inventory playtest. Four stills show Details and Lore for the Hail Hood and Frostfang. Silent.'
+  },
+  {
+    id: 'quest-jump', aspect: '9 / 10', date: '2026-12-31', version: '2.63.0', category: 'Interface', title: 'Jump straight to the quest giver', seconds: 10, audio: false,
+    description: 'Choose Playtest on a quest in Quest Writer 2.1 to appear beside its giver with a temporary hero. Quests without a giver start at the first objective or bounty board. In the map editor, tap a location to see its card, edit it or start a quest there.',
+    note: 'Staged playtest with separate saves. Two stills show the arrival at Mara Reed’s house and the opening conversation of A Mother’s Fear. Silent.'
+  },
+  {
     id: 'writer-playtest', aspect: '8 / 9', date: '2026-12-31', version: '2.62.0', category: 'Interface', title: 'Play a story from Quest Writer', seconds: 9, audio: false,
     description: 'Iven has a gap in his ledger. Choose a reply, then check your first objective and the reward in Thelm. Quest Writer 2.0 can send a story straight to the local game, keep it in sync and restore an earlier version.',
     note: 'Staged playtest with separate saves. Three stills from the in-game Writer menu show the chapter list, a conversation and an accepted quest. Silent.'
