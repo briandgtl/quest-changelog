@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'enemy-playtest', aspect: '1 / 1', date: '2026-12-31', version: '2.65.0', category: 'Interface', title: 'Fight any enemy or boss', seconds: 7, audio: false,
+    description: 'Choose Playtest on an enemy in Quest Writer to fight it alone in the Crown Acres. You start with a Warrior at its level. Choose Rematch in the upper right to try again, or pick your next opponent in Writer.',
+    note: 'Staged playtests with isolated saves. A level 1 Wolf and the level 40 Frost giant boss face the Warrior at normal speed. Silent.'
+  },
+  {
     id: 'gear-playtest', aspect: '1 / 1', date: '2026-12-31', version: '2.64.0', category: 'Interface', title: 'Try gear in the Crown Acres', seconds: 8, audio: false,
     description: 'Choose Playtest on a weapon, shield or armor piece in Quest Writer. A temporary hero arrives wearing your selection. Click the gear panel to inspect it, then land the first hit to start sparring.',
     note: 'Staged playtest with isolated saves. Two in-game stills show the Ranger’s arrival and Frostfang’s stats, followed by a close view of combat at normal speed. Silent.'
