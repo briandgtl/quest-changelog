@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'studio-horns', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Horns in Music Studio', seconds: 9, audio: true,
+    description: 'Pick French horn, trumpet, trombone, war horn or a brass section in Quest Writer 2.6. Play them on the piano roll or ask Generate for a trumpet melody with French horn chords and trombone bass.',
+    note: 'Turn on sound to hear all five voices in The Gatehouse Guard. Staged Bone knight encounter at normal speed.'
+  },
+  {
     id: 'music-studio', aspect: '1 / 1', date: '2026-12-31', version: '2.67.0', category: 'Audio', title: 'Write the soundtrack', seconds: 8, audio: true,
     description: 'Compose a 32-bit score in Music Studio, arrange up to eight tracks, then set a loop point so the opening plays just once. Assign the mix to a boss, quest or place and export an album with individual instrument stems.',
     note: 'Staged Frost giant fight at normal speed. Turn on sound to hear Beneath the Ice, an original Quest Writer score. The opening bar plays once.'
