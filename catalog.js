@@ -1,6 +1,26 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'inside-the-halls', date: '2026-12-31', version: '2.69.0', category: 'World', title: 'Inside the halls of Andar', seconds: 26, audio: false,
+    description: 'Explore 17 new interiors. Walk between the abbey pews, find the telescope at Ninth Lamp and follow the grain sacks to the millstone. The forts reflect their region, with different supplies at each stop.',
+    note: 'Staged in-game camera tour at normal speed. Silent clip.'
+  },
+  {
+    id: 'regional-keeps', date: '2026-12-31', version: '2.69.0', category: 'World', title: 'Four landmarks of Andar', seconds: 8, audio: false,
+    description: 'Look for the blue domes of Ninth Lamp, the clock tower of Tithecross Weigh Hall, the cliffside abbey and the ice-blue Crown of Frost. New lanes lead to four college buildings at Ninth Lamp.',
+    note: 'Staged in-game camera tour at normal speed. Silent clip.'
+  },
+  {
+    id: 'painted-attacks', date: '2026-12-31', version: '2.69.0', category: 'Combat', title: 'Horses made of light', seconds: 5, audio: false,
+    description: 'Golden horses charge with the Paladin’s lance. Watch dust ripple out from the Warrior’s roar and fire scatter as the Mage’s meteor lands. All 35 abilities, charged attacks and hits have new effects.',
+    note: 'Three staged encounters at normal speed. Silent clip.'
+  },
+  {
+    id: 'edge-lines', date: '2026-12-31', version: '2.69.0', category: 'World', title: 'Fine lines in stone and steel', seconds: 6, audio: false,
+    description: 'Light catches the edges of arches, shelves and armor. Thin shadows separate the hero from nearby walls and pick out the tools and goods inside shops.',
+    note: 'Staged in-game camera tour at normal speed. Silent clip.'
+  },
+  {
     id: 'area-albums', aspect: '1 / 1', date: '2026-12-31', version: '2.69.0', category: 'Audio', title: 'The music of Andar', seconds: 6, audio: true,
     description: 'Find all 24 Quest recordings in Music Studio. Browse the six regions, Eclipse Island and the title themes, play an album in order, or select a track to mix and assign it. Sound Studio keeps effects, voices and ambience.',
     note: 'Staged walk down the harbor steps at normal speed. Turn on sound to hear Thelm Harbor from the Eyr album, assigned to Thelm through Game Link.'
