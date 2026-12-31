@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'writer-playtest', aspect: '8 / 9', date: '2026-12-31', version: '2.62.0', category: 'Interface', title: 'Play a story from Quest Writer', seconds: 9, audio: false,
+    description: 'Iven has a gap in his ledger. Choose a reply, then check your first objective and the reward in Thelm. Quest Writer 2.0 can send a story straight to the local game, keep it in sync and restore an earlier version.',
+    note: 'Staged playtest with separate saves. Three stills from the in-game Writer menu show the chapter list, a conversation and an accepted quest. Silent.'
+  },
+  {
+    id: 'legendary-lines', aspect: '148 / 115', date: '2026-12-31', version: '2.62.0', category: 'Weapons', title: 'The voice of Frostfang', seconds: 8, audio: false,
+    description: 'Each of the 37 legendary weapons and three named shields has its own line of flavor text. Read it beneath the weapon effect in your inventory.',
+    note: 'Staged inventory close-up. A Writer edit appears first. Reverting brings back the original line while the bow keeps its stats. Silent.'
+  },
+  {
     id: 'quest-reshoot', date: '2026-12-30', version: '2.61.1', category: 'World', title: 'Quest · Gameplay trailer 2.61.1', seconds: 122, audio: true, mediaRevision: 45,
     description: 'Kit’s boots are still under the bed. Follow his trail from the farm to Thelm, then watch all six classes change in stride. See the Ranger draw, the Rogue switch hands and the Necro-Knight hook a foe with the scythe.',
     note: 'Every Quest shot uses the game’s 32-bit filter. The DGTL intro plays in its original form. The staged fights and close-ups run at normal speed. Only the weather and sunset speed up on the bridge. Turn on sound for the crown breaking, the Quest Title Theme and the new ability sounds.'
