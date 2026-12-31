@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'opening-quest', date: '2026-12-31', version: '2.69.0', category: 'Interface', title: 'From Henry’s farm to Mara', seconds: 12, audio: false,
+    description: 'Open the first chapter in Quest Writer and follow Henry’s directions to Elder Alden, then find Mara at the millpond. You can read and edit all three conversations or jump straight to either quest giver.',
+    note: 'Two staged in-game playtests at normal speed. The cut skips the walk to the Keep and back. Silent clip.'
+  },
+  {
+    id: 'codex-inbox', date: '2026-12-31', version: '2.69.0', category: 'Interface', title: 'A new lead in the ledger', seconds: 10, audio: false,
+    description: 'Iven finds a page with your name on it. This version of The Salt Ledger came through the new Codex Inbox in Quest Writer. Send a revision, check the result and keep it or restore the previous game.',
+    note: 'Staged test of a submitted example quest at normal speed. Silent clip.'
+  },
+  {
     id: 'inside-the-halls', date: '2026-12-31', version: '2.69.0', category: 'World', title: 'Inside the halls of Andar', seconds: 26, audio: false,
     description: 'Explore 17 new interiors. Walk between the abbey pews, find the telescope at Ninth Lamp and follow the grain sacks to the millstone. The forts reflect their region, with different supplies at each stop.',
     note: 'Staged in-game camera tour at normal speed. Silent clip.'
