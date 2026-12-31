@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'hammer-stance', date: '2026-12-31', version: '2.69.1', category: 'Weapons', title: 'A steadier hammer grip', seconds: 3, audio: false,
+    description: 'With Original proportions, the Paladin holds the war hammer a little farther forward. The supporting elbow clears the ribs as you start to run.',
+    note: 'Staged Paladin movement at normal speed. Silent clip.'
+  },
+  {
     id: 'travel-pace', date: '2026-12-31', version: '2.69.1', category: 'Movement', title: 'A steadier pace', seconds: 6, audio: false,
     description: 'All six classes now jog and sprint 10% slower. Shorter strides keep the same footfall rhythm. Your gear still sets how long you can sprint.',
     note: 'Staged run toward Thelm at normal speed. The Paladin starts sprinting partway down the road. Silent clip.'
