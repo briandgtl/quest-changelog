@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'gear-playtest', aspect: '1 / 1', date: '2026-12-31', version: '2.64.0', category: 'Interface', title: 'Try gear in the Crown Acres', seconds: 8, audio: false,
+    description: 'Choose Playtest on a weapon, shield or armor piece in Quest Writer. A temporary hero arrives wearing your selection. Click the gear panel to inspect it, then land the first hit to start sparring.',
+    note: 'Staged playtest with isolated saves. Two in-game stills show the Ranger’s arrival and Frostfang’s stats, followed by a close view of combat at normal speed. Silent.'
+  },
+  {
     id: 'legendary-lore', aspect: '10 / 9', date: '2026-12-31', version: '2.63.0', category: 'Interface', title: 'A story in every legendary set', seconds: 18, audio: false,
     description: 'Hover over a legendary item for a line of flavor text. Inspect it and open Lore to read the rest. Each of the 114 armor pieces, 37 weapons and three shields has a story you can edit in Quest Writer.',
     note: 'Staged inventory playtest. Four stills show Details and Lore for the Hail Hood and Frostfang. Silent.'
