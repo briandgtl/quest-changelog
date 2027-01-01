@@ -1,6 +1,16 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'edit-lore-books', date: '2026-12-31', version: '2.69.2', category: 'Interface', title: 'Edit the books of Andar', seconds: 15.5, audio: false,
+    description: 'Quest Writer’s Lore Books shelf brings together 35 collected writings, eight Annals and the island dedication. Change a title, credit or passage and Game Link refreshes the open page. Restoring a book keeps the clues you found.',
+    note: 'Staged Game Link playtest with sample text. The original dedication returns at the end. Normal speed, silent clip.'
+  },
+  {
+    id: 'orren-at-the-well', date: '2026-12-31', version: '2.69.2', category: 'Interface', title: 'Meet Orren at the well', seconds: 16, audio: false,
+    description: 'Select Orren Pike after Mara in Quest Writer to open The Empty Cradle or find his investigation, Twelve Empty Saddles. In the main quest, ask Orren about Kit to earn 530 XP and follow the lead to Geoff at the inn.',
+    note: 'Staged quest playtest with a temporary hero. Normal speed, silent clip.'
+  },
+  {
     id: 'hammer-stance', date: '2026-12-31', version: '2.69.1', category: 'Weapons', title: 'A steadier hammer grip', seconds: 3, audio: false,
     description: 'With Original proportions, the Paladin holds the war hammer a little farther forward. The supporting elbow clears the ribs as you start to run.',
     note: 'Staged Paladin movement at normal speed. Silent clip.'
