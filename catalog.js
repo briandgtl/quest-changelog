@@ -1,6 +1,36 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'warrior-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Warrior · Three griffin sets', seconds: 6, audio: false,
+    description: 'All 211 legendary items now have individual models. The Warrior pairs Cinderbrand with Riftwall, takes up the Stormglass greatsword, then switches to Sunhawk and First Light.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
+    id: 'paladin-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Paladin · Hammers and sun plate', seconds: 6, audio: false,
+    description: 'Final Verdict has a round striking face. Sunspire has a broad, square head. Between them, Frostguard shows the blue Legion plate with a two-handed sword.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
+    id: 'mage-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Mage · Three schools of magic', seconds: 6, audio: false,
+    description: 'The open circle of Meridian gives way to Wintermoon and the prongs of Rimecrown. Each mantle has its own cut, from the dark Starfall robes to the pale Whiteout set.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
+    id: 'rogue-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Rogue · Three pairs of daggers', seconds: 6, audio: false,
+    description: 'Red Ledger, Violet Dancers and Glass Fangs each have their own blades, grips and matching armor. When the knives are put away, their guards sit against the belt and the points clear the coat.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
+    id: 'ranger-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Ranger · Four legendary longbows', seconds: 8, audio: false,
+    description: 'Frostfang, Nightglass, Galeplume and Thornwake each have a distinct bow shape and matching Leaf Mantle. The fourth set brings the green hood and leafy edges of Wildwood.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
+    id: 'necro-knight-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Necro-Knight · Ribs and runeblades', seconds: 6, audio: false,
+    description: 'Blood Tithe and Bone Choir frame a look at the hooked blade of Sunken Crescent. The three sets pair their weapons with different rib plates, helms, rings and amulets.',
+    note: 'Staged equipment showcase at normal speed. Silent clip.'
+  },
+  {
     id: 'sword-draw', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'Over the shoulder', seconds: 4, audio: false,
     description: 'The Warrior lifts the elbow and turns the palm outward to draw a one-handed sword. The sleeve stays smooth as the blade comes forward and settles back into place.',
     note: 'Staged draw and return at half speed. Silent clip.'
