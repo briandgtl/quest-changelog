@@ -1,6 +1,51 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'sword-draw', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'Over the shoulder', seconds: 4, audio: false,
+    description: 'The Warrior lifts the elbow and turns the palm outward to draw a one-handed sword. The sleeve stays smooth as the blade comes forward and settles back into place.',
+    note: 'Staged draw and return at half speed. Silent clip.'
+  },
+  {
+    id: 'back-draw', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'A smoother reach behind the back', seconds: 6, audio: false,
+    description: 'Two-handed swords, runeblades and the scythe come off the back without twisting the forearm. The Ranger also keeps a hand on the bow as it settles behind the shoulder.',
+    note: 'Staged greatsword and scythe draws at half speed. Silent clip.'
+  },
+  {
+    id: 'sleeve-shields', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'Shields rest on the forearm', seconds: 3, audio: false,
+    description: 'Shields sit against the sleeve and glove, with the strap fitted to the arm. Town guards wear their lion shields the same way.',
+    note: 'Staged close-up of the Warrior’s shield at normal speed. Silent clip.'
+  },
+  {
+    id: 'axe-return', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'A smoother return for the axe', seconds: 3, audio: false,
+    description: 'The Warrior’s wrist turns gradually as the one-handed axe goes back over the shoulder. The Mage uses the same motion to put away a staff or wand.',
+    note: 'Staged axe return at half speed. Silent clip.'
+  },
+  {
+    id: 'belted-knives', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'Room for both daggers', seconds: 3, audio: false,
+    description: 'The Rogue’s daggers sit farther out over leg armor and more upright beside a cloak. The hands swing clear of the hilts on the run.',
+    note: 'Staged close-up at normal speed. Silent clip.'
+  },
+  {
+    id: 'rune-stride', date: '2027-01-01', version: '2.69.5', category: 'Movement', title: 'Runeblades on the move', seconds: 3, audio: false,
+    description: 'The Necro-Knight keeps both blades pointed forward, low enough to clear the face as the arms swing past the hips.',
+    note: 'Staged run at normal speed. Silent clip.'
+  },
+  {
+    id: 'rogue-stride', date: '2027-01-01', version: '2.69.5', category: 'Movement', title: 'A firmer grip on the run', seconds: 3, audio: false,
+    description: 'The Rogue keeps both knives in closed fists through each stride. The arms swing past the hips and ease into the next attack.',
+    note: 'Staged run at normal speed. Silent clip.'
+  },
+  {
+    id: 'steady-run', date: '2027-01-01', version: '2.69.5', category: 'Movement', title: 'A steadier run', seconds: 4, audio: false,
+    description: 'Male characters land with their feet farther apart, turn their hips less and keep their elbows clear of their ribs. Walking and travel speeds stay the same.',
+    note: 'Staged jog into a sprint at normal speed. Silent clip.'
+  },
+  {
+    id: 'open-visors', date: '2027-01-01', version: '2.69.5', category: 'Weapons', title: 'The Necro-Knight’s visor', seconds: 5, audio: false,
+    description: 'The face skull is gone from Rare, Epic and Legendary helms. The visor and glowing eye slits are visible between the horns. Chest, shoulder and belt skulls stay in place.',
+    note: 'Staged close-ups at normal speed, from Rare to Legendary. Silent clip.'
+  },
+  {
     id: 'instant-pickup', aspect: '208 / 201', date: '2027-01-01', version: '2.69.4', category: 'Interface', title: 'Start Codex when you send', seconds: 9, audio: false,
     description: 'Send to Codex in Quest Writer 2.15 starts a background run right away. Follow the request through review while you keep writing. If the launch fails, the request stays queued for the scheduled check.',
     note: 'Staged demonstration with a simulated worker. Writer status labels appear above live gameplay as a sample letter changes. Timing is illustrative. Normal speed, silent clip.'
