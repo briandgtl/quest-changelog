@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'instant-pickup', aspect: '208 / 201', date: '2027-01-01', version: '2.69.4', category: 'Interface', title: 'Start Codex when you send', seconds: 9, audio: false,
+    description: 'Send to Codex in Quest Writer 2.15 starts a background run right away. Follow the request through review while you keep writing. If the launch fails, the request stays queued for the scheduled check.',
+    note: 'Staged demonstration with a simulated worker. Writer status labels appear above live gameplay as a sample letter changes. Timing is illustrative. Normal speed, silent clip.'
+  },
+  {
     id: 'unsent-changes', aspect: '208 / 201', date: '2027-01-01', version: '2.69.4', category: 'Interface', title: 'Unsent changes in Quest Writer', seconds: 9, audio: false,
     description: 'A red dot beside Codex Inbox shows edits you haven’t sent from the current story. Saving keeps the dot. Send the story or undo the edits to clear it. The number still counts open requests and reviews.',
     note: 'Staged example at normal speed. The Quest Writer 2.14 sidebar appears above the game as a sample book edit moves from draft to request to the reader. Silent clip.'
