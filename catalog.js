@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'window-sun', date: '2026-12-31', version: '2.69.3', category: 'World', title: 'Sunlight through windows and broken roofs', seconds: 6, audio: false,
+    description: 'Step into a sunbeam and watch it catch your face, clothes and gear. The same light falls on other people and furniture, even through broken shutters and missing roof tiles in abandoned buildings. With shadows on, your shadow moves across the floor.',
+    note: 'Staged walk through the observatory and the Abandoned Inn at normal speed. Silent clip.'
+  },
+  {
     id: 'edit-lore-books', date: '2026-12-31', version: '2.69.2', category: 'Interface', title: 'Edit the books of Andar', seconds: 15.5, audio: false,
     description: 'Quest Writer’s Lore Books shelf brings together 35 collected writings, eight Annals and the island dedication. Change a title, credit or passage and Game Link refreshes the open page. Restoring a book keeps the clues you found.',
     note: 'Staged Game Link playtest with sample text. The original dedication returns at the end. Normal speed, silent clip.'
