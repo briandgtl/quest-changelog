@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'unsent-changes', aspect: '208 / 201', date: '2027-01-01', version: '2.69.4', category: 'Interface', title: 'Unsent changes in Quest Writer', seconds: 9, audio: false,
+    description: 'A red dot beside Codex Inbox shows edits you haven’t sent from the current story. Saving keeps the dot. Send the story or undo the edits to clear it. The number still counts open requests and reviews.',
+    note: 'Staged example at normal speed. The Quest Writer 2.14 sidebar appears above the game as a sample book edit moves from draft to request to the reader. Silent clip.'
+  },
+  {
     id: 'storm-duel', date: '2026-12-31', version: '2.69.4', category: 'Combat', title: 'Frame timing in a storm', seconds: 4, audio: false,
     description: 'Fights take less time to animate. On Mac, Quest keeps the next frame on schedule even when the last one barely finished in time. Rain, shadows and the 32-bit filter stay on at 4K High.',
     note: 'Staged fight at normal speed. Silent preview recorded at a fixed 60 fps. Performance tested separately at 3840 × 2160.'
