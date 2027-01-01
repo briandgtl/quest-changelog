@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'storm-duel', date: '2026-12-31', version: '2.69.4', category: 'Combat', title: 'Frame timing in a storm', seconds: 4, audio: false,
+    description: 'Fights take less time to animate. On Mac, Quest keeps the next frame on schedule even when the last one barely finished in time. Rain, shadows and the 32-bit filter stay on at 4K High.',
+    note: 'Staged fight at normal speed. Silent preview recorded at a fixed 60 fps. Performance tested separately at 3840 × 2160.'
+  },
+  {
     id: 'window-sun', date: '2026-12-31', version: '2.69.3', category: 'World', title: 'Sunlight through windows and broken roofs', seconds: 6, audio: false,
     description: 'Step into a sunbeam and watch it catch your face, clothes and gear. The same light falls on other people and furniture, even through broken shutters and missing roof tiles in abandoned buildings. With shadows on, your shadow moves across the floor.',
     note: 'Staged walk through the observatory and the Abandoned Inn at normal speed. Silent clip.'
