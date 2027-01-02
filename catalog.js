@@ -1,6 +1,26 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'fitted-helms', date: '2027-01-01', version: '2.70.1', category: 'Weapons', title: 'Closer-fitting helms and shoulder plates', seconds: 6, audio: false,
+    description: 'The Warrior’s crown, the Paladin’s winged helm and the Necro-Knight’s horned visor now fit closer to the head. Smaller shoulder plates follow the curve of each sleeve.',
+    note: 'Staged close-ups at normal speed. Silent clip.'
+  },
+  {
+    id: 'fitted-hoods', date: '2027-01-01', version: '2.70.1', category: 'Weapons', title: 'Hoods, hat brims and feathers', seconds: 6, audio: false,
+    description: 'The Ranger and Rogue wear closer-fitting hoods that leave more of the face in view. The Mage keeps a broad brim, and the Ranger’s shorter feathers leave room for the quiver.',
+    note: 'Staged close-ups at normal speed. Silent clip.'
+  },
+  {
+    id: 'steady-daggers', date: '2027-01-01', version: '2.70.1', category: 'Movement', title: 'Steadier hands with paired daggers', seconds: 6, audio: false,
+    description: 'The Rogue can wait with both daggers drawn without the elbows repeatedly snapping back. Watch the wrists as Violet Dancers give way to Glass Fangs.',
+    note: 'Staged idle poses at normal speed. Silent clip.'
+  },
+  {
+    id: 'bow-and-shield-rest', date: '2027-01-01', version: '2.70.1', category: 'Movement', title: 'Holding a bow or shield at rest', seconds: 8, audio: false,
+    description: 'The Ranger’s bow arm and the Warrior’s shield arm settle smoothly as they stand guard. Breathing and small shifts of weight still move the hands.',
+    note: 'Staged idle poses at normal speed. Silent clip.'
+  },
+  {
     id: 'warrior-legends', date: '2027-01-01', version: '2.70.0', category: 'Weapons', title: 'Warrior · Three griffin sets', seconds: 6, audio: false,
     description: 'All 211 legendary items now have individual models. The Warrior pairs Cinderbrand with Riftwall, takes up the Stormglass greatsword, then switches to Sunhawk and First Light.',
     note: 'Staged equipment showcase at normal speed. Silent clip.'
