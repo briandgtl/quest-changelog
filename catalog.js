@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'writer-refresh', date: '2027-01-01', version: '2.70.2', category: 'Interface', title: 'Quest Writer follows game changes', seconds: 5, audio: false,
+    description: 'Quest Writer 2.16 refreshes its reference when you open it and as you add or edit game assets. The new catalog waits for you to finish typing or close an open form. Your story edits stay separate.',
+    note: 'Staged gameplay at normal speed. The inset shows the refreshed Writer image for each helmet. Silent clip.'
+  },
+  {
     id: 'closer-view', date: '2027-01-01', version: '2.70.2', category: 'World', title: 'A closer view on the road', seconds: 5, audio: false,
     description: 'The default outdoor camera makes your hero and the scenery 10% larger. Scroll down one step for the wide view. Your controls stay the same size.',
     note: 'Staged gameplay at normal speed. The view switches from the previous framing to the new default before the hero starts moving. Silent clip.'
