@@ -1,6 +1,11 @@
 // Newest first. Each stable ID also names the MP4, GIF, poster and thumbnail.
 const changes = [
   {
+    id: 'closer-view', date: '2027-01-01', version: '2.70.2', category: 'World', title: 'A closer view on the road', seconds: 5, audio: false,
+    description: 'The default outdoor camera makes your hero and the scenery 10% larger. Scroll down one step for the wide view. Your controls stay the same size.',
+    note: 'Staged gameplay at normal speed. The view switches from the previous framing to the new default before the hero starts moving. Silent clip.'
+  },
+  {
     id: 'fitted-helms', date: '2027-01-01', version: '2.70.1', category: 'Weapons', title: 'Closer-fitting helms and shoulder plates', seconds: 6, audio: false,
     description: 'The Warrior’s crown, the Paladin’s winged helm and the Necro-Knight’s horned visor now fit closer to the head. Smaller shoulder plates follow the curve of each sleeve.',
     note: 'Staged close-ups at normal speed. Silent clip.'
